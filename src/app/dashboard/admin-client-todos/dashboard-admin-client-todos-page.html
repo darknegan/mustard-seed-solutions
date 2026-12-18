@@ -25,7 +25,7 @@
       <span>Client email</span>
       <input type="email" formControlName="email" autocomplete="email" />
     </label>
-    <button type="submit" pButton [disabled]="loading()">
+    <button type="submit" pButton class="mss-btn-primary" [disabled]="loading()">
       <span class="p-button-label">{{ loading() ? 'Loading…' : 'Load tasks' }}</span>
     </button>
   </form>
@@ -60,7 +60,7 @@
         <span>Due (optional, ISO date)</span>
         <input type="text" formControlName="dueAt" placeholder="2026-06-01T12:00:00.000Z" />
       </label>
-      <button type="submit" pButton [disabled]="saving()">
+      <button type="submit" pButton class="mss-btn-primary" [disabled]="saving()">
         <span class="p-button-label">{{ saving() ? 'Saving…' : 'Add task' }}</span>
       </button>
     </form>
@@ -82,7 +82,12 @@
           <tbody>
             @for (t of todos(); track t.id) {
               <tr>
-                <td>{{ t.status }}</td>
+                <td>
+                  <span
+                    class="mss-status-pill"
+                    [attr.data-status]="statusPillKey(t.status)"
+                  >{{ statusLabel(t.status) }}</span>
+                </td>
                 <td>{{ t.title }}</td>
                 <td>{{ t.category }}</td>
                 <td>{{ formatDate(t.updatedAt) }}</td>
@@ -90,37 +95,39 @@
                   @if (t.status === 'cancelled') {
                     <span class="mss-body-sm mss-text-muted">—</span>
                   } @else {
-                    @if (t.status === 'open') {
+                    <div class="dashboard-admin-briefs__actions">
+                      @if (t.status === 'open') {
+                        <button
+                          type="button"
+                          pButton
+                          class="p-button-sm mss-btn-ghost"
+                          [disabled]="mutatingId() === t.id"
+                          (click)="setTodoStatus(t.id, 'done')"
+                        >
+                          <span class="p-button-label">Done</span>
+                        </button>
+                      }
+                      @if (t.status === 'done') {
+                        <button
+                          type="button"
+                          pButton
+                          class="p-button-sm mss-btn-ghost"
+                          [disabled]="mutatingId() === t.id"
+                          (click)="setTodoStatus(t.id, 'open')"
+                        >
+                          <span class="p-button-label">Reopen</span>
+                        </button>
+                      }
                       <button
                         type="button"
                         pButton
-                        class="p-button-text"
+                        class="p-button-sm mss-btn-danger"
                         [disabled]="mutatingId() === t.id"
-                        (click)="setTodoStatus(t.id, 'done')"
+                        (click)="removeTodo(t.id)"
                       >
-                        <span class="p-button-label">Done</span>
+                        <span class="p-button-label">Remove</span>
                       </button>
-                    }
-                    @if (t.status === 'done') {
-                      <button
-                        type="button"
-                        pButton
-                        class="p-button-text"
-                        [disabled]="mutatingId() === t.id"
-                        (click)="setTodoStatus(t.id, 'open')"
-                      >
-                        <span class="p-button-label">Reopen</span>
-                      </button>
-                    }
-                    <button
-                      type="button"
-                      pButton
-                      class="p-button-text"
-                      [disabled]="mutatingId() === t.id"
-                      (click)="removeTodo(t.id)"
-                    >
-                      <span class="p-button-label">Remove</span>
-                    </button>
+                    </div>
                   }
                 </td>
               </tr>

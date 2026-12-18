@@ -33,6 +33,17 @@ export const routes: Routes = [
     title: 'About — Mustard Seed Solutions',
   },
   {
+    path: 'privacy',
+    loadComponent: () =>
+      import('./privacy/privacy-page').then((m) => m.PrivacyPageComponent),
+    title: 'Privacy — Mustard Seed Solutions',
+  },
+  {
+    path: 'terms',
+    loadComponent: () => import('./terms/terms-page').then((m) => m.TermsPageComponent),
+    title: 'Terms of use — Mustard Seed Solutions',
+  },
+  {
     path: 'login',
     loadComponent: () => import('./login/login-page').then((m) => m.LoginPageComponent),
     canActivate: [redirectToDashboardIfLoggedInGuard],

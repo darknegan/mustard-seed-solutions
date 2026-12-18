@@ -1,8 +1,12 @@
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   computed,
+  DestroyRef,
+  effect,
   inject,
+  Injector,
   signal,
   ViewEncapsulation,
 } from '@angular/core';
@@ -18,6 +22,11 @@ import { filter } from 'rxjs';
 
 import { AuthService } from '@app/shared/services/auth.service';
 import { TodosService } from '@app/shared/services/todos.service';
+
+import {
+  MOBILE_TABBAR_MEDIA_QUERY,
+  scrollTabbarToUrl,
+} from './dashboard-tabbar.util';
 
 interface DashboardNavItem {
   readonly label: string;
@@ -40,6 +49,8 @@ export class DashboardPageComponent {
   private readonly router = inject(Router);
   private readonly auth = inject(AuthService);
   private readonly todos = inject(TodosService);
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly injector = inject(Injector);
 
   protected readonly pageTitle = signal('Dashboard');
   protected readonly greeting = signal("Here's what's happening with your site today.");
@@ -150,11 +161,25 @@ export class DashboardPageComponent {
         takeUntilDestroyed(),
         filter((event): event is NavigationEnd => event instanceof NavigationEnd),
       )
-      .subscribe(() => {
+      .subscribe((event) => {
         this.updatePageLabels();
         this.mobileMenuOpen.set(false);
         void this.todos.fetchSummary();
+        this.scheduleScrollActiveTabIntoView(event.urlAfterRedirects);
       });
+
+    effect(() => {
+      const count = this.navItems().length;
+      if (count < 1) {
+        return;
+      }
+      this.scheduleScrollActiveTabIntoView(this.router.url);
+    });
+
+    afterNextRender(() => {
+      this.bindTabbarScrollUi();
+      this.scheduleScrollActiveTabIntoView(this.router.url);
+    });
   }
 
   protected navAriaLabel(item: DashboardNavItem): string | undefined {
@@ -179,6 +204,93 @@ export class DashboardPageComponent {
 
   protected signOut(): void {
     this.auth.logout();
+  }
+
+  private bindTabbarScrollUi(): void {
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    if (!(tabbar instanceof HTMLElement)) {
+      return;
+    }
+
+    const onTabbarScroll = (): void => {
+      this.syncTabbarScrollCue();
+    };
+    tabbar.addEventListener('scroll', onTabbarScroll, { passive: true });
+
+    let wasMobile = this.isMobileTabbarViewport();
+    const mediaQuery = this.mobileTabbarMediaQuery();
+    const onBreakpointChange = (): void => {
+      const isMobile = this.isMobileTabbarViewport();
+      if (isMobile && !wasMobile) {
+        this.scheduleScrollActiveTabIntoView(this.router.url);
+      }
+      wasMobile = isMobile;
+    };
+
+    mediaQuery?.addEventListener('change', onBreakpointChange);
+
+    this.destroyRef.onDestroy(() => {
+      tabbar.removeEventListener('scroll', onTabbarScroll);
+      mediaQuery?.removeEventListener('change', onBreakpointChange);
+    });
+
+    this.syncTabbarScrollCue();
+  }
+
+  private scheduleScrollActiveTabIntoView(url: string): void {
+    afterNextRender(
+      () => {
+        requestAnimationFrame(() => {
+          this.scrollActiveTabIntoView(url);
+          requestAnimationFrame(() => {
+            this.syncTabbarScrollCue();
+          });
+        });
+      },
+      { injector: this.injector },
+    );
+  }
+
+  private scrollActiveTabIntoView(url: string): void {
+    if (!this.isMobileTabbarViewport()) {
+      return;
+    }
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    if (!(tabbar instanceof HTMLElement)) {
+      return;
+    }
+    scrollTabbarToUrl(
+      tabbar,
+      url,
+      this.navItems().map((item) => item.route),
+      (element) => {
+        element.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      },
+    );
+  }
+
+  private mobileTabbarMediaQuery(): MediaQueryList | null {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') {
+      return null;
+    }
+    return window.matchMedia(MOBILE_TABBAR_MEDIA_QUERY);
+  }
+
+  private isMobileTabbarViewport(): boolean {
+    return this.mobileTabbarMediaQuery()?.matches ?? false;
+  }
+
+  private syncTabbarScrollCue(): void {
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    if (!(tabbar instanceof HTMLElement)) {
+      return;
+    }
+    const scrollable = tabbar.scrollWidth > tabbar.clientWidth + 1;
+    tabbar.classList.toggle('is-scrollable', scrollable);
+    const atStart = tabbar.scrollLeft <= 2;
+    const atEnd = tabbar.scrollLeft + tabbar.clientWidth >= tabbar.scrollWidth - 2;
+    tabbar.classList.toggle('is-at-scroll-start', atStart);
+    tabbar.classList.toggle('is-at-scroll-end', atEnd);
   }
 
   private updatePageLabels(): void {
