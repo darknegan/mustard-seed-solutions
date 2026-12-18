@@ -147,6 +147,7 @@
         [routerLink]="item.route"
         routerLinkActive="is-active"
         [routerLinkActiveOptions]="{ exact: item.route === '/dashboard' }"
+        [attr.data-route]="item.route"
         [attr.aria-label]="navAriaLabel(item)"
       >
         <span class="dashboard__tab-icon-wrap">
