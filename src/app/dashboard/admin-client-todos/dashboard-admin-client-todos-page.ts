@@ -12,6 +12,10 @@ import { ButtonModule } from 'primeng/button';
 import { AuthService } from '@app/shared/services/auth.service';
 import type { AdminTodosListResponse, ClientTodoItem } from '@app/shared/todos/todos.models';
 import { messageFromTodosHttpError } from '@app/shared/todos/todos.models';
+import {
+  clientTodoStatusLabel,
+  isKnownClientTodoStatus,
+} from '@app/shared/todos/todo-status.util';
 
 @Component({
   selector: 'app-dashboard-admin-client-todos-page',
@@ -213,6 +217,14 @@ export class DashboardAdminClientTodosPageComponent {
       return iso;
     }
     return d.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+  }
+
+  protected statusLabel(status: string): string {
+    return clientTodoStatusLabel(status);
+  }
+
+  protected statusPillKey(status: string): string {
+    return isKnownClientTodoStatus(status) ? status : 'unknown';
   }
 
   private async reloadTodos(token: string, userId: string): Promise<void> {

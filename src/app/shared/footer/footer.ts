@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { DividerModule } from 'primeng/divider';
 
 interface FooterLink {
@@ -14,7 +15,7 @@ interface FooterColumn {
 @Component({
   selector: 'app-footer',
   standalone: true,
-  imports: [DividerModule],
+  imports: [DividerModule, RouterLink],
   templateUrl: './footer.html',
   styleUrl: './footer.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

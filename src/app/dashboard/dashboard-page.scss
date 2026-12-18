@@ -2193,8 +2193,12 @@
     bottom: 0;
     left: 0;
     z-index: 5;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
     min-height: 72px;
     border-top: 1px solid var(--mss-border-subtle);
     background: color-mix(in oklab, var(--mss-bg-base) 82%, transparent);
@@ -2202,12 +2206,19 @@
     -webkit-backdrop-filter: saturate(140%) blur(18px);
   }
 
+  .dashboard__tabbar::-webkit-scrollbar {
+    display: none;
+  }
+
   .dashboard__tabbar a {
     position: relative;
     display: grid;
+    flex: 1 1 0;
+    min-width: 68px;
     place-items: center;
     gap: 4px;
     padding-block: 8px;
+    padding-inline: 4px;
     color: var(--mss-text-muted);
     text-decoration: none;
   }
@@ -2288,6 +2299,17 @@
 }
 
 @media (max-width: 420px) {
+  .dashboard__tabbar a small {
+    font-size: 9px;
+    letter-spacing: 0.02em;
+  }
+
+  .dashboard__tab-icon {
+    width: 26px;
+    height: 26px;
+    font-size: 13px;
+  }
+
   .dashboard__content {
     padding-inline: 20px;
   }
@@ -2381,4 +2403,11 @@
 
 .dashboard-admin-briefs__table td {
   color: var(--mss-text-primary);
+}
+
+.dashboard-admin-briefs__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
 }

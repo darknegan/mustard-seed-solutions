@@ -326,6 +326,54 @@ svg {
   color: var(--mss-text-primary);
 }
 
+.mss-btn-danger.p-button {
+  background: transparent;
+  border: 1.5px solid var(--mss-danger-border);
+  color: var(--mss-danger-text);
+}
+.mss-btn-danger.p-button:hover,
+.mss-btn-danger.p-button:focus-visible {
+  background: var(--mss-danger-bg);
+  border-color: var(--mss-danger-border);
+  color: var(--mss-danger-text);
+}
+
+.mss-status-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--mss-radius-pill);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.mss-status-pill[data-status='open'] {
+  background: color-mix(in oklab, var(--mss-sky) 22%, var(--mss-bg-elevated));
+  border-color: color-mix(in oklab, var(--mss-sky) 45%, var(--mss-border-subtle));
+  color: var(--mss-sky);
+}
+
+.mss-status-pill[data-status='done'] {
+  background: var(--mss-success-bg);
+  border-color: var(--mss-success-border);
+  color: var(--mss-success-text);
+}
+
+.mss-status-pill[data-status='cancelled'] {
+  background: color-mix(in oklab, var(--mss-text-muted) 18%, var(--mss-bg-elevated));
+  border-color: color-mix(in oklab, var(--mss-text-muted) 35%, var(--mss-border-subtle));
+  color: var(--mss-text-muted);
+}
+
+.mss-status-pill[data-status='unknown'] {
+  background: var(--mss-bg-elevated);
+  border-color: var(--mss-border-default);
+  color: var(--mss-text-secondary);
+}
+
 /* PrimeNG tag tuning */
 .p-tag {
   border-radius: var(--mss-radius-pill);

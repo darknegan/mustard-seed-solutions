@@ -2,8 +2,10 @@ import { Routes } from '@angular/router';
 
 import { AboutPageComponent } from './about/about-page';
 import { Home } from './home/home';
+import { PrivacyPageComponent } from './privacy/privacy-page';
 import { ProcessPageComponent } from './process/process-page';
 import { SolutionsPageComponent } from './solutions/solutions-page';
+import { TermsPageComponent } from './terms/terms-page';
 import { redirectToDashboardIfLoggedInGuard } from './shared/guards/redirect-to-dashboard-if-logged-in.guard';
 import { requireAdminGuard } from './shared/guards/require-admin.guard';
 import { requireAuthGuard } from './shared/guards/require-auth.guard';
@@ -31,6 +33,16 @@ export const routes: Routes = [
     path: 'about',
     component: AboutPageComponent,
     title: 'About — Mustard Seed Solutions',
+  },
+  {
+    path: 'privacy',
+    component: PrivacyPageComponent,
+    title: 'Privacy — Mustard Seed Solutions',
+  },
+  {
+    path: 'terms',
+    component: TermsPageComponent,
+    title: 'Terms of use — Mustard Seed Solutions',
   },
   {
     path: 'login',
