@@ -3,6 +3,7 @@ import {
   ChangeDetectionStrategy,
   Component,
   computed,
+  DestroyRef,
   inject,
   signal,
   ViewEncapsulation,
@@ -41,6 +42,7 @@ export class DashboardPageComponent {
   private readonly router = inject(Router);
   private readonly auth = inject(AuthService);
   private readonly todos = inject(TodosService);
+  private readonly destroyRef = inject(DestroyRef);
 
   protected readonly pageTitle = signal('Dashboard');
   protected readonly greeting = signal("Here's what's happening with your site today.");
@@ -201,6 +203,10 @@ export class DashboardPageComponent {
     };
     tabbar.addEventListener('scroll', refresh, { passive: true });
     window.addEventListener('resize', refresh, { passive: true });
+    this.destroyRef.onDestroy(() => {
+      tabbar.removeEventListener('scroll', refresh);
+      window.removeEventListener('resize', refresh);
+    });
     refresh();
   }
 
