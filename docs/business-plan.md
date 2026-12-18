@@ -54,12 +54,36 @@
 
 ## Recurring Revenue (Care Plans)
 
-- **Essentials:** `$129-$229/mo`
-  - Updates, backups, security, monitoring, small monthly edits
-- **Pro:** `$279-$449/mo`
-  - Essentials plus more monthly edit time and quarterly recommendations
-- **Growth:** `$499-$899+/mo`
-  - Pro plus landing page optimization and deeper analytics support
+Care plans are **month-to-month**. **Unused included hours roll over one month.** Work beyond a plan’s included hours is **$75/hour**, started only with the client’s approval.
+
+### Essentials — $125/month
+
+- **Included work:** 1 hour per month for small text and image changes
+- Hosting and HTTPS
+- Scheduled backups and malware scanning
+- Downtime alerts
+- Software updates
+- Monthly summary of how the site is doing
+
+### Pro — $275/month
+
+- **Included work:** 3 hours per month for design and build work
+- Everything in Essentials, plus:
+  - New page sections and landing pages as needed
+  - Tweaks to improve calls and form fills, plus speed improvements
+  - Quarterly call to plan next site priorities
+  - Help with small wording and local search improvements
+  - Support for simple A/B tests on key headlines or buttons each quarter
+
+### Ongoing Partner — $525/month
+
+- **Included work:** 6 hours per month for design and build work
+- Everything in Pro, plus:
+  - New campaign landing pages on a regular rhythm
+  - Monthly review of visitors, actions, and what to try next
+  - Ongoing tests to get more sign-ups, calls, and sales from the same traffic
+  - Help with email and simple automations (reminders, follow-ups)
+  - Forward-looking planning for what to build and say next
 
 ## Sales Model
 
