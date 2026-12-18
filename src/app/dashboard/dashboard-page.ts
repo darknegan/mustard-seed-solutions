@@ -1,4 +1,5 @@
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   computed,
@@ -154,7 +155,16 @@ export class DashboardPageComponent {
         this.updatePageLabels();
         this.mobileMenuOpen.set(false);
         void this.todos.fetchSummary();
+        queueMicrotask(() => {
+          this.scrollActiveTabIntoView();
+          this.syncTabbarScrollCue();
+        });
       });
+
+    afterNextRender(() => {
+      this.bindTabbarScrollUi();
+      this.scrollActiveTabIntoView();
+    });
   }
 
   protected navAriaLabel(item: DashboardNavItem): string | undefined {
@@ -179,6 +189,46 @@ export class DashboardPageComponent {
 
   protected signOut(): void {
     this.auth.logout();
+  }
+
+  private bindTabbarScrollUi(): void {
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    if (!(tabbar instanceof HTMLElement)) {
+      return;
+    }
+    const refresh = (): void => {
+      this.syncTabbarScrollCue();
+    };
+    tabbar.addEventListener('scroll', refresh, { passive: true });
+    window.addEventListener('resize', refresh, { passive: true });
+    refresh();
+  }
+
+  private scrollActiveTabIntoView(): void {
+    if (typeof window === 'undefined') {
+      return;
+    }
+    if (window.matchMedia('(min-width: 1121px)').matches) {
+      return;
+    }
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    const active = tabbar?.querySelector('a.is-active');
+    if (active instanceof HTMLElement) {
+      active.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    }
+  }
+
+  private syncTabbarScrollCue(): void {
+    const tabbar = document.querySelector('.dashboard__tabbar');
+    if (!(tabbar instanceof HTMLElement)) {
+      return;
+    }
+    const scrollable = tabbar.scrollWidth > tabbar.clientWidth + 1;
+    tabbar.classList.toggle('is-scrollable', scrollable);
+    const atStart = tabbar.scrollLeft <= 2;
+    const atEnd = tabbar.scrollLeft + tabbar.clientWidth >= tabbar.scrollWidth - 2;
+    tabbar.classList.toggle('is-at-scroll-start', atStart);
+    tabbar.classList.toggle('is-at-scroll-end', atEnd);
   }
 
   private updatePageLabels(): void {

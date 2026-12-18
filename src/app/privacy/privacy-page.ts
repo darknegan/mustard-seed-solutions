@@ -4,7 +4,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   selector: 'app-privacy-page',
   standalone: true,
   templateUrl: './privacy-page.html',
-  styleUrl: './privacy-page.scss',
+  styleUrl: '../legal/legal-page.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class PrivacyPageComponent {}

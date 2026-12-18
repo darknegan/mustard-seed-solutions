@@ -363,9 +363,9 @@ svg {
 }
 
 .mss-status-pill[data-status='cancelled'] {
-  background: color-mix(in oklab, var(--mss-text-muted) 18%, var(--mss-bg-elevated));
-  border-color: color-mix(in oklab, var(--mss-text-muted) 35%, var(--mss-border-subtle));
-  color: var(--mss-text-muted);
+  background: color-mix(in oklab, var(--mss-text-secondary) 14%, var(--mss-bg-elevated));
+  border-color: color-mix(in oklab, var(--mss-text-secondary) 40%, var(--mss-border-subtle));
+  color: var(--mss-text-secondary);
 }
 
 .mss-status-pill[data-status='unknown'] {

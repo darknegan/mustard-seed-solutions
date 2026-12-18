@@ -2210,6 +2210,25 @@
     display: none;
   }
 
+  .dashboard__tabbar.is-scrollable:not(.is-at-scroll-start) {
+    box-shadow:
+      inset 14px 0 12px -12px color-mix(in oklab, var(--mss-bg-base) 88%, transparent),
+      inset 0 1px 0 var(--mss-border-subtle);
+  }
+
+  .dashboard__tabbar.is-scrollable.is-at-scroll-start:not(.is-at-scroll-end) {
+    box-shadow:
+      inset -14px 0 12px -12px color-mix(in oklab, var(--mss-bg-base) 88%, transparent),
+      inset 0 1px 0 var(--mss-border-subtle);
+  }
+
+  .dashboard__tabbar.is-scrollable:not(.is-at-scroll-start):not(.is-at-scroll-end) {
+    box-shadow:
+      inset 14px 0 12px -12px color-mix(in oklab, var(--mss-bg-base) 88%, transparent),
+      inset -14px 0 12px -12px color-mix(in oklab, var(--mss-bg-base) 88%, transparent),
+      inset 0 1px 0 var(--mss-border-subtle);
+  }
+
   .dashboard__tabbar a {
     position: relative;
     display: grid;
