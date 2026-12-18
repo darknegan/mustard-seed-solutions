@@ -8,12 +8,24 @@
 
 ## Target Market
 
-- Local small businesses that need credibility, better lead flow, and less DIY stress.
-- Priority verticals to start with:
-  - Home services
-  - Professional services
-  - Restaurants and retail
-  - Health and wellness providers
+**Geography:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`).
+
+### Primary market: local small businesses
+
+Mustard Seed Solutions leads with owner-operated and locally rooted businesses that need credible websites, steadier lead flow, and less DIY upkeep. This segment is the **primary focus** because project scope, margins, and recurring care plans align with a sustainable studio model—paid discovery, clear packages, and ongoing support fit how these owners buy.
+
+**Priority verticals:**
+
+- Home services
+- Professional services
+- Restaurants and retail
+- Health and wellness providers
+
+These businesses share a need for trustworthy design, conversion-friendly structure, and practical SEO—without enterprise complexity.
+
+### Secondary niche: churches, ministries, nonprofits, and mission-driven organizations
+
+The studio **continues to serve** churches, ministries, nonprofits, and similar organizations as a valued secondary niche, especially where relationships and mission alignment already exist. The **core offer, packaging, and growth plan** are not built around this segment; outreach, case studies, and offer refinement prioritize the primary verticals above so positioning stays clear in the market.
 
 ## Offer Structure
 
