@@ -3,16 +3,16 @@
 ## Overview
 
 - **Business concept:** Faith-rooted freelance website studio focused on practical, conversion-friendly websites for small businesses.
-- **Service area:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`).
+- **Service area:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`) as the primary market; **remote US clients** are also welcome.
 - **Core promise:** Clear messaging, trustworthy design, and ongoing support that helps small businesses get more calls, form leads, and bookings.
 
 ## Target Market
 
-**Geography:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`).
+**Geography:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`) is the primary service area; remote clients across the United States are welcome when the project fits a remote workflow.
 
 ### Primary market: local small businesses
 
-Mustard Seed Solutions leads with owner-operated and locally rooted businesses that need credible websites, steadier lead flow, and less DIY upkeep. This segment is the **primary focus** because project scope, margins, and recurring care plans align with a sustainable studio model—paid discovery, clear packages, and ongoing support fit how these owners buy.
+Mustard Seed Solutions leads with owner-operated and locally rooted businesses that need credible websites, steadier lead flow, and less DIY upkeep. This segment is the **primary focus** because project scope, margins, and recurring care plans align with a sustainable studio model—every project starts with a **free 20-minute intro call**, with **paid discovery** reserved for larger custom builds (such as Partner), plus clear packages and ongoing support that fit how these owners buy.
 
 **Priority verticals:**
 
@@ -63,6 +63,8 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
   - Advanced integration scope
   - Reporting and optimization support
   - Priority support model
+  - 2 revision rounds
+- **Timeline:** 6-12 weeks
 
 ## Recurring Revenue (Care Plans)
 
@@ -105,10 +107,17 @@ Care plans are **month-to-month**. **Unused included hours roll over one month.*
 
 ## Payment Terms
 
-- Standard structure: `50%` deposit to schedule, `50%` before launch.
+- Standard structure: `50%` deposit to schedule, `50%` when the site goes live.
 - Optional larger-project structure: `40/40/20`.
 
+## Post-Launch Warranty
+
+- Every build package includes a **30-day post-launch bug-fix warranty**: if something is wrong because of how the site was built, fixes are included at no extra charge.
+- After the warranty window, clients may choose an ongoing care plan or operate the site on their own.
+
 ## Discovery Call Framework
+
+Projects start with a **free 20-minute intro call** to confirm fit, goals, and next steps. **Paid discovery** (deeper planning workshops, expanded sitemaps, and written scope) applies to larger custom builds—especially Partner—before a fixed proposal is signed.
 
 1. Clarify business goals and ideal customers.
 2. Identify current online pain points.

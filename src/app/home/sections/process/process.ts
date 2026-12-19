@@ -91,11 +91,11 @@ export class ProcessComponent {
       number: '03',
       title: 'Design',
       kicker: 'You see the site before it is built.',
-      duration: 'Week 2-3 · 2 review rounds',
+      duration: 'Week 2-3 · 1–2 review rounds',
       accent: 'violet',
       icon: 'pi pi-palette',
       summary:
-        'You get polished, full-page designs for the important screens — not a surprise on launch day. We use a click-through preview (like a test version of the site) so you can try it on your phone, leave comments, and steer the look and feel. Two rounds of revisions are built in.',
+        'You get polished, full-page designs for the important screens — not a surprise on launch day. We use a click-through preview (like a test version of the site) so you can try it on your phone, leave comments, and steer the look and feel. Launch includes one round of revisions; Growth and Partner include two.',
       deliverables: [
         'Look and feel: fonts, colors, and overall tone',
         'Home page plus two other key pages, designed in detail',
@@ -177,13 +177,13 @@ export class ProcessComponent {
       number: '06',
       title: 'Nurture',
       kicker: 'I do not vanish the day the site goes live.',
-      duration: '90-day warranty + optional care plan',
+      duration: '30-day warranty + optional care plan',
       accent: 'orange',
       icon: 'pi pi-heart',
       summary:
-        'Every project includes 90 days of fixes if something is wrong because of how we built it. After that, you can add an ongoing care plan (updates, security, small improvements) or simply own the site and run it yourself — your call.',
+        'Every project includes 30 days of fixes if something is wrong because of how we built it. After that, you can add an ongoing care plan (updates, security, small improvements) or simply own the site and run it yourself — your call.',
       deliverables: [
-        '90 days: we fix build-related problems at no extra charge',
+        '30 days: we fix build-related problems at no extra charge',
         'About a month after launch: a check-in on how the site is performing',
         'A short report: what people are doing on the site and what might be improved',
         'Ideas for new copy or small SEO tweaks, based on what we see',
