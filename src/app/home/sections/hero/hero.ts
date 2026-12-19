@@ -43,7 +43,7 @@ export class HeroComponent implements OnInit, OnDestroy {
     { value: 'Flexible', label: 'Timeline set to your project and schedule' },
     { value: 'Quick', label: 'Speed & quality built in' },
     { value: 'Direct', label: 'You work with me from start to finish' },
-    { value: 'US + remote', label: 'Arkansas-based, serving clients nationwide' },
+    { value: 'NWA + remote', label: 'Northwest Arkansas home base · remote US clients welcome' },
   ];
 
   ngOnInit(): void {

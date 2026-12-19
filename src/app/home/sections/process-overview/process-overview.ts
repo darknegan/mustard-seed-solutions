@@ -30,8 +30,8 @@ export class ProcessOverviewComponent {
 
   protected readonly stats: readonly StatLine[] = [
     { value: '6', label: 'Steps — each one documented' },
-    { value: '2–8 wks', label: 'Typical start to go-live' },
+    { value: '2–12 wks', label: 'Start to go-live by package' },
     { value: '0', label: 'Surprise add-on bills — ever' },
-    { value: '90d', label: 'We stand behind the work after launch' },
+    { value: '30d', label: 'We stand behind the work after launch' },
   ];
 }

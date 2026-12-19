@@ -50,7 +50,7 @@ export class FooterComponent {
           href: 'mailto:drake@mustard-seed-solutions.com',
         },
         { label: 'Book a call', href: '/#contact' },
-        { label: 'Arkansas-based · serving nationwide', href: '/about' },
+        { label: 'Northwest Arkansas · remote US welcome', href: '/about' },
       ],
     },
   ];
