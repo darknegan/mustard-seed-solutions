@@ -145,10 +145,10 @@ export class SolutionsComponent {
     {
       id: 'essentials',
       name: 'Essentials',
-      price: '$129 – $229',
+      price: '$125',
       priceNote: '/ month',
       summary: 'Keep the site online, safe, and in good shape — without you having to think about it.',
-      includedHours: '30 minutes / month for small text or image changes',
+      includedHours: '1 hour / month for small text or image changes',
       responseTime: 'Within 2 business days',
       features: [
         'Hosting and security certificate (HTTPS) taken care of',
@@ -164,10 +164,10 @@ export class SolutionsComponent {
     {
       id: 'pro',
       name: 'Pro',
-      price: '$279 – $449',
+      price: '$275',
       priceNote: '/ month',
       summary: 'Your site keeps up as you grow — with room to try new ideas.',
-      includedHours: '2 hours / month for design and build work',
+      includedHours: '3 hours / month for design and build work',
       responseTime: 'Within 24 hours (business week)',
       features: [
         'Everything in Essentials',
@@ -182,12 +182,12 @@ export class SolutionsComponent {
       accent: 'orange',
     },
     {
-      id: 'growth',
-      name: 'Growth',
-      price: '$499 – $899+',
+      id: 'ongoing-partner',
+      name: 'Ongoing Partner',
+      price: '$525',
       priceNote: '/ month',
       summary: 'A web partner in your corner for ongoing campaigns, seasons, and steady growth.',
-      includedHours: '5+ hours / month of new work',
+      includedHours: '6 hours / month for design and build work',
       responseTime: 'Same business day (Monday–Friday)',
       features: [
         'Everything in Pro',
@@ -197,7 +197,7 @@ export class SolutionsComponent {
         'Help with email and simple automations (reminders, follow-ups, etc.)',
         'Forward-looking planning: what to build and say next',
       ],
-      cta: 'Choose Growth',
+      cta: 'Choose Ongoing Partner',
       accent: 'violet',
     },
   ];
