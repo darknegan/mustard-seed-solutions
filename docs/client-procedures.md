@@ -281,5 +281,6 @@ Target **≥ 50% of launches** enrolling in a care plan within **60 days**—Yea
 ## Related documents
 
 - [`docs/business-plan.md`](./business-plan.md) — offers, care plans, payment terms, warranty, discovery
+- [`docs/templates/README.md`](./templates/README.md) — reusable proposal, contract outline, onboarding checklist, and client emails
 - [`docs/year-one-revenue-model.md`](./year-one-revenue-model.md) — capacity, revenue scenarios, care ramp
 - [`docs/three-year-vision.md`](./three-year-vision.md) — long-term solo studio goals and decision gates
