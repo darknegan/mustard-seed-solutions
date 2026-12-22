@@ -1,0 +1,254 @@
+# Three-Year Vision (Mustard Seed Solutions)
+
+Practical revenue and transition plan for Drake’s faith-rooted freelance website studio. Offers, prices, care tiers, and policies match [`docs/business-plan.md`](./business-plan.md), the live site, and the approved Year-One model in [`docs/year-one-revenue-model.md`](./year-one-revenue-model.md) (PR #7).
+
+**Core intent:** Grow from part-time foundation revenue alongside a six-figure day job to a **solo full-time practice** that can replace that income—**without hiring a second person.**
+
+---
+
+## Strategic summary
+
+| Horizon | Mode | Gross revenue target | What “success” means |
+| --- | --- | --- | --- |
+| **Year 1** | Foundation (part-time + day job) | **$22,000–$41,000** | Proven delivery, care-plan habit, 4–5 active plans at year end |
+| **Year 2** | Bridge / growth (flexible mix) | **$70,000** baseline | Material step-up; mix of builds vs. care adjusted from Year 1 learnings |
+| **Year 3** | Full-time transition target | **$120,000–$150,000** | Solo practice gross that supports leaving the day job (see economics below) |
+
+Year-one detail (Conservative **$22,350**, Base **$31,450**, Stretch **$40,975**; year-end MRR **$1,200–$1,325** from 4–5 plans) lives in the year-one doc—this vision rolls those numbers forward and sets gates for Years 2–3.
+
+---
+
+## 1. Three-year revenue trajectory
+
+### Year 1 — Foundation (part-time alongside day job)
+
+**Gross range: $22,000–$41,000** (aligned with Year-One Revenue Model):
+
+| Scenario | Year-one gross | Year-end MRR (care) | Active care plans (year end) |
+| --- | ---: | ---: | ---: |
+| Conservative | **$22,350** | $1,200 | 4 |
+| Base | **$31,450** | $1,325 | 5 |
+| Stretch | **$40,975** | $1,325 | 5 |
+
+**Planning anchors from Year 1:**
+
+- Ramping to **4–5 active care plans** at roughly **$1,200–$1,325/month MRR** by December.
+- **1–3 concurrent build projects** with a **~$3,000** average Launch-heavy blend (see year-one doc for quarterly build + care math).
+- **20 billable hours/week** target; **15–16 realistic** billable hours/week after sales and admin while the day job is full-time.
+
+Year 1 is about **repeatable delivery, referrals, and recurring care**—not maximum revenue.
+
+### Year 2 — Bridge / growth (intentionally flexible)
+
+**Gross baseline: $70,000.**
+
+Year 2 is deliberately **not** locked to a single build-vs.-care recipe. Drake adjusts the mix based on:
+
+- Year 1 actual conversion and proposal win rate
+- Referral velocity and repeat care upgrades
+- Day-job bandwidth and appetite to add evening/weekend capacity
+
+**Illustrative directions (pick one path in practice, not all at once):**
+
+| Direction | Rough logic (planning only) |
+| --- | --- |
+| **More builds** | Higher close count and/or more **Growth** ($4,500–$7,500) and **Partner** ($8,000–$12,000+) in the blend |
+| **More recurring** | Grow active care plans and **Pro** / **Ongoing Partner** tiers; builds become fewer but MRR floor rises |
+| **Capacity step-up** | Move toward **25–30+ billable hours/week** on studio work (still solo) if day job allows |
+
+The **$70,000** figure is the **baseline gate** for “Year 2 did its job.” Beating it accelerates Year 3; landing meaningfully below it triggers conservative Year 3 planning (see Decision Gates).
+
+*No invented market benchmarks—Year 2 success is measured against this baseline and Year 1 pipeline metrics you already track (discovery calls, acceptance rate, average project value, MRR).*
+
+### Year 3 — Full-time transition target (solo only)
+
+**Gross range: $120,000–$150,000.**
+
+**Explicit goal:** Enable Drake to **leave the six-figure day job** as a **one-person studio**—not by adding employees or subcontractors as a growth strategy.
+
+Reaching **$120,000–$150,000** gross as a solo operator typically requires a **blend** of:
+
+- **Full-time or near–full-time billable capacity** (see hourly math below)
+- **Higher-tier project mix** (**Growth** / **Partner**) where scope fits
+- **Stronger care-plan MRR** (more active plans and higher-tier plans)
+- **Planned future rate reviews** ([TBD — only after Year 1–2 delivery data and client feedback; **$75/hour** remains today’s approved baseline])
+
+---
+
+## 2. Profit & solo economics (planning context)
+
+### Operating costs (modeled band only)
+
+Solo operating costs (tools, hosting pass-throughs, basic insurance, software, LLC/admin—not personal taxes or benefits) are estimated at **15–20% of gross**.
+
+| Gross (Year 3 target) | At 20% operating cost | At 15% operating cost | **Pre-tax operating net** |
+| --- | ---: | ---: | ---: |
+| $120,000 | $24,000 | $18,000 | **$96,000–$102,000** |
+| $150,000 | $30,000 | $22,500 | **$120,000–$127,500** |
+
+**Planning net range for lifestyle decisions: $90,000–$120,000** after operating expenses—the lower end leaves margin for items **not** modeled here.
+
+### Not modeled (confirm before quitting)
+
+The following are **not** invented in this document—use a CPA and real quotes:
+
+| Item | Status |
+| --- | --- |
+| Federal/state income tax | **[TBD — confirm with CPA / actuals before making the jump]** |
+| Self-employment tax | **[TBD — confirm with CPA / actuals before making the jump]** |
+| Health insurance & benefits replacement | **[TBD — confirm with CPA / actuals before making the jump]** |
+| Retirement contributions | **[TBD — confirm with CPA / actuals before making the jump]** |
+| Actual software, LLC, insurance, and equipment line items | **[TBD — confirm with CPA / actuals before making the jump]** |
+
+### Hourly planning math ($75/hour baseline—today’s approved rate)
+
+At **$75/hour**, **$120,000–$150,000** gross equals:
+
+| Gross | ÷ $75/hr | ÷ 52 weeks | **Billable hrs/week (if 100% hourly)** |
+| --- | ---: | ---: | ---: |
+| $120,000 | **1,600** hrs/yr | 52 | **~31** |
+| $150,000 | **2,000** hrs/yr | 52 | **~38** |
+
+That is **planning math**, not a mandate to bill 38 hours every week. Sustainable Year 3 revenue usually combines **packaged builds**, **care-plan hours**, and **approved overages** at **$75/hour**—not 2,000 pure hourly hours. Rate increases remain a **future review**, not an assumption in today’s pricing.
+
+**Starting capacity (Year 1):** **20 billable hours/week** target; **15–16** realistic with a full-time day job.
+
+### Pre-quit readiness checklist
+
+Before leaving the day job (target: when Year 3 run rate supports it and gates pass):
+
+- [ ] **Cash runway:** [TBD — months of personal expenses in reserve; confirm with household budget]
+- [ ] **Recurring MRR floor:** Care plans at a level that covers baseline studio overhead even in a slow build quarter (Year 1 target: **$1,200–$1,325 MRR** is the floor to beat by quit time)
+- [ ] **Health insurance / benefits:** Replacement plan priced and started [TBD — confirm with CPA / actuals before making the jump]
+- [ ] **CPA tax estimate:** Solo full-year projection at expected gross, including SE tax [TBD — confirm with CPA / actuals before making the jump]
+- [ ] **Pipeline visibility:** Signed work or qualified proposals covering at least the next [TBD] months of target billable hours
+- [ ] **Fallback 1 rule understood:** If Year 3 gross is only **$80,000–$90,000**, **delay the jump** one year—do not force the transition
+
+---
+
+## 3. Carried-over offers, pricing, and guardrails
+
+All numbers below match the business plan and public site—**no unapproved pricing changes.**
+
+### Build packages
+
+| Package | Price range | Revision rounds | Timeline |
+| --- | --- | ---: | --- |
+| **Launch** | $2,400–$3,800 | 1 | 2–4 weeks |
+| **Growth** | $4,500–$7,500 | 2 | 4–8 weeks |
+| **Partner** | $8,000–$12,000+ | 2 | 6–12 weeks |
+
+### Care plans (month-to-month)
+
+Unused included hours **roll over one month**. Work beyond included hours: **$75/hour**, **client approval required**.
+
+| Tier | Price | Included hours/month |
+| --- | ---: | ---: |
+| **Essentials** | $125/month | 1 hour |
+| **Pro** | $275/month | 3 hours |
+| **Ongoing Partner** | $525/month | 6 hours |
+
+### Work mix & capacity
+
+- **1–3 concurrent build projects** plus growing monthly care plans
+- **$75/hour** baseline for overages and planning (see §2)
+- **20 billable hours/week** starting target; **15–16** realistic in Year 1 with day job
+
+### Policies & sales motion
+
+- **30-day** post-launch bug-fix warranty on every build
+- **Northwest Arkansas** primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US** clients welcome
+- **Payment terms:** **50%** deposit to schedule, **final 50% due when the site goes live**; optional **40/40/20** on larger builds
+- **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
+- Sell outcomes (calls, forms, bookings), not page counts; scope boundaries via revision limits
+
+### Target market
+
+- **Primary:** Local small businesses (home services, professional services, restaurants/retail, health/wellness)
+- **Secondary:** Churches, ministries, nonprofits, and mission-driven organizations (serve gladly; growth plan leads with primary verticals)
+
+---
+
+## 4. Explicit fallbacks (de-risking the jump)
+
+### Fallback 1 — Delay the jump
+
+If **Year 3 gross lands at $80,000–$90,000** (not the **$120,000–$150,000** transition band), **stay on the day job one more year** rather than forcing full-time solo income prematurely.
+
+Use the extra year to: raise MRR, tighten close rate, add **Growth**/**Partner** share, or increase billable hours—then re-run the pre-quit checklist.
+
+### Fallback 2 — Part-time consulting rate card
+
+Keep a **part-time consulting rate card** ready to spike income when a large client or short-term engagement appears—without changing published package prices.
+
+**Suggested card (aligned with approved $75/hour baseline):**
+
+| Offering | Rate / terms |
+| --- | --- |
+| **Hourly consulting / rescue work** | **$75/hour**, minimum 2-hour blocks, scope in writing |
+| **Day block** | e.g. 6 billable hours × $75 = **$450** (planning example; confirm in proposal) |
+| **Small audit + recommendations** | Fixed fee [TBD — scoped per engagement] |
+| **Emergency fix window** | Premium over **$75/hour** [TBD — only if offered; not on standard care plans] |
+
+Activate Fallback 2 when: a qualified lead needs **hours-only** work, a Partner-adjacent scope appears with a **tight deadline**, or Year 2–3 gross needs a **one-quarter boost** without discounting Launch/Growth/Partner packages.
+
+---
+
+## 5. Decision gates
+
+Concrete checkpoints tied to the numbers above. Adjust tactics; do not rewrite approved prices without explicit approval.
+
+### End of Year 1
+
+| Check | Pass | Review / pivot |
+| --- | --- | --- |
+| **Gross revenue** | Within **$22,000–$41,000** (ideally base **$31,450** or stretch) | Below **$22,350** conservative → reduce concurrent builds to **1**, narrow outreach, fix proposal/conversion before scaling |
+| **Year-end MRR** | **$1,200–$1,325** (4–5 plans) | Under **$1,200** → mandatory care upsell on every launch; revisit tier mix |
+| **Capacity** | Delivery within **15–16** billable hrs/week without chronic overrun | Overrun → enforce revision limits, fewer concurrent builds, or defer new launches |
+| **Pipeline** | Steady discovery calls and proposals | Thin pipeline → double local outreach; activate Fallback 2 only for qualified hourly scope |
+
+**Year 2 planning unlock:** Base-or-better gross **and** MRR on track → commit to **$70,000** baseline with chosen build vs. care emphasis.
+
+### End of Year 2
+
+| Check | Pass | Review / pivot |
+| --- | --- | --- |
+| **Gross revenue** | **≥ $70,000** baseline (beat = faster path to Year 3 band) | **< ~$60,000** → treat Year 3 as “extend bridge”: keep day job, push MRR and Partner/Growth mix |
+| **MRR floor** | Meaningfully above Year 1 (**$1,325+** MRR or equivalent ARR) | Flat MRR → Year 3 transition risk; prioritize Pro / Ongoing Partner |
+| **Referrals & conversion** | Repeatable (track acceptance rate and source) | One-off hero quarter → do not quit on a spike alone |
+| **Bandwidth** | Realistic path to **25–30+** studio billable hrs/week if pursuing full-time | If not → Year 3 stays part-time; defer quit date |
+
+**Mid-Year 2:** If gross run rate projects **< $65,000**, document whether problem is **pipeline**, **capacity**, or **pricing mix**—fix with packages and care, not ad-hoc discounts.
+
+### Mid / late Year 3 (quit vs. delay)
+
+| Check | Go (plan quit) | Fallback 1 (delay jump) |
+| --- | --- | --- |
+| **Gross run rate** | Tracking **$120,000–$150,000** annualized | Tracking **$80,000–$90,000** → **delay leaving day job one year** |
+| **Operating net band** | **~$96,000–$127,500** pre-tax operating net at 15–20% costs | Below band → keep W-2 income; grow MRR and project ASP |
+| **CPA + benefits** | Tax estimate and insurance replacement **[TBD]** completed | Any major **[TBD]** item unresolved → no quit date |
+| **Cash runway** | Meets household [TBD] target | Under target → Fallback 1 or Fallback 2 engagement |
+
+**Activate Fallback 2** when: Year 3 gross is **below $120,000** but a **short-term consulting or Partner-class engagement** could close the gap without breaking capacity, or when pipeline needs a **one-quarter revenue spike** before re-evaluating quit timing.
+
+**Do not merge “solo practice” with “hire help”:** Year 3 success is defined as **Drake full-time solo**, not a two-person agency.
+
+---
+
+## 6. Metrics to watch (all three years)
+
+Same family as the business plan—track monthly; use in gates above:
+
+- Discovery calls booked per month
+- Proposal acceptance rate
+- Average project value (build tier mix)
+- Monthly recurring revenue (care plans)
+- Lead-to-client conversion rate
+- Billable hours vs. **15–16** (Year 1) and higher targets (Year 2–3) — **assumptions to refine from actuals**, not external benchmarks
+
+---
+
+## Related documents
+
+- [`docs/business-plan.md`](./business-plan.md) — offers, policies, positioning
+- [`docs/year-one-revenue-model.md`](./year-one-revenue-model.md) — Year 1 quarterly math and scenarios (PR #7)
