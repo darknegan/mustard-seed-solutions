@@ -63,7 +63,7 @@ export class SolutionsComponent {
       name: 'Launch',
       tagline:
         'A professional first site for new ventures — shops, ministries, nonprofits — or anyone replacing a DIY page.',
-      price: '$2,400 – $3,800',
+      price: '$2,475 – $3,925',
       priceNote: 'one-time · 2–4 weeks',
       idealFor:
         'Solo leaders, small teams, new organizations, and anyone ready to look trustworthy online.',
@@ -90,7 +90,7 @@ export class SolutionsComponent {
       name: 'Growth',
       tagline:
         'For teams ready to turn more visitors into real action — calls, signups, registrations, and bookings.',
-      price: '$4,500 – $7,500',
+      price: '$4,650 – $7,725',
       priceNote: 'one-time · 4–8 weeks',
       idealFor:
         'Established shops, churches, and nonprofits investing in clearer paths for visitors and stronger local visibility.',
@@ -118,7 +118,7 @@ export class SolutionsComponent {
       id: 'partner',
       name: 'Partner',
       tagline: 'Heavier builds: multiple services, multiple locations, or a growing brand.',
-      price: '$8,000 – $12,000+',
+      price: '$8,250 – $12,375+',
       priceNote: 'one-time build · price matches the scope',
       idealFor:
         'Multiple locations, campuses, franchises, ministries, or organizations with a lot to show.',
@@ -235,25 +235,25 @@ export class SolutionsComponent {
     {
       icon: 'pi pi-pen-to-square',
       name: 'Copywriting sprint',
-      price: '+$750',
+      price: '+$775',
       summary: 'Polished text for up to five pages, written in your voice.',
     },
     {
       icon: 'pi pi-images',
       name: 'Local photo day',
-      price: '+$600',
+      price: '+$625',
       summary: 'A half day of on-site photos in Northwest Arkansas so your site shows the real you, not only stock images.',
     },
     {
       icon: 'pi pi-shopping-cart',
       name: 'Online store add-on',
-      price: '+$1,200',
+      price: '+$1,250',
       summary: 'Up to 25 products with checkout through Stripe or Square, plus tax and inventory where needed.',
     },
     {
       icon: 'pi pi-send',
       name: 'Welcome email series',
-      price: '+$500',
+      price: '+$525',
       summary: 'Five follow-up emails for new sign-ups, connected to the contact or email system you use.',
     },
   ];

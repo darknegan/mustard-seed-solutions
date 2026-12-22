@@ -52,7 +52,7 @@ Year 2 is deliberately **not** locked to a single build-vs.-care recipe. Drake a
 
 | Direction | Rough logic (planning only) |
 | --- | --- |
-| **More builds** | Higher close count and/or more **Growth** ($4,500–$7,500) and **Partner** ($8,000–$12,000+) in the blend |
+| **More builds** | Higher close count and/or more **Growth** ($4,650–$7,725 / **~$4,500–$7,500** ACH) and **Partner** ($8,250–$12,375+ / **~$8,000–$12,000+** ACH) in the blend |
 | **More recurring** | Grow active care plans and **Pro** / **Ongoing Partner** tiers; builds become fewer but MRR floor rises |
 | **Capacity step-up** | Move toward **25–30+ billable hours/week** on studio work (still solo) if day job allows |
 
@@ -149,9 +149,9 @@ All numbers below match the business plan and public site—**no unapproved pric
 
 | Package | Price range | Revision rounds | Timeline |
 | --- | --- | ---: | --- |
-| **Launch** | $2,400–$3,800 | 1 | 2–4 weeks |
-| **Growth** | $4,500–$7,500 | 2 | 4–8 weeks |
-| **Partner** | $8,000–$12,000+ | 2 | 6–12 weeks |
+| **Launch** | $2,475–$3,925 (**~$2,400–$3,800** ACH) | 1 | 2–4 weeks |
+| **Growth** | $4,650–$7,725 (**~$4,500–$7,500** ACH) | 2 | 4–8 weeks |
+| **Partner** | $8,250–$12,375+ (**~$8,000–$12,000+** ACH) | 2 | 6–12 weeks |
 
 ### Care plans (month-to-month)
 

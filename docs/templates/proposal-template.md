@@ -28,9 +28,9 @@ Choose one primary tier (fixed price or narrow range within the band below). Out
 
 | Option | Investment (one-time) | Typical timeline | Revision rounds |
 | --- | --- | --- | ---: |
-| ☐ **Launch** | **$2,400–$3,800** | 2–4 weeks | **1** |
-| ☐ **Growth** | **$4,500–$7,500** | 4–8 weeks | **2** |
-| ☐ **Partner** | **$8,000–$12,000+** | 6–12 weeks | **2** |
+| ☐ **Launch** | **$2,475–$3,925** (card / standard); **~$2,400–$3,800** with ACH | 2–4 weeks | **1** |
+| ☐ **Growth** | **$4,650–$7,725**; **~$4,500–$7,500** with ACH | 4–8 weeks | **2** |
+| ☐ **Partner** | **$8,250–$12,375+**; **~$8,000–$12,000+** with ACH | 6–12 weeks | **2** |
 
 **Selected tier:** [Launch / Growth / Partner]  
 **Agreed fixed price:** $[Amount] (within the range above)
@@ -43,10 +43,10 @@ Add only if they help this project (priced as on the live site):
 
 | Add-on | Price | ☐ |
 | --- | --- | --- |
-| Copywriting sprint (polished text for up to five pages) | **+$750** | ☐ |
-| Local photo day (half day on-site in Northwest Arkansas) | **+$600** | ☐ |
-| Online store add-on (up to 25 products; Stripe or Square checkout) | **+$1,200** | ☐ |
-| Welcome email series (five follow-up emails wired to your contact/email tool) | **+$500** | ☐ |
+| Copywriting sprint (polished text for up to five pages) | **+$775** (**~$750** with ACH) | ☐ |
+| Local photo day (half day on-site in Northwest Arkansas) | **+$625** (**~$600** with ACH) | ☐ |
+| Online store add-on (up to 25 products; Stripe or Square checkout) | **+$1,250** (**~$1,200** with ACH) | ☐ |
+| Welcome email series (five follow-up emails wired to your contact/email tool) | **+$525** (**~$500** with ACH) | ☐ |
 
 **Add-ons selected:** [List or “None”]  
 **Revised total (package + add-ons):** $[Amount]
@@ -124,7 +124,7 @@ Invoices are sent through **Stripe**. Amounts below are **standard quoted prices
 
 **Larger builds (optional):** For Partner-scale work, we may use **40%** deposit, **40%** at an agreed mid-milestone, **20%** at go-live—only if initialed here:
 
-☐ **40/40/20 applies** — Mid milestone: [Description] — $[Amount] due [Date/trigger]
+☐ **40/40/20 applies** — Mid milestone: [Description] — **$[Amount]** standard / **$[3% ACH discount mid amount]** with ACH due [Date/trigger]
 
 ---
 

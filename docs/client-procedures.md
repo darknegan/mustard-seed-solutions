@@ -21,7 +21,7 @@ Use the intro call to qualify fit and set honest expectations—**no charge** fo
 
 1. Business goals and ideal customers; success outcomes (**calls, form leads, bookings**).
 2. Current site pain points and timeline urgency.
-3. Rough **package tier** fit: **Launch** ($2,400–$3,800), **Growth** ($4,500–$7,500), or **Partner** ($8,000–$12,000+).
+3. Rough **package tier** fit: **Launch** ($2,475–$3,925 standard / **~$2,400–$3,800** with ACH), **Growth** ($4,650–$7,725 / **~$4,500–$7,500** ACH), or **Partner** ($8,250–$12,375+ / **~$8,000–$12,000+** ACH).
 4. **NWA local** vs. **remote US** workflow (async updates, asset delivery, milestone calls).
 5. Decision process and budget range; recommend proposal vs. paid discovery as the next step.
 
@@ -29,7 +29,7 @@ Aligned with the business plan discovery framework: clarify goals, pain points, 
 
 ### Paid discovery (larger custom builds)
 
-Before quoting a **fixed build price** for larger custom work—especially **Partner** ($8,000–$12,000+)—use **paid discovery** (deeper planning workshops, expanded sitemaps, written scope). Smaller **Launch** / **Growth** projects typically move from the free intro call straight to a fixed proposal when scope is clear.
+Before quoting a **fixed build price** for larger custom work—especially **Partner** ($8,250–$12,375+ standard)—use **paid discovery** (deeper planning workshops, expanded sitemaps, written scope). Smaller **Launch** / **Growth** projects typically move from the free intro call straight to a fixed proposal when scope is clear.
 
 ### Red flags / polite decline
 
@@ -75,9 +75,9 @@ Keep sales lightweight:
 
 | Package | Price range | Timeline | Revision rounds |
 | --- | --- | --- | ---: |
-| **Launch** | $2,400–$3,800 | 2–4 weeks | 1 |
-| **Growth** | $4,500–$7,500 | 4–8 weeks | 2 |
-| **Partner** | $8,000–$12,000+ | 6–12 weeks | 2 |
+| **Launch** | $2,475–$3,925 (card / standard); **~$2,400–$3,800** ACH | 2–4 weeks | 1 |
+| **Growth** | $4,650–$7,725; **~$4,500–$7,500** ACH | 4–8 weeks | 2 |
+| **Partner** | $8,250–$12,375+; **~$8,000–$12,000+** ACH | 6–12 weeks | 2 |
 
 Sell **outcomes** (calls, forms, bookings); keep scope clear—do not discount packages; offer smaller scoped entry or add-ons instead.
 

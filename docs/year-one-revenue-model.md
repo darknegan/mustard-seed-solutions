@@ -9,7 +9,7 @@ Approved planning assumptions for Drake’s first year of studio revenue. Packag
 | **Baseline hourly rate** (extra work beyond care-plan hours; client approval required) | **$75/hour** |
 | **Weekly capacity** | **20 billable hours/week** target; **15–16 realistic billable hours/week** after sales, admin, and non-billable overhead |
 | **Workload mix** | **1–3 concurrent build projects** plus growing monthly care plans |
-| **Build planning anchor** | **~$3,000 average** per closed build (mostly Launch in range **$2,400–$3,800**; occasional **Growth** $4,500–$7,500 or **Partner** $8,000–$12,000+ changes the blend) |
+| **Build planning anchor** | **~$3,000 average ACH** per closed build (**~$3,093 standard** card quote — listed build prices are **~3% higher** so ACH after the **3% discount** hits the target service rate); mostly Launch **~$2,400–$3,800** ACH (**$2,475–$3,925** standard); occasional **Growth** or **Partner** changes the blend |
 | **Care-plan ramp** | Grow to **4–5 active care plans by year end** |
 
 **Care-plan tiers (fixed):**
@@ -29,6 +29,8 @@ Care plans are **month-to-month**; **unused included hours roll over one month**
 - **Service area:** Northwest Arkansas primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US clients** welcome
 - **Payment terms:** **50%** deposit to schedule, **50%** when the site goes live (optional **40/40/20** on larger builds). **Build invoices:** standard quoted price for card; **3% ACH bank-transfer discount** when client pays via Stripe ACH on deposit / milestone / final invoices (ACH-only on discounted invoices). **Standard build quotes incorporate ~3%** so the ACH-discounted amount aligns with modeled build revenue targets. Care plans: standard price via ACH or card (no ACH discount).
 - **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
+
+**Revenue model note:** §3 **build revenue and averages use ACH-equivalent target prices** (e.g. **~$3,000** avg close = **~$3,000** collected when the client pays builds via ACH). **Standard listed quotes** are **~3% higher** (e.g. **~$3,093**) so clients paying by **card** cover processing without a surcharge; **no change** to Conservative / Base / Stretch totals when most builds settle at ACH-discounted amounts.
 
 ---
 

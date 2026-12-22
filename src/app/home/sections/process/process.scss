@@ -63,6 +63,20 @@
   font-weight: 700;
 }
 
+.process__payment-note {
+  margin: 28px auto 0;
+  max-width: 36rem;
+  text-align: center;
+  padding: 14px 20px;
+  border-radius: var(--mss-radius-lg);
+  border: 1px solid var(--mss-border-subtle);
+  background: color-mix(in oklab, var(--mss-bg-card) 88%, transparent);
+
+  strong {
+    color: var(--mss-text-primary);
+  }
+}
+
 .process__stats {
   margin: 12px 0 0;
   display: grid;
