@@ -38,7 +38,7 @@ As discussed, here’s your proposal for [short outcome goal, e.g., a site that 
 
 **Summary:** [Package tier] · **$[Total]** · about **[timeline]** · **[1 or 2] revision round(s)**
 
-When you’re ready: sign via the e-sign link, then pay the **50% deposit** on the Stripe invoice I’ll send right after (cards or ACH). That books your build slot.
+When you’re ready: sign via the e-sign link, then pay the **50% deposit** on the Stripe invoice I’ll send right after—that books your build slot. On that invoice link, **bank transfer (ACH)** is there if that’s easiest; **card** works too.
 
 Questions? Reply here—I’m happy to clarify what’s included and what isn’t.
 
@@ -57,13 +57,28 @@ We’re officially on the calendar—thank you for signing and for the deposit.
 
 **Next steps:**
 
-1. **Stripe deposit** — if you haven’t yet: [invoice link] (already paid? You’re set.)
+1. **Deposit invoice** — if you haven’t yet: [invoice link] (**bank transfer (ACH)** or **card** on the Stripe page). Already paid? You’re set.
 2. **Onboarding checklist** — [link to duplicate onboarding doc or attached PDF]: logo, copy/photos, and logins for accounts in **your name** (domain, DNS, analytics, etc.).
 3. **Kickoff call** — book here: [scheduling link] (or we’re set for **[Date/time]**).
 
 Target go-live window for your package is about **[X–Y weeks]** from kickoff, assuming materials and feedback stay on track.
 
 Glad to be building with you,  
+Drake
+
+---
+
+## 3b. Mid-milestone build invoice (40/40/20 or custom)
+
+**Subject:** Milestone invoice — [Business Name]
+
+Hi [First name],
+
+Per our agreement, **$[Amount]** is due for **[milestone name]** on your build.
+
+**Stripe invoice:** [link] — on that page, **bank transfer (ACH)** is there if that’s easiest; **card** works too.
+
+Thanks for keeping us moving,  
 Drake
 
 ---
@@ -193,7 +208,7 @@ Hi [First name],
 - **Accounts & files:** You own domain, hosting, analytics, and CMS logins—we’ve confirmed access is in your name.  
 - **Warranty:** **30-day bug-fix warranty** runs **[Start date] through [End date]** (fixes for build defects—not new features or content edits).
 
-**Final payment:** **50%** balance due at go-live — Stripe invoice: [link] (cards or ACH). Once paid, you’re all set on ownership and files.
+**Final payment:** **50%** balance due at go-live — Stripe invoice: [link]. Open the link and use **bank transfer (ACH)** if that’s easiest, or **card** if you prefer. Once paid, you’re all set on ownership and files.
 
 If anything feels broken from launch, reply here—warranty covers implementation bugs.
 

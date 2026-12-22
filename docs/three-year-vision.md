@@ -77,9 +77,23 @@ Reaching **$120,000–$150,000** gross as a solo operator typically requires a *
 
 ## 2. Profit & solo economics (planning context)
 
+### Known baseline fixed costs (Years 1–3)
+
+Verified studio overhead from [`docs/year-one-revenue-model.md`](./year-one-revenue-model.md) §6 (client site hosting stays in **client-owned** Cloudflare accounts):
+
+| Item | Year 1 | Years 2–3 (annual) |
+| --- | ---: | ---: |
+| GoDaddy domain + business email | **$58.47** | **$107.88** ($0 domain renewal + **$107.88** email) |
+| Claude Pro + annual Grok Premium | **$540** | **$540** |
+| Cloudflare (studio) | **$0** (Free) or **$60** if Workers Paid | Same |
+| Arkansas LLC | **$45** filing (optional) | **$150** franchise tax (if LLC formed) |
+| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (ACH-preferred vs all-card) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** encourage **ACH on build invoices**; cards stay optional (see year-one doc §6) |
+
+Year **1** known fixed overhead (**~$598–$704** depending on LLC / Workers Paid) is **well below** the **15–20% of gross** operating band used for Year **3** (**$18,000–$30,000** on **$120k–$150k** gross). That ceiling leaves room as revenue scales for **CPA, liability insurance, paid tools, and Stripe**—items still **`[TBD — confirm actual quotes]`** or quoted at higher volume.
+
 ### Operating costs (modeled band only)
 
-Solo operating costs (tools, hosting pass-throughs, basic insurance, software, LLC/admin—not personal taxes or benefits) are estimated at **15–20% of gross**.
+Solo operating costs (tools, hosting pass-throughs, basic insurance, software, LLC/admin—not personal taxes or benefits) are estimated at **15–20% of gross** for **full-time-scale** revenue; Year 1 actual fixed lines above are the starting floor.
 
 | Gross (Year 3 target) | At 20% operating cost | At 15% operating cost | **Pre-tax operating net** |
 | --- | ---: | ---: | ---: |
@@ -96,9 +110,10 @@ The following are **not** invented in this document—use a CPA and real quotes:
 | --- | --- |
 | Federal/state income tax | **[TBD — confirm with CPA / actuals before making the jump]** |
 | Self-employment tax | **[TBD — confirm with CPA / actuals before making the jump]** |
+| Tax reserve planning band | **25–30% of net business profit** set aside (stacks on W-2); **[TBD — confirm exact rate and quarterly estimates with CPA]** |
 | Health insurance & benefits replacement | **[TBD — confirm with CPA / actuals before making the jump]** |
 | Retirement contributions | **[TBD — confirm with CPA / actuals before making the jump]** |
-| Actual software, LLC, insurance, and equipment line items | **[TBD — confirm with CPA / actuals before making the jump]** |
+| CPA / bookkeeping, liability insurance, e-sign upgrades | **[TBD — confirm actual quotes]** (baseline software + AR LLC fees in §2 sub-table) |
 
 ### Hourly planning math ($75/hour baseline—today’s approved rate)
 

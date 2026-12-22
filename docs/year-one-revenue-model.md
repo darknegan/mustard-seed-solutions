@@ -188,20 +188,85 @@ These are **internal planning assumptions to measure**, not market benchmarks. R
 
 ## 6. Expense & net-margin notes
 
-Do **not** treat margin as final until actual expenses are filled in. Categories to track (amounts are placeholders only):
+Verified **Year-one actuals** and **2026 published fee schedules** below. **CPA / bookkeeping, liability insurance, and e-sign upgrades** stay **`[TBD — confirm actual quotes]`** until quoted. Treat net margin as **planning math**, not tax or legal advice.
 
-| Category | Year-one budget |
+### Known fixed costs (verified)
+
+| Category | Year-one amount | Notes |
+| --- | ---: | --- |
+| **Cloudflare / hosting (studio)** | **$0** | **Free** plan — static assets unlimited; dynamic Worker requests up to **100,000/day**, **10 ms** CPU, **3,000** build min/mo, **1** concurrent build. Upgrade to **Workers Paid** (**$5/month = $60/year**) only if limits are hit. **Client sites** live in **client-owned** Cloudflare accounts. |
+| **Domains & business email (GoDaddy)** | **$58.47** | Per Drake’s **4/22/2026** sheet: **$45.99** domain + **$11.88** email + **$0.60** tax. Renews **Years 2–3** at **$107.88/year** (**$0** domain + **$107.88** email). |
+| **Software subscriptions** | **$540** | **$45/month** — **Claude Pro** **$20/month** (**$240/year**) + **Grok Premium** annual at start of year **$300/year** (**$25/month**). E-sign tool: free tier or **`[TBD]`** if upgraded. |
+| **Arkansas LLC formation (optional Year 1)** | **$45** or **$0** | **$45** online (**Form LL-01**). **$150/year** Annual LLC Franchise Tax Report due **May 1** starting the **following** year (Years 2–3 planning). |
+| **CPA / bookkeeping & liability insurance** | **[TBD — confirm actual quotes]** | Not modeled in fixed-cost totals. |
+
+**Year-one known fixed overhead (studio only):**
+
+| LLC filed in Year 1? | Cloudflare | **Total fixed** |
+| --- | ---: | ---: |
+| No LLC; Free plan | $0 | **$598.47** ($58.47 + $540) |
+| Yes (**$45** filing); Free plan | $0 | **$643.47** ($598.47 + $45) |
+| No LLC; Workers Paid | $60 | **$658.47** |
+| Yes; Workers Paid | $60 | **$703.47** |
+
+Tables below use **$598.47** (no LLC, Free Cloudflare) unless noted.
+
+### Payment processing (Stripe — US published rates, Dec 2026)
+
+| Method | Rate |
 | --- | --- |
-| Cloudflare / hosting (client + studio) | [TBD — fill in actuals] |
-| Domains & business email | [TBD — fill in actuals] |
-| Software subscriptions (design, PM, accounting) | [TBD — fill in actuals] |
-| Payment processing (Stripe / card fees) | [TBD — fill in actuals] |
-| LLC, accounting, insurance | [TBD — fill in actuals] |
-| Tax reserve (federal / state / self-employment) | [TBD — fill in actuals] |
+| US cards | **2.9% + $0.30** per successful charge |
+| ACH Direct Debit | **0.8%**, **capped at $5.00** per debit |
+| One-off **Stripe Invoicing** (Starter) | **+0.4%** on invoiced amount (build deposits / finals) |
+| Recurring **Stripe Billing** (care plans) | **+0.7%** on subscription volume (**replaces** 0.4%, **not** stacked) |
 
-**Net margin (when actuals exist):**
+**Modeled blends for §3 gross revenue:**
 
-`Net ≈ (year-one total revenue from §3) − (sum of expenses above) − (estimated tax on net profit)`
+| Scenario | Gross (§3) | Build contract total | Care cash total |
+| --- | ---: | ---: | ---: |
+| Conservative | $22,350 | $17,300 (6 builds) | $5,050 |
+| Base | $31,450 | $24,000 (8 builds) | $7,450 |
+| Stretch | $40,975 | $31,000 (8 builds) | $9,975 |
+
+**Assumptions:** Builds bill **50% / 50%** on Invoicing; care charges **monthly** on Billing. Fee math uses quarterly build and care totals from §3 and the care ramp in §4 (monthly invoice counts: Conservative **20**, Base **32**, Stretch **39**).
+
+| Scenario | **All-card** (~**3.3%** builds + ~**3.6%** care + **$0.30**/charge) | **ACH-preferred on builds** (ACH + 0.4% invoicing on **$1,500+** halves → **$5** ACH cap; care stays card) | **Build-fee savings (ACH vs card)** |
+| --- | ---: | ---: | ---: |
+| Conservative | **$762** | **$317** | **~$445** |
+| Base | **$1,075** | **$454** | **~$621** |
+| Stretch | **$1,399** | **$575** | **~$824** |
+
+Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. care mix. ACH on **$1,500+** build invoices (typical **50%** installments on **$3,000** Launch closes) avoids **~2.1%+** card spread vs. ACH+capped fees — **~$500–$800/year** at Base/Stretch build volume if clients pay builds by ACH.
+
+**Studio policy (aligned with ACH-preferred column above):** Encourage **Stripe ACH** on **build** invoices (deposit, mid-milestone, final); keep **cards** available. Client-facing wording lives in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—no fee talk to clients.
+
+**Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,050 × 3.6% + 20 × $0.30 = **$187.80**; total **$762.30** (rounded **$762**).
+
+### Tax reserve (planning band — not CPA advice)
+
+Set aside **25–30% of net business profit** in a separate tax savings account. Studio profit stacks on top of W-2 income (marginal federal bracket + self-employment tax + Arkansas state tax). **`[TBD — confirm exact rate and quarterly estimates with CPA]`**
+
+### Year-one estimated net (Conservative / Base / Stretch)
+
+**Gross revenue** from §3. **Fixed** = **$598.47** (no AR LLC filing; Free Cloudflare). **Pre-tax operating net** = gross − fixed − Stripe (range). **Illustrative 30% tax reserve** shown; use **25–30%** band per CPA. **CPA, insurance, and e-sign** upgrades **not** deducted below.
+
+| Line | Conservative | Base | Stretch |
+| --- | ---: | ---: | ---: |
+| **Gross revenue** | $22,350 | $31,450 | $40,975 |
+| **Known fixed costs** | $598.47 | $598.47 | $598.47 |
+| **Estimated Stripe fees** | $317 – $762 | $454 – $1,075 | $575 – $1,399 |
+| **Estimated pre-tax operating net**¹ | $20,989 – $21,435 | $29,777 – $30,398 | $38,978 – $39,802 |
+| **Illustrative 30% tax reserve** | $6,297 – $6,430 | $8,933 – $9,119 | $11,693 – $11,941 |
+| **Estimated after-tax take-home**² | $14,692 – $15,004 | $20,844 – $21,278 | $27,285 – $27,861 |
+
+¹ If **$45** AR LLC is filed in Year 1, subtract **$45** from pre-tax net (e.g. Conservative **$20,945 – $21,390**).  
+² Planning estimate only; actual tax depends on W-2, deductions, and **`[TBD — confirm with CPA]`**. **CPA / liability insurance** quotes not included.
+
+**Net margin formula:**
+
+`Pre-tax operating net ≈ (year-one total revenue from §3) − (known fixed costs) − (Stripe fees)`
+
+`After-tax planning cash ≈ pre-tax operating net − (25–30% tax reserve band)`
 
 Payment timing: **50% deposits** improve cash before delivery; care plans smooth months between launches. Reconcile quarterly against **195–208 realistic billable hours** so care + builds do not outrun capacity.
 

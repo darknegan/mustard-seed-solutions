@@ -90,7 +90,7 @@ Sell **outcomes** (calls, forms, bookings); keep scope clear—do not discount p
 A build enters the production queue **only after both**:
 
 1. **Signed contract** (e-signature completed).
-2. **50% deposit paid** via **Stripe invoice** (cards + ACH).
+2. **50% deposit paid** via **Stripe invoice** (ACH bank transfer preferred; card also accepted).
 
 On larger builds (especially Partner), optional **40/40/20** milestone billing may replace 50/50—document milestones in the contract.
 
@@ -184,7 +184,9 @@ Document dates in the project log so expectations stay fair for both sides.
 
 ### Stripe invoices (all project billing)
 
-- Send invoices through **Stripe** (cards + ACH).
+- Send invoices through **Stripe**.
+- **Build invoices** (50% deposit, optional **40/40/20** mid-milestone, and final 50% / go-live): **Stripe ACH Direct Debit (bank transfer)** is the **preferred** payment method—it keeps processing lean on typical **$1,500+** installments while **credit/debit cards stay enabled** for clients who prefer card. Mention this gently on invoice emails (see [`templates/client-emails.md`](./templates/client-emails.md)); do **not** quote fee percentages to clients.
+- **Care-plan invoices:** Smaller monthly recurring charges—**ACH or card** is fine; no strong preference needed in client copy.
 - Match contract schedule; do not start net-new billable scope without approval.
 
 ### Standard build schedule
@@ -225,7 +227,7 @@ Before DNS cutover or public launch:
 
 ### Final payment
 
-- Collect **final 50%** (or remaining milestone) via **Stripe** **at go-live**, before or concurrent with final DNS cutover and handoff—per contract.
+- Collect **final 50%** (or remaining milestone) via **Stripe** **at go-live**, before or concurrent with final DNS cutover and handoff—per contract. Same **ACH-preferred, card-available** approach as deposit and mid-milestone build invoices.
 
 ### Handoff packet
 
