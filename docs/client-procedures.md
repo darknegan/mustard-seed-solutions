@@ -226,7 +226,7 @@ Bill automatically via **Stripe recurring billing**:
 
 **Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. Care plans are **month-to-month**; **unused included hours roll over one month** on **Pro** and **Elite**. Extra hours: **$75/hour**, **client approval first**. Standard monthly price via **ACH or card** — **no ACH discount** on care.
 
-**Feature add-ons** for existing sites (lead capture, content, growth tools, analytics) — see [`docs/business-plan.md`](./business-plan.md). Sites **not** built by the studio: **paid compatibility check** or **$75/hour** scope before a fixed quote.
+**Monthly care plan add-ons** (lead capture, content, growth tools, analytics) stack on any active care tier — see [`docs/business-plan.md`](./business-plan.md). If the underlying feature is **not built yet**, scope **initial setup separately** (fixed quote or **$75/hour**) before the monthly add-on starts.
 
 ---
 

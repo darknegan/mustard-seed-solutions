@@ -129,43 +129,18 @@ Priced at standard (card) amounts; **3% ACH discount** applies when bundled on A
 | Online store add-on (up to 25 products) | **+$1,250** | **~$1,200** |
 | Welcome email series (five emails) | **+$525** | **~$500** |
 
-## Feature add-ons (existing websites & care plans)
+## Monthly care plan add-on packages
 
-For sites already live — whether Mustard Seed built them or not. Priced from **$75/hour** when scoped hourly; fixed ranges below when scope is clear.
+**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Pricing reflects roughly **1–2 hours/month** of ongoing work at the **$75/hour** baseline.
 
-**Third-party sites:** For existing websites **not** originally built by Mustard Seed Solutions, start with a **quick paid compatibility check** or hourly scope (**$75/hour**) before quoting a fixed fee.
+**Initial build or setup:** If the client does not yet have the underlying feature or integration, **initial build/setup is scoped separately** (fixed quote or **$75/hour**) before the monthly add-on covers ongoing management and updates.
 
-### Bucket 1 — Lead Capture & Payments
-
-| Feature | Typical fixed range |
-| --- | ---: |
-| Multi-step lead intake or CRM-connected forms | **$375–$600** |
-| Interactive quote or service estimator calculators | **$600–$1,050** |
-| Stripe payment, deposit, or donation checkouts | **$450–$750** |
-
-### Bucket 2 — Content & Media
-
-| Feature | Typical fixed range |
-| --- | ---: |
-| Filterable project galleries and portfolios | **$600–$900** |
-| Blogs and resource hubs | **$600–$900** |
-| Seasonal or promo landing page sprints | **$225–$300** per page |
-
-### Bucket 3 — Growth Tools
-
-| Feature | Typical fixed range |
-| --- | ---: |
-| Online booking, scheduling, or rental availability systems | **$450–$900** |
-| Local SEO and Google Business Profile monthly upkeep | **$100–$150/month** |
-| Automated Google review and reputation setup | **$300–$450** |
-
-### Bucket 4 — Analytics
-
-| Feature | Typical fixed range |
-| --- | ---: |
-| Traffic and conversion tracking setup — goals, funnels, view-to-purchase tracking | **$300–$525** setup |
-| Heatmaps and user-behavior tracking setup | **$150–$300** setup |
-| Plain-English monthly report on what’s trending and driving sales | **$100–$150/month** recurring add-on |
+| Package | Monthly add-on | Ongoing service |
+| --- | ---: | --- |
+| **Lead Capture & Payments** | **+$100/month** | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
+| **Content & Media** | **+$150/month** | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
+| **Growth Tools** | **+$150/month** | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
+| **Analytics** | **+$125/month** | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
 
 ## Post-Launch Warranty
 

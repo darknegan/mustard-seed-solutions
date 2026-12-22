@@ -246,32 +246,35 @@
         Extra work beyond included hours is <strong>$75 per hour</strong>, only after you approve it.
       </p>
 
-      <div class="solutions__addons solutions__addons--care" aria-label="Feature add-ons for existing sites">
+      <div
+        class="solutions__addons solutions__addons--care"
+        id="monthly-care-addons"
+        aria-label="Monthly care plan add-on packages"
+      >
         <div class="solutions__addons-head">
-          <span class="mss-eyebrow mss-eyebrow--orange">Feature add-ons</span>
-          <h3 class="mss-h2">Add capabilities to a site you already have.</h3>
+          <span class="mss-eyebrow mss-eyebrow--orange">Monthly add-on packages</span>
+          <h3 class="mss-h2">Stack ongoing help on top of any care plan.</h3>
           <p class="mss-body mss-text-secondary">
-            Priced from <strong>$75 per hour</strong> when we scope hourly, or fixed ranges below when scope is clear.
-            Site not built by us? Start with a quick <strong>paid compatibility check</strong> at $75/hr before a fixed quote.
+            Each package is <strong>month-to-month</strong> on top of Essentials, Pro, or Elite — billed at
+            the standard monthly price via bank transfer or card (about
+            <strong>1–2 hours/month</strong> of ongoing work at <strong>$75 per hour</strong>).
+            Feature not live yet? We quote <strong>initial build or setup separately</strong> (fixed scope or
+            $75/hr) before the monthly add-on handles ongoing management and updates.
           </p>
         </div>
-        <div class="solutions__buckets">
-          @for (bucket of featureBuckets; track bucket.id) {
-            <div class="bucket">
-              <div class="bucket__head">
-                <div class="bucket__icon" aria-hidden="true">
-                  <i [class]="bucket.icon"></i>
-                </div>
-                <h4 class="bucket__title mss-h4">{{ bucket.title }}</h4>
+        <div class="solutions__addons-grid solutions__addons-grid--care">
+          @for (addon of monthlyCareAddOns; track addon.id) {
+            <div class="addon addon--care">
+              <div class="addon__icon" aria-hidden="true">
+                <i [class]="addon.icon"></i>
               </div>
-              <ul class="bucket__list">
-                @for (item of bucket.items; track item.name) {
-                  <li class="bucket__item">
-                    <span class="bucket__item-name">{{ item.name }}</span>
-                    <span class="bucket__item-price">{{ item.price }}</span>
-                  </li>
-                }
-              </ul>
+              <div class="addon__body">
+                <div class="addon__row">
+                  <h4 class="addon__name">{{ addon.name }}</h4>
+                  <span class="addon__price">{{ addon.price }}</span>
+                </div>
+                <p class="addon__summary mss-body-sm mss-text-secondary">{{ addon.summary }}</p>
+              </div>
             </div>
           }
         </div>

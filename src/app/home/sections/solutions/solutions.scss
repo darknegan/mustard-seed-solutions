@@ -543,72 +543,18 @@
   margin-top: 48px;
 }
 
-.solutions__buckets {
-  display: grid;
+.solutions__addons-grid--care {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
 }
 
-.bucket {
-  padding: 22px;
-  background: var(--mss-bg-card);
-  border: 1px solid var(--mss-border-subtle);
-  border-radius: var(--mss-radius-lg);
-}
-
-.bucket__head {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-
-.bucket__icon {
-  flex-shrink: 0;
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
+.addon--care .addon__icon {
   background: rgba(14, 165, 233, 0.12);
   color: var(--mss-sky);
   border: 1px solid rgba(14, 165, 233, 0.28);
-  font-size: 15px;
 }
 
-.bucket__title {
-  margin: 0;
-}
-
-.bucket__list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.bucket__item {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 14px;
-  line-height: 1.45;
-}
-
-.bucket__item-name {
-  color: var(--mss-text-secondary);
-  flex: 1;
-}
-
-.bucket__item-price {
-  font-weight: 700;
-  font-size: 13px;
-  color: var(--mss-text-primary);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+.addon--care .addon__price {
+  color: var(--mss-sky);
 }
 
 /* =============== Care reassure row =============== */
@@ -686,8 +632,7 @@
     margin-inline: auto;
   }
   .solutions__tech-grid,
-  .solutions__addons-grid,
-  .solutions__buckets {
+  .solutions__addons-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .solutions__reassure {
@@ -708,8 +653,7 @@
     padding: 10px 12px;
   }
   .solutions__tech-grid,
-  .solutions__addons-grid,
-  .solutions__buckets {
+  .solutions__addons-grid {
     grid-template-columns: 1fr;
   }
 }

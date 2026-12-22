@@ -46,16 +46,12 @@ interface AddOn {
   readonly summary: string;
 }
 
-interface FeatureBucketItem {
-  readonly name: string;
-  readonly price: string;
-}
-
-interface FeatureBucket {
+interface MonthlyCareAddOn {
   readonly id: string;
-  readonly title: string;
+  readonly name: string;
   readonly icon: string;
-  readonly items: readonly FeatureBucketItem[];
+  readonly price: string;
+  readonly summary: string;
 }
 
 @Component({
@@ -211,46 +207,38 @@ export class SolutionsComponent {
     },
   ];
 
-  protected readonly featureBuckets: readonly FeatureBucket[] = [
+  protected readonly monthlyCareAddOns: readonly MonthlyCareAddOn[] = [
     {
       id: 'lead-capture',
-      title: 'Lead capture & payments',
+      name: 'Lead Capture & Payments',
       icon: 'pi pi-wallet',
-      items: [
-        { name: 'Multi-step lead intake or CRM-connected forms', price: '$375–$600' },
-        { name: 'Interactive quote or service estimator calculators', price: '$600–$1,050' },
-        { name: 'Stripe payment, deposit, or donation checkouts', price: '$450–$750' },
-      ],
+      price: '+$100 / mo',
+      summary:
+        'Ongoing management and updates for multi-step intake or CRM-connected forms, quote and estimator calculators, and Stripe payment, deposit, or donation checkout flows.',
     },
     {
       id: 'content-media',
-      title: 'Content & media',
+      name: 'Content & Media',
       icon: 'pi pi-image',
-      items: [
-        { name: 'Filterable project galleries and portfolios', price: '$600–$900' },
-        { name: 'Blogs and resource hubs', price: '$600–$900' },
-        { name: 'Seasonal or promo landing page sprints', price: '$225–$300 / page' },
-      ],
+      price: '+$150 / mo',
+      summary:
+        'Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages.',
     },
     {
       id: 'growth-tools',
-      title: 'Growth tools',
+      name: 'Growth Tools',
       icon: 'pi pi-calendar',
-      items: [
-        { name: 'Online booking, scheduling, or rental availability', price: '$450–$900' },
-        { name: 'Local search & Google Business Profile upkeep', price: '$100–$150 / mo' },
-        { name: 'Automated Google review and reputation setup', price: '$300–$450' },
-      ],
+      price: '+$150 / mo',
+      summary:
+        'Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local search updates, and automated Google review and reputation workflows.',
     },
     {
       id: 'analytics',
-      title: 'Analytics',
+      name: 'Analytics',
       icon: 'pi pi-chart-bar',
-      items: [
-        { name: 'Traffic and conversion tracking (goals, funnels, purchases)', price: '$300–$525 setup' },
-        { name: 'Heatmaps and visitor behavior tracking setup', price: '$150–$300 setup' },
-        { name: 'Plain-English monthly report on what is driving sales', price: '$100–$150 / mo' },
-      ],
+      price: '+$125 / mo',
+      summary:
+        'Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what is trending and driving sales.',
     },
   ];
 

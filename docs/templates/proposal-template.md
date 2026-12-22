@@ -156,24 +156,18 @@ Unused included hours **roll over one month** on **Pro** and **Elite**. Work bey
 
 **Care plan interest:** ☐ Essentials ☐ Pro ☐ Elite ☐ Not at this time
 
-### Feature add-ons (existing site or with a care plan)
+### Monthly care plan add-ons (optional, with any active care plan)
 
-Fixed ranges when scope is clear; otherwise scoped at **$75/hour**. **Sites not built by Mustard Seed Solutions:** start with a **paid compatibility check** or hourly scope (**$75/hour**) before a fixed quote.
+Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at the **standard monthly price** via **ACH or card** (no ACH discount). Each add-on reflects roughly **1–2 hours/month** of ongoing service at **$75/hour**. If the feature is **not built yet**, initial build/setup is quoted **separately** (fixed scope or **$75/hour**) before the monthly add-on covers ongoing work.
 
-| Bucket | Feature | Typical range |
-| --- | --- | ---: |
-| **Lead capture & payments** | Multi-step lead intake or CRM-connected forms | $375–$600 |
-| | Interactive quote or service estimator calculators | $600–$1,050 |
-| | Stripe payment, deposit, or donation checkouts | $450–$750 |
-| **Content & media** | Filterable project galleries and portfolios | $600–$900 |
-| | Blogs and resource hubs | $600–$900 |
-| | Seasonal or promo landing page sprints | $225–$300 per page |
-| **Growth tools** | Online booking, scheduling, or rental availability | $450–$900 |
-| | Local SEO and Google Business Profile monthly upkeep | $100–$150/month |
-| | Automated Google review and reputation setup | $300–$450 |
-| **Analytics** | Traffic and conversion tracking setup (goals, funnels, purchase tracking) | $300–$525 setup |
-| | Heatmaps and user-behavior tracking setup | $150–$300 setup |
-| | Plain-English monthly performance report | $100–$150/month |
+| Add-on package | / month | Ongoing service |
+| --- | ---: | --- |
+| **Lead Capture & Payments** | **+$100** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
+| **Content & Media** | **+$150** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
+| **Growth Tools** | **+$150** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
+| **Analytics** | **+$125** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
+
+**Monthly care add-on interest:** ☐ Lead Capture & Payments ☐ Content & Media ☐ Growth Tools ☐ Analytics ☐ None
 
 ---
 
