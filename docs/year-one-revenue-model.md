@@ -238,6 +238,8 @@ Tables below use **$598.47** (no LLC, Free Cloudflare) unless noted.
 
 Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. care mix. ACH on **$1,500+** build invoices (typical **50%** installments on **$3,000** Launch closes) avoids **~2.1%+** card spread vs. ACH+capped fees — **~$500–$800/year** at Base/Stretch build volume if clients pay builds by ACH.
 
+**Studio policy (aligned with ACH-preferred column above):** Encourage **Stripe ACH** on **build** invoices (deposit, mid-milestone, final); keep **cards** available. Client-facing wording lives in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—no fee talk to clients.
+
 **Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,050 × 3.6% + 20 × $0.30 = **$187.80**; total **$762.30** (rounded **$762**).
 
 ### Tax reserve (planning band — not CPA advice)

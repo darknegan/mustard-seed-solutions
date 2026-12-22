@@ -22,7 +22,7 @@ If the Proposal and this agreement conflict on **price, payment, revision count,
 
 ## 2. Payment terms (Stripe)
 
-All project fees are invoiced through **Stripe** (payment cards and ACH). Client pays Stripe invoices by the due date on each invoice.
+All project fees are invoiced through **Stripe**. For **build** milestones (deposit, optional mid-milestone, and go-live), **ACH bank transfer** is the preferred payment method and **payment cards** remain accepted. Client pays each Stripe invoice by the due date on the invoice.
 
 **Standard schedule (most Launch and Growth projects):**
 
@@ -37,7 +37,7 @@ All project fees are invoiced through **Stripe** (payment cards and ACH). Client
 
 **Taxes:** [TBD — attorney to draft]
 
-Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form.
+Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form; Client may pay those invoices by **ACH or card**.
 
 ---
 

@@ -106,7 +106,7 @@ Unless added in writing (addendum or care plan):
 
 ## Investment & payment schedule
 
-Invoices are sent through **Stripe** (credit/debit cards and ACH).
+Invoices are sent through **Stripe**. For **build** milestones (deposit, any mid-milestone, and go-live), **ACH bank transfer** is preferred and **credit/debit cards** are also accepted. **Care plans**, if you add one later, may be paid by **ACH or card** each month.
 
 | Milestone | Amount | When due |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ Unused included hours **roll over one month**. Work beyond included hours: **$75
 
 1. **Review** this proposal and reply with any questions before [valid-through date].
 2. **Sign** the paired plain-English contract via our e-sign link: [E-sign URL]
-3. **Pay the deposit** via Stripe invoice: [Stripe invoice link or “sent separately”]
+3. **Pay the deposit** via Stripe invoice: [Stripe invoice link or “sent separately”] (**bank transfer (ACH)** preferred; **card** also accepted)
 4. **Book kickoff** once the deposit clears—we will send the onboarding checklist and schedule the kickoff call.
 
 **Acceptance**

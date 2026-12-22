@@ -87,7 +87,7 @@ Verified studio overhead from [`docs/year-one-revenue-model.md`](./year-one-reve
 | Claude Pro + annual Grok Premium | **$540** | **$540** |
 | Cloudflare (studio) | **$0** (Free) or **$60** if Workers Paid | Same |
 | Arkansas LLC | **$45** filing (optional) | **$150** franchise tax (if LLC formed) |
-| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (ACH-preferred vs all-card) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%** |
+| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (ACH-preferred vs all-card) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** encourage **ACH on build invoices**; cards stay optional (see year-one doc §6) |
 
 Year **1** known fixed overhead (**~$598–$704** depending on LLC / Workers Paid) is **well below** the **15–20% of gross** operating band used for Year **3** (**$18,000–$30,000** on **$120k–$150k** gross). That ceiling leaves room as revenue scales for **CPA, liability insurance, paid tools, and Stripe**—items still **`[TBD — confirm actual quotes]`** or quoted at higher volume.
 
