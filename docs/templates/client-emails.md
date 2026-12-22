@@ -231,9 +231,9 @@ Your **30-day warranty** ends **[End date]**. I’ll close out any remaining **b
 
 | Plan | / month | Best for |
 | --- | ---: | --- |
-| **Essentials** | **$125** | Small text/image tweaks, hosting, security, backups |
-| **Pro** | **$275** | 3 hrs/mo design/build, landing pages, quarterly planning |
-| **Ongoing Partner** | **$525** | 6 hrs/mo, campaigns, monthly review, ongoing tests |
+| **Essentials** | **$95** | Hosting, security, backups, updates — ad-hoc changes at $75/hr |
+| **Pro** | **$275** | 3 hrs/mo — layout tweaks, small visual pages, 24-hr response |
+| **Elite** | **$525** | 6 hrs/mo — same-day response, monthly strategy call, bigger builds in-plan |
 
 Unused hours **roll over one month**; extra work is **$75/hr** with your OK. Reply if you’d like to enroll or hop on a quick call.
 

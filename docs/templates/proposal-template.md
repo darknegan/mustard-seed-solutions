@@ -144,15 +144,36 @@ You own **100%** of deliverables: files, accounts, and logins. Domain, DNS, host
 
 ### Ongoing care (optional, month-to-month)
 
-Unused included hours **roll over one month**. Work beyond included hours: **$75/hour**, only with your approval.
+**Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. **Month-to-month** — no long-term lock-in. You keep **100% ownership** of files, accounts, and logins. Billed at the **standard monthly price** via **ACH or card** — **no ACH discount** on care plans.
+
+Unused included hours **roll over one month** on **Pro** and **Elite**. Work beyond included hours: **$75/hour**, only with your approval.
 
 | Tier | Monthly | Included work |
 | --- | ---: | --- |
-| **Essentials** | **$125** | 1 hour/month — small text and image changes; hosting, HTTPS, backups, malware scanning, downtime alerts, software updates, monthly site summary |
-| **Pro** | **$275** | 3 hours/month — everything in Essentials, plus new sections/landing pages, conversion and speed tweaks, quarterly planning call, light SEO help, simple A/B tests on key headlines or buttons each quarter |
-| **Ongoing Partner** | **$525** | 6 hours/month — everything in Pro, plus campaign landing pages on a rhythm, monthly visitor/review, ongoing conversion tests, email/automation help, forward-looking build planning |
+| **Essentials** | **$95** | Shared baseline only — **2-business-day** response; ad-hoc updates at **$75/hour** |
+| **Pro** | **$275** | **3 hours/month** — everything in Essentials, plus small functional tweaks (e.g. layout fixes) and small visual-only pages; **24-hour business-day** response |
+| **Elite** | **$525** | **6 hours/month** — everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, and larger builds (e.g. campaign landing pages) without separate one-off invoices |
 
-**Care plan interest:** ☐ Essentials ☐ Pro ☐ Ongoing Partner ☐ Not at this time
+**Care plan interest:** ☐ Essentials ☐ Pro ☐ Elite ☐ Not at this time
+
+### Feature add-ons (existing site or with a care plan)
+
+Fixed ranges when scope is clear; otherwise scoped at **$75/hour**. **Sites not built by Mustard Seed Solutions:** start with a **paid compatibility check** or hourly scope (**$75/hour**) before a fixed quote.
+
+| Bucket | Feature | Typical range |
+| --- | --- | ---: |
+| **Lead capture & payments** | Multi-step lead intake or CRM-connected forms | $375–$600 |
+| | Interactive quote or service estimator calculators | $600–$1,050 |
+| | Stripe payment, deposit, or donation checkouts | $450–$750 |
+| **Content & media** | Filterable project galleries and portfolios | $600–$900 |
+| | Blogs and resource hubs | $600–$900 |
+| | Seasonal or promo landing page sprints | $225–$300 per page |
+| **Growth tools** | Online booking, scheduling, or rental availability | $450–$900 |
+| | Local SEO and Google Business Profile monthly upkeep | $100–$150/month |
+| | Automated Google review and reputation setup | $300–$450 |
+| **Analytics** | Traffic and conversion tracking setup (goals, funnels, purchase tracking) | $300–$525 setup |
+| | Heatmaps and user-behavior tracking setup | $150–$300 setup |
+| | Plain-English monthly performance report | $100–$150/month |
 
 ---
 

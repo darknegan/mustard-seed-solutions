@@ -68,36 +68,43 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 
 ## Recurring Revenue (Care Plans)
 
-Care plans are **month-to-month**. **Unused included hours roll over one month.** Work beyond a plan’s included hours is **$75/hour**, started only with the client’s approval.
+### Shared baseline (every tier)
 
-### Essentials — $125/month
-
-- **Included work:** 1 hour per month for small text and image changes
 - Hosting and HTTPS
-- Scheduled backups and malware scanning
+- Scheduled backups
+- Malware scanning
 - Downtime alerts
 - Software updates
-- Monthly summary of how the site is doing
+
+### Standard terms (all tiers)
+
+- **Month-to-month** — no long-term lock-in
+- **100% client ownership** of files, accounts, and logins
+- Work beyond included hours: **$75/hour**, only with the client’s approval first
+- Billed at **standard monthly pricing** via **Stripe ACH or card** — **no 3% ACH discount** on care plans
+
+**Unused included hours roll over one month** on **Pro** and **Elite**.
+
+### Essentials — $95/month
+
+- Shared baseline only (hosting/HTTPS, scheduled backups, malware scanning, downtime alerts, software updates)
+- **2-business-day** response time; ad-hoc updates billed at **$75/hour**
 
 ### Pro — $275/month
 
-- **Included work:** 3 hours per month for design and build work
+- **3 hours/month** included; **1-month rollover** of unused hours
 - Everything in Essentials, plus:
-  - New page sections and landing pages as needed
-  - Tweaks to improve calls and form fills, plus speed improvements
-  - Quarterly call to plan next site priorities
-  - Help with small wording and local search improvements
-  - Support for simple A/B tests on key headlines or buttons each quarter
+  - Small functional tweaks beyond content changes (such as layout fixes)
+  - Small visual-only pages (not data-based)
+- **24-hour business-day** response time
 
-### Ongoing Partner — $525/month
+### Elite — $525/month
 
-- **Included work:** 6 hours per month for design and build work
+- **6 hours/month** included; **1-month rollover** of unused hours
 - Everything in Pro, plus:
-  - New campaign landing pages on a regular rhythm
-  - Monthly review of visitors, actions, and what to try next
-  - Ongoing tests to get more sign-ups, calls, and sales from the same traffic
-  - Help with email and simple automations (reminders, follow-ups)
-  - Forward-looking planning for what to build and say next
+  - **Priority same-day** response (Monday–Friday)
+  - **Monthly strategy call**
+  - Larger build projects (such as campaign landing pages or conversion overhauls) without separate one-off invoices
 
 ## Sales Model
 
@@ -109,7 +116,7 @@ Care plans are **month-to-month**. **Unused included hours roll over one month.*
 
 - Standard structure: `50%` deposit to schedule, `50%` when the site goes live.
 - Optional larger-project structure: `40/40/20`.
-- **Listed build prices** on proposals and the site are the **standard amount for card payment** (~3% above target service rates so card fees are covered without a surcharge). Clients who pay **build invoices** (deposit, milestone, final) via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount (ACH-only on discounted invoices). **Care plans** stay **$125 / $275 / $525** per month via ACH or card—no ACH discount on care.
+- **Listed build prices** on proposals and the site are the **standard amount for card payment** (~3% above target service rates so card fees are covered without a surcharge). Clients who pay **build invoices** (deposit, milestone, final) via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount (ACH-only on discounted invoices). **Care plans** stay **$95 / $275 / $525** per month via ACH or card—no ACH discount on care.
 
 ## Optional add-ons (build projects)
 
@@ -121,6 +128,44 @@ Priced at standard (card) amounts; **3% ACH discount** applies when bundled on A
 | Local photo day (half day, NWA) | **+$625** | **~$600** |
 | Online store add-on (up to 25 products) | **+$1,250** | **~$1,200** |
 | Welcome email series (five emails) | **+$525** | **~$500** |
+
+## Feature add-ons (existing websites & care plans)
+
+For sites already live — whether Mustard Seed built them or not. Priced from **$75/hour** when scoped hourly; fixed ranges below when scope is clear.
+
+**Third-party sites:** For existing websites **not** originally built by Mustard Seed Solutions, start with a **quick paid compatibility check** or hourly scope (**$75/hour**) before quoting a fixed fee.
+
+### Bucket 1 — Lead Capture & Payments
+
+| Feature | Typical fixed range |
+| --- | ---: |
+| Multi-step lead intake or CRM-connected forms | **$375–$600** |
+| Interactive quote or service estimator calculators | **$600–$1,050** |
+| Stripe payment, deposit, or donation checkouts | **$450–$750** |
+
+### Bucket 2 — Content & Media
+
+| Feature | Typical fixed range |
+| --- | ---: |
+| Filterable project galleries and portfolios | **$600–$900** |
+| Blogs and resource hubs | **$600–$900** |
+| Seasonal or promo landing page sprints | **$225–$300** per page |
+
+### Bucket 3 — Growth Tools
+
+| Feature | Typical fixed range |
+| --- | ---: |
+| Online booking, scheduling, or rental availability systems | **$450–$900** |
+| Local SEO and Google Business Profile monthly upkeep | **$100–$150/month** |
+| Automated Google review and reputation setup | **$300–$450** |
+
+### Bucket 4 — Analytics
+
+| Feature | Typical fixed range |
+| --- | ---: |
+| Traffic and conversion tracking setup — goals, funnels, view-to-purchase tracking | **$300–$525** setup |
+| Heatmaps and user-behavior tracking setup | **$150–$300** setup |
+| Plain-English monthly report on what’s trending and driving sales | **$100–$150/month** recurring add-on |
 
 ## Post-Launch Warranty
 

@@ -26,13 +26,13 @@ Year-one detail (Conservative **$22,350**, Base **$31,450**, Stretch **$40,975**
 
 | Scenario | Year-one gross | Year-end MRR (care) | Active care plans (year end) |
 | --- | ---: | ---: | ---: |
-| Conservative | **$22,350** | $1,200 | 4 |
-| Base | **$31,450** | $1,325 | 5 |
-| Stretch | **$40,975** | $1,325 | 5 |
+| Conservative | **$22,110** | $1,170 | 4 |
+| Base | **$31,030** | $1,265 | 5 |
+| Stretch | **$40,525** | $1,265 | 5 |
 
 **Planning anchors from Year 1:**
 
-- Ramping to **4–5 active care plans** at roughly **$1,200–$1,325/month MRR** by December.
+- Ramping to **4–5 active care plans** at roughly **$1,170–$1,265/month MRR** by December.
 - **1–3 concurrent build projects** with a **~$3,000** average Launch-heavy blend (see year-one doc for quarterly build + care math).
 - **20 billable hours/week** target; **15–16 realistic** billable hours/week after sales and admin while the day job is full-time.
 
@@ -53,7 +53,7 @@ Year 2 is deliberately **not** locked to a single build-vs.-care recipe. Drake a
 | Direction | Rough logic (planning only) |
 | --- | --- |
 | **More builds** | Higher close count and/or more **Growth** ($4,650–$7,725 / **~$4,500–$7,500** ACH) and **Partner** ($8,250–$12,375+ / **~$8,000–$12,000+** ACH) in the blend |
-| **More recurring** | Grow active care plans and **Pro** / **Ongoing Partner** tiers; builds become fewer but MRR floor rises |
+| **More recurring** | Grow active care plans and **Pro** / **Elite** tiers; builds become fewer but MRR floor rises |
 | **Capacity step-up** | Move toward **25–30+ billable hours/week** on studio work (still solo) if day job allows |
 
 The **$70,000** figure is the **baseline gate** for “Year 2 did its job.” Beating it accelerates Year 3; landing meaningfully below it triggers conservative Year 3 planning (see Decision Gates).
@@ -133,7 +133,7 @@ That is **planning math**, not a mandate to bill 38 hours every week. Sustainabl
 Before leaving the day job (target: when Year 3 run rate supports it and gates pass):
 
 - [ ] **Cash runway:** [TBD — months of personal expenses in reserve; confirm with household budget]
-- [ ] **Recurring MRR floor:** Care plans at a level that covers baseline studio overhead even in a slow build quarter (Year 1 target: **$1,200–$1,325 MRR** is the floor to beat by quit time)
+- [ ] **Recurring MRR floor:** Care plans at a level that covers baseline studio overhead even in a slow build quarter (Year 1 target: **$1,170–$1,265 MRR** is the floor to beat by quit time)
 - [ ] **Health insurance / benefits:** Replacement plan priced and started [TBD — confirm with CPA / actuals before making the jump]
 - [ ] **CPA tax estimate:** Solo full-year projection at expected gross, including SE tax [TBD — confirm with CPA / actuals before making the jump]
 - [ ] **Pipeline visibility:** Signed work or qualified proposals covering at least the next [TBD] months of target billable hours
@@ -155,13 +155,13 @@ All numbers below match the business plan and public site—**no unapproved pric
 
 ### Care plans (month-to-month)
 
-Unused included hours **roll over one month**. Work beyond included hours: **$75/hour**, **client approval required**.
+Shared baseline every tier (hosting/HTTPS, backups, malware scanning, downtime alerts, software updates). Unused included hours **roll over one month** on **Pro** and **Elite**. Work beyond included hours: **$75/hour**, **client approval required**. Standard monthly price via ACH or card — **no ACH discount** on care.
 
 | Tier | Price | Included hours/month |
 | --- | ---: | ---: |
-| **Essentials** | $125/month | 1 hour |
+| **Essentials** | $95/month | 0 (baseline; ad-hoc at $75/hour) |
 | **Pro** | $275/month | 3 hours |
-| **Ongoing Partner** | $525/month | 6 hours |
+| **Elite** | $525/month | 6 hours |
 
 ### Work mix & capacity
 
@@ -217,8 +217,8 @@ Concrete checkpoints tied to the numbers above. Adjust tactics; do not rewrite a
 
 | Check | Pass | Review / pivot |
 | --- | --- | --- |
-| **Gross revenue** | Within **$22,000–$41,000** (ideally base **$31,450** or stretch) | Below **$22,350** conservative → reduce concurrent builds to **1**, narrow outreach, fix proposal/conversion before scaling |
-| **Year-end MRR** | **$1,200–$1,325** (4–5 plans) | Under **$1,200** → mandatory care upsell on every launch; revisit tier mix |
+| **Gross revenue** | Within **$22,000–$41,000** (ideally base **$31,030** or stretch) | Below **$22,110** conservative → reduce concurrent builds to **1**, narrow outreach, fix proposal/conversion before scaling |
+| **Year-end MRR** | **$1,170–$1,265** (4–5 plans) | Under **$1,170** → mandatory care upsell on every launch; revisit tier mix |
 | **Capacity** | Delivery within **15–16** billable hrs/week without chronic overrun | Overrun → enforce revision limits, fewer concurrent builds, or defer new launches |
 | **Pipeline** | Steady discovery calls and proposals | Thin pipeline → double local outreach; activate Fallback 2 only for qualified hourly scope |
 
@@ -229,7 +229,7 @@ Concrete checkpoints tied to the numbers above. Adjust tactics; do not rewrite a
 | Check | Pass | Review / pivot |
 | --- | --- | --- |
 | **Gross revenue** | **≥ $70,000** baseline (beat = faster path to Year 3 band) | **< ~$60,000** → treat Year 3 as “extend bridge”: keep day job, push MRR and Partner/Growth mix |
-| **MRR floor** | Meaningfully above Year 1 (**$1,325+** MRR or equivalent ARR) | Flat MRR → Year 3 transition risk; prioritize Pro / Ongoing Partner |
+| **MRR floor** | Meaningfully above Year 1 (**$1,265+** MRR or equivalent ARR) | Flat MRR → Year 3 transition risk; prioritize Pro / Elite |
 | **Referrals & conversion** | Repeatable (track acceptance rate and source) | One-off hero quarter → do not quit on a spike alone |
 | **Bandwidth** | Realistic path to **25–30+** studio billable hrs/week if pursuing full-time | If not → Year 3 stays part-time; defer quit date |
 

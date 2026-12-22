@@ -46,6 +46,18 @@ interface AddOn {
   readonly summary: string;
 }
 
+interface FeatureBucketItem {
+  readonly name: string;
+  readonly price: string;
+}
+
+interface FeatureBucket {
+  readonly id: string;
+  readonly title: string;
+  readonly icon: string;
+  readonly items: readonly FeatureBucketItem[];
+}
+
 @Component({
   selector: 'app-solutions',
   standalone: true,
@@ -147,18 +159,17 @@ export class SolutionsComponent {
     {
       id: 'essentials',
       name: 'Essentials',
-      price: '$125',
+      price: '$95',
       priceNote: '/ month',
-      summary: 'Keep the site online, safe, and in good shape — without you having to think about it.',
-      includedHours: '1 hour / month for small text or image changes',
+      summary: 'Hosting, safety, and updates handled — you reach out when you need a change.',
+      includedHours: 'Baseline only — ad-hoc updates at $75 / hour',
       responseTime: 'Within 2 business days',
       features: [
-        'Hosting and security certificate (HTTPS) taken care of',
-        'Backups and malware scanning on a set schedule',
-        'Alerts if the site stops loading for visitors',
-        'Behind-the-scenes software kept up to date',
-        'Small text and image updates included',
-        'A simple monthly “how is the site doing” summary',
+        'Hosting and a secure connection (HTTPS) for visitors',
+        'Scheduled backups and malware scanning',
+        'Alerts if the site goes down',
+        'Software and security updates behind the scenes',
+        'Month-to-month — you own every file, account, and login',
       ],
       cta: 'Choose Essentials',
       accent: 'sky',
@@ -168,39 +179,78 @@ export class SolutionsComponent {
       name: 'Pro',
       price: '$275',
       priceNote: '/ month',
-      summary: 'Your site keeps up as you grow — with room to try new ideas.',
-      includedHours: '3 hours / month for design and build work',
-      responseTime: 'Within 24 hours (business week)',
+      summary: 'Included hours each month for small layout fixes and visual pages — not heavy data builds.',
+      includedHours: '3 hours / month (unused hours roll over 1 month)',
+      responseTime: 'Within 24 hours on business days',
       features: [
         'Everything in Essentials',
-        'New page sections and landing pages as needed',
-        'Tweaks to get more people to call or fill the form, plus speed improvements',
-        'A quarterly call to plan what to do next on the site',
-        'Help with small wording and search (Google) improvements',
-        'Support trying two versions of a key headline or button each quarter (see what works better)',
+        'Small functional tweaks beyond text edits (such as layout fixes)',
+        'Small visual-only pages that do not pull from a database',
+        'Extra work beyond included hours only with your OK, at $75 / hour',
       ],
       cta: 'Choose Pro',
       recommended: true,
       accent: 'orange',
     },
     {
-      id: 'ongoing-partner',
-      name: 'Ongoing Partner',
+      id: 'elite',
+      name: 'Elite',
       price: '$525',
       priceNote: '/ month',
-      summary: 'A web partner in your corner for ongoing campaigns, seasons, and steady growth.',
-      includedHours: '6 hours / month for design and build work',
+      summary: 'A steady web partner — bigger landing pages and conversion work without surprise one-off invoices.',
+      includedHours: '6 hours / month (unused hours roll over 1 month)',
       responseTime: 'Same business day (Monday–Friday)',
       features: [
         'Everything in Pro',
-        'New campaign landing pages on a regular rhythm',
-        'Monthly review of who visits, what they do, and what to try next',
-        'Ongoing tests to get more sign-ups, calls, and sales from the same traffic',
-        'Help with email and simple automations (reminders, follow-ups, etc.)',
-        'Forward-looking planning: what to build and say next',
+        'Priority same-day response on weekdays',
+        'Monthly strategy call on what to build and say next',
+        'Larger in-plan projects (such as campaign landing pages or conversion overhauls)',
       ],
-      cta: 'Choose Ongoing Partner',
+      cta: 'Choose Elite',
       accent: 'violet',
+    },
+  ];
+
+  protected readonly featureBuckets: readonly FeatureBucket[] = [
+    {
+      id: 'lead-capture',
+      title: 'Lead capture & payments',
+      icon: 'pi pi-wallet',
+      items: [
+        { name: 'Multi-step lead intake or CRM-connected forms', price: '$375–$600' },
+        { name: 'Interactive quote or service estimator calculators', price: '$600–$1,050' },
+        { name: 'Stripe payment, deposit, or donation checkouts', price: '$450–$750' },
+      ],
+    },
+    {
+      id: 'content-media',
+      title: 'Content & media',
+      icon: 'pi pi-image',
+      items: [
+        { name: 'Filterable project galleries and portfolios', price: '$600–$900' },
+        { name: 'Blogs and resource hubs', price: '$600–$900' },
+        { name: 'Seasonal or promo landing page sprints', price: '$225–$300 / page' },
+      ],
+    },
+    {
+      id: 'growth-tools',
+      title: 'Growth tools',
+      icon: 'pi pi-calendar',
+      items: [
+        { name: 'Online booking, scheduling, or rental availability', price: '$450–$900' },
+        { name: 'Local search & Google Business Profile upkeep', price: '$100–$150 / mo' },
+        { name: 'Automated Google review and reputation setup', price: '$300–$450' },
+      ],
+    },
+    {
+      id: 'analytics',
+      title: 'Analytics',
+      icon: 'pi pi-chart-bar',
+      items: [
+        { name: 'Traffic and conversion tracking (goals, funnels, purchases)', price: '$300–$525 setup' },
+        { name: 'Heatmaps and visitor behavior tracking setup', price: '$150–$300 setup' },
+        { name: 'Plain-English monthly report on what is driving sales', price: '$100–$150 / mo' },
+      ],
     },
   ];
 
