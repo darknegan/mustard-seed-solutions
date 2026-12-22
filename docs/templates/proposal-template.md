@@ -144,15 +144,30 @@ You own **100%** of deliverables: files, accounts, and logins. Domain, DNS, host
 
 ### Ongoing care (optional, month-to-month)
 
-Unused included hours **roll over one month**. Work beyond included hours: **$75/hour**, only with your approval.
+**Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. **Month-to-month** — no long-term lock-in. You keep **100% ownership** of files, accounts, and logins. Billed at the **standard monthly price** via **ACH or card** — **no ACH discount** on care plans.
+
+Unused included hours **roll over one month** on **Pro** and **Elite**. Work beyond included hours: **$75/hour**, only with your approval.
 
 | Tier | Monthly | Included work |
 | --- | ---: | --- |
-| **Essentials** | **$125** | 1 hour/month — small text and image changes; hosting, HTTPS, backups, malware scanning, downtime alerts, software updates, monthly site summary |
-| **Pro** | **$275** | 3 hours/month — everything in Essentials, plus new sections/landing pages, conversion and speed tweaks, quarterly planning call, light SEO help, simple A/B tests on key headlines or buttons each quarter |
-| **Ongoing Partner** | **$525** | 6 hours/month — everything in Pro, plus campaign landing pages on a rhythm, monthly visitor/review, ongoing conversion tests, email/automation help, forward-looking build planning |
+| **Essentials** | **$95** | Shared baseline only — **2-business-day** response; ad-hoc updates at **$75/hour** |
+| **Pro** | **$275** | **3 hours/month** — everything in Essentials, plus small functional tweaks (e.g. layout fixes) and small visual-only pages; **24-hour business-day** response |
+| **Elite** | **$525** | **6 hours/month** — everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, and larger builds (e.g. campaign landing pages) without separate one-off invoices |
 
-**Care plan interest:** ☐ Essentials ☐ Pro ☐ Ongoing Partner ☐ Not at this time
+**Care plan interest:** ☐ Essentials ☐ Pro ☐ Elite ☐ Not at this time
+
+### Monthly care plan add-ons (optional, with any active care plan)
+
+Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at the **standard monthly price** via **ACH or card** (no ACH discount). Each add-on reflects roughly **1–2 hours/month** of ongoing service at **$75/hour**. If the feature is **not built yet**, initial build/setup is quoted **separately** (fixed scope or **$75/hour**) before the monthly add-on covers ongoing work.
+
+| Add-on package | / month | Ongoing service |
+| --- | ---: | --- |
+| **Lead Capture & Payments** | **+$100** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
+| **Content & Media** | **+$150** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
+| **Growth Tools** | **+$150** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
+| **Analytics** | **+$125** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
+
+**Monthly care add-on interest:** ☐ Lead Capture & Payments ☐ Content & Media ☐ Growth Tools ☐ Analytics ☐ None
 
 ---
 

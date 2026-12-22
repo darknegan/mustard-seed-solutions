@@ -220,11 +220,13 @@ Bill automatically via **Stripe recurring billing**:
 
 | Tier | Price | Included hours/month |
 | --- | ---: | ---: |
-| **Essentials** | $125/mo | 1 hour |
+| **Essentials** | $95/mo | 0 (baseline only; ad-hoc at $75/hour) |
 | **Pro** | $275/mo | 3 hours |
-| **Ongoing Partner** | $525/mo | 6 hours |
+| **Elite** | $525/mo | 6 hours |
 
-Care plans are **month-to-month**; **unused included hours roll over one month**. Extra hours: **$75/hour**, **client approval first**.
+**Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. Care plans are **month-to-month**; **unused included hours roll over one month** on **Pro** and **Elite**. Extra hours: **$75/hour**, **client approval first**. Standard monthly price via **ACH or card** — **no ACH discount** on care.
+
+**Monthly care plan add-ons** (lead capture, content, growth tools, analytics) stack on any active care tier — see [`docs/business-plan.md`](./business-plan.md). If the underlying feature is **not built yet**, scope **initial setup separately** (fixed quote or **$75/hour**) before the monthly add-on starts.
 
 ---
 
@@ -266,7 +268,7 @@ Deliver:
 ### Day 25–30 warranty wrap-up
 
 - Resolve remaining **warranty-eligible bugs**.
-- Transition to a **monthly care plan** if agreed (**Essentials** $125, **Pro** $275, **Ongoing Partner** $525—month-to-month, **1-month hour rollover**).
+- Transition to a **monthly care plan** if agreed (**Essentials** $95, **Pro** $275, **Elite** $525—month-to-month, **1-month hour rollover** on Pro and Elite).
 - Ask for a **Google review / testimonial** and **referrals** while the launch is still fresh.
 
 ### Day 60–90 touchpoint (no care plan)

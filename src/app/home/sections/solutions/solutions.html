@@ -241,9 +241,44 @@
       </div>
 
       <p class="solutions__care-extra mss-body-sm mss-text-secondary">
-        Need more time in a busy month? Extra work beyond your included hours is
-        <strong>$75 per hour</strong>, and only starts after you approve it.
+        Every plan includes hosting, backups, malware scanning, downtime alerts, and updates.
+        Billed month-to-month at the listed price via bank transfer or card — no ACH discount on care.
+        Extra work beyond included hours is <strong>$75 per hour</strong>, only after you approve it.
       </p>
+
+      <div
+        class="solutions__addons solutions__addons--care"
+        id="monthly-care-addons"
+        aria-label="Monthly care plan add-on packages"
+      >
+        <div class="solutions__addons-head">
+          <span class="mss-eyebrow mss-eyebrow--orange">Monthly add-on packages</span>
+          <h3 class="mss-h2">Stack ongoing help on top of any care plan.</h3>
+          <p class="mss-body mss-text-secondary">
+            Each package is <strong>month-to-month</strong> on top of Essentials, Pro, or Elite — billed at
+            the standard monthly price via bank transfer or card (about
+            <strong>1–2 hours/month</strong> of ongoing work at <strong>$75 per hour</strong>).
+            Feature not live yet? We quote <strong>initial build or setup separately</strong> (fixed scope or
+            $75/hr) before the monthly add-on handles ongoing management and updates.
+          </p>
+        </div>
+        <div class="solutions__addons-grid solutions__addons-grid--care">
+          @for (addon of monthlyCareAddOns; track addon.id) {
+            <div class="addon addon--care">
+              <div class="addon__icon" aria-hidden="true">
+                <i [class]="addon.icon"></i>
+              </div>
+              <div class="addon__body">
+                <div class="addon__row">
+                  <h4 class="addon__name">{{ addon.name }}</h4>
+                  <span class="addon__price">{{ addon.price }}</span>
+                </div>
+                <p class="addon__summary mss-body-sm mss-text-secondary">{{ addon.summary }}</p>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
 
       <div class="solutions__reassure">
         <div class="reassure">
@@ -267,10 +302,11 @@
         <div class="reassure">
           <i class="pi pi-chart-bar reassure__icon" aria-hidden="true"></i>
           <div>
-            <div class="reassure__title">Quarterly reviews</div>
+            <div class="reassure__title">Strategy on your tier</div>
             <p class="reassure__text">
-              Every quarter we review how the site is doing, celebrate what is working, and plan what
-              to try next — always tied to your real goals, not numbers that only look good on paper.
+              <strong>Elite</strong> includes a monthly strategy call; <strong>Pro</strong> uses your
+              included hours for hands-on improvements. We tie every suggestion to real business goals —
+              not vanity metrics.
             </p>
           </div>
         </div>
