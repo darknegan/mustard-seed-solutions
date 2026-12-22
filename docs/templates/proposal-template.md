@@ -106,12 +106,21 @@ Unless added in writing (addendum or care plan):
 
 ## Investment & payment schedule
 
-Invoices are sent through **Stripe**. For **build** milestones (deposit, any mid-milestone, and go-live), **ACH bank transfer** is preferred and **credit/debit cards** are also accepted. **Care plans**, if you add one later, may be paid by **ACH or card** each month.
+Invoices are sent through **Stripe**. Amounts below are **standard quoted prices** (what you pay if you use a **credit or debit card** on a build invoice).
 
-| Milestone | Amount | When due |
+**Build invoices** (deposit, any mid-milestone, and go-live): pay by **Stripe ACH bank transfer** and receive a **3% discount** off the standard amount on that invoice. **Cards** are accepted at the **standard price** shown. After you approve this proposal, tell us whether you prefer **ACH (discounted)** or **card (standard)** for build invoices—we’ll send each Stripe invoice with the right total and payment options.
+
+**Monthly care plans** (optional, below) are billed at the **standard listed price** each month, whether you pay by **ACH or card**—no separate ACH discount on care.
+
+| Milestone | Standard amount | When due |
 | --- | --- | --- |
 | **Deposit** | **50%** of $[Contract total] = **$[Amount]** | To schedule production (due within [X] days of signing) |
 | **Go-live** | **Final 50%** = **$[Amount]** | Due at go-live, before or concurrent with DNS cutover and handoff |
+
+**If paying build invoices via ACH (3% off standard):**  
+- Deposit: **$[3% ACH discount deposit amount]**  
+- Go-live: **$[3% ACH discount final amount]**  
+*(Each ACH build invoice is set up for bank transfer only, so the discounted price applies.)*
 
 **Larger builds (optional):** For Partner-scale work, we may use **40%** deposit, **40%** at an agreed mid-milestone, **20%** at go-live—only if initialed here:
 
@@ -150,9 +159,10 @@ Unused included hours **roll over one month**. Work beyond included hours: **$75
 ## Next steps
 
 1. **Review** this proposal and reply with any questions before [valid-through date].
-2. **Sign** the paired plain-English contract via our e-sign link: [E-sign URL]
-3. **Pay the deposit** via Stripe invoice: [Stripe invoice link or “sent separately”] (**bank transfer (ACH)** preferred; **card** also accepted)
-4. **Book kickoff** once the deposit clears—we will send the onboarding checklist and schedule the kickoff call.
+2. **Tell us your payment preference** for build invoices: **ACH bank transfer (3% off standard)** or **card (standard price)**.
+3. **Sign** the paired plain-English contract via our e-sign link: [E-sign URL]
+4. **Pay the deposit** on the Stripe invoice we send after signing—**$[Amount]** standard or **$[3% ACH discount deposit amount]** with ACH-only on the invoice: [Stripe invoice link or “sent separately”]
+5. **Book kickoff** once the deposit clears—we will send the onboarding checklist and schedule the kickoff call.
 
 **Acceptance**
 

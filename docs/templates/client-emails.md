@@ -38,7 +38,9 @@ As discussed, here’s your proposal for [short outcome goal, e.g., a site that 
 
 **Summary:** [Package tier] · **$[Total]** · about **[timeline]** · **[1 or 2] revision round(s)**
 
-When you’re ready: sign via the e-sign link, then pay the **50% deposit** on the Stripe invoice I’ll send right after—that books your build slot. On that invoice link, **bank transfer (ACH)** is there if that’s easiest; **card** works too.
+**Payment (build invoices):** The **$[Total]** in your proposal is the **standard price** if you pay by card. Pay build invoices (deposit, any milestone, and final) via **Stripe ACH bank transfer** and you get a **3% discount** on each one—I'll send those as **bank-transfer-only** Stripe invoices so the discount applies. Prefer a card? Same milestones at the **standard price** with card enabled.
+
+Before I send the deposit invoice: reply **ACH** or **card** for build payments. Then sign via the e-sign link and pay the **50% deposit** on the Stripe invoice that matches your choice—that books your build slot.
 
 Questions? Reply here—I’m happy to clarify what’s included and what isn’t.
 
@@ -57,7 +59,7 @@ We’re officially on the calendar—thank you for signing and for the deposit.
 
 **Next steps:**
 
-1. **Deposit invoice** — if you haven’t yet: [invoice link] (**bank transfer (ACH)** or **card** on the Stripe page). Already paid? You’re set.
+1. **Deposit invoice** — if you haven’t yet: [invoice link]. You chose **[ACH with 3% off standard / card at standard price]**—this invoice matches that. Already paid? You’re set.
 2. **Onboarding checklist** — [link to duplicate onboarding doc or attached PDF]: logo, copy/photos, and logins for accounts in **your name** (domain, DNS, analytics, etc.).
 3. **Kickoff call** — book here: [scheduling link] (or we’re set for **[Date/time]**).
 
@@ -76,7 +78,7 @@ Hi [First name],
 
 Per our agreement, **$[Amount]** is due for **[milestone name]** on your build.
 
-**Stripe invoice:** [link] — on that page, **bank transfer (ACH)** is there if that’s easiest; **card** works too.
+**Stripe invoice:** [link] — **[If ACH client: includes your 3% ACH bank-transfer discount; pay by bank transfer on this invoice.] [If card client: standard milestone amount; pay by card on this invoice.]**
 
 Thanks for keeping us moving,  
 Drake
@@ -208,7 +210,7 @@ Hi [First name],
 - **Accounts & files:** You own domain, hosting, analytics, and CMS logins—we’ve confirmed access is in your name.  
 - **Warranty:** **30-day bug-fix warranty** runs **[Start date] through [End date]** (fixes for build defects—not new features or content edits).
 
-**Final payment:** **50%** balance due at go-live — Stripe invoice: [link]. Open the link and use **bank transfer (ACH)** if that’s easiest, or **card** if you prefer. Once paid, you’re all set on ownership and files.
+**Final payment:** **50%** balance due at go-live — Stripe invoice: [link]. **[ACH choice: $[3% ACH discount amount] with bank transfer only — your 3% ACH discount is applied.] [Card choice: $[Standard amount] — standard price with card payment.]** Once paid, you’re all set on ownership and files.
 
 If anything feels broken from launch, reply here—warranty covers implementation bugs.
 

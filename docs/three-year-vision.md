@@ -87,7 +87,7 @@ Verified studio overhead from [`docs/year-one-revenue-model.md`](./year-one-reve
 | Claude Pro + annual Grok Premium | **$540** | **$540** |
 | Cloudflare (studio) | **$0** (Free) or **$60** if Workers Paid | Same |
 | Arkansas LLC | **$45** filing (optional) | **$150** franchise tax (if LLC formed) |
-| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (ACH-preferred vs all-card) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** encourage **ACH on build invoices**; cards stay optional (see year-one doc §6) |
+| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (build ACH vs all-card on builds) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** **3% ACH bank-transfer discount** on **build** invoices; standard quotes include **~3%** so ACH-discounted builds hit revenue targets; care at standard price (see year-one doc §6) |
 
 Year **1** known fixed overhead (**~$598–$704** depending on LLC / Workers Paid) is **well below** the **15–20% of gross** operating band used for Year **3** (**$18,000–$30,000** on **$120k–$150k** gross). That ceiling leaves room as revenue scales for **CPA, liability insurance, paid tools, and Stripe**—items still **`[TBD — confirm actual quotes]`** or quoted at higher volume.
 
@@ -173,7 +173,7 @@ Unused included hours **roll over one month**. Work beyond included hours: **$75
 
 - **30-day** post-launch bug-fix warranty on every build
 - **Northwest Arkansas** primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US** clients welcome
-- **Payment terms:** **50%** deposit to schedule, **final 50% due when the site goes live**; optional **40/40/20** on larger builds
+- **Payment terms:** **50%** deposit to schedule, **final 50% due when the site goes live**; optional **40/40/20** on larger builds. **Build invoices:** standard quoted price for card; **3% Stripe ACH bank-transfer discount** when client chooses ACH (see [`docs/client-procedures.md`](./client-procedures.md)). **Care plans:** standard monthly price via ACH or card.
 - **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
 - Sell outcomes (calls, forms, bookings), not page counts; scope boundaries via revision limits
 

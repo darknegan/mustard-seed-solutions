@@ -27,7 +27,7 @@ Care plans are **month-to-month**; **unused included hours roll over one month**
 - **30-day** post-launch bug-fix warranty on every build package
 - **Revision rounds:** 1 on Launch; 2 on Growth and Partner
 - **Service area:** Northwest Arkansas primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US clients** welcome
-- **Payment terms:** **50%** deposit to schedule, **50%** when the site goes live (optional **40/40/20** on larger builds)
+- **Payment terms:** **50%** deposit to schedule, **50%** when the site goes live (optional **40/40/20** on larger builds). **Build invoices:** standard quoted price for card; **3% ACH bank-transfer discount** when client pays via Stripe ACH on deposit / milestone / final invoices (ACH-only on discounted invoices). **Standard build quotes incorporate ~3%** so the ACH-discounted amount aligns with modeled build revenue targets. Care plans: standard price via ACH or card (no ACH discount).
 - **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
 
 ---
@@ -230,15 +230,15 @@ Tables below use **$598.47** (no LLC, Free Cloudflare) unless noted.
 
 **Assumptions:** Builds bill **50% / 50%** on Invoicing; care charges **monthly** on Billing. Fee math uses quarterly build and care totals from §3 and the care ramp in §4 (monthly invoice counts: Conservative **20**, Base **32**, Stretch **39**).
 
-| Scenario | **All-card** (~**3.3%** builds + ~**3.6%** care + **$0.30**/charge) | **ACH-preferred on builds** (ACH + 0.4% invoicing on **$1,500+** halves → **$5** ACH cap; care stays card) | **Build-fee savings (ACH vs card)** |
+| Scenario | **All-card on builds** (~**3.3%** builds + ~**3.6%** care + **$0.30**/charge) | **Build invoices paid via ACH** (client sees **3% discount** off standard quote; studio nets target on discounted amount; ACH + 0.4% invoicing on **$1,500+** halves → **$5** ACH cap; care stays card at standard price) | **Build-fee savings (ACH vs card on same standard quote)** |
 | --- | ---: | ---: | ---: |
 | Conservative | **$762** | **$317** | **~$445** |
 | Base | **$1,075** | **$454** | **~$621** |
 | Stretch | **$1,399** | **$575** | **~$824** |
 
-Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. care mix. ACH on **$1,500+** build invoices (typical **50%** installments on **$3,000** Launch closes) avoids **~2.1%+** card spread vs. ACH+capped fees — **~$500–$800/year** at Base/Stretch build volume if clients pay builds by ACH.
+Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. care mix. When clients pay **$1,500+** build installments by ACH (typical **50%** halves on **$3,000** Launch closes), studio fees stay nearer the ACH column than all-card—**~$500–$800/year** build-fee spread at Base/Stretch volume in the table above.
 
-**Studio policy (aligned with ACH-preferred column above):** Encourage **Stripe ACH** on **build** invoices (deposit, mid-milestone, final); keep **cards** available. Client-facing wording lives in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—no fee talk to clients.
+**Studio policy (aligned with ACH column above):** **Standard quoted build prices** assume card payment; clients who pay **build** invoices via **Stripe ACH bank transfer** receive a **3% discount** (ACH-only on discounted invoices). **Quotes build in ~3%** so the **ACH-discounted total** hits modeled build revenue. **Care plans:** standard monthly price via ACH or card—no ACH discount. Client-facing copy in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—frame as **ACH discount**, never surcharges or processing fees.
 
 **Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,050 × 3.6% + 20 × $0.30 = **$187.80**; total **$762.30** (rounded **$762**).
 
