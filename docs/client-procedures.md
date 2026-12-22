@@ -21,7 +21,7 @@ Use the intro call to qualify fit and set honest expectations—**no charge** fo
 
 1. Business goals and ideal customers; success outcomes (**calls, form leads, bookings**).
 2. Current site pain points and timeline urgency.
-3. Rough **package tier** fit: **Launch** ($2,400–$3,800), **Growth** ($4,500–$7,500), or **Partner** ($8,000–$12,000+).
+3. Rough **package tier** fit: **Launch** ($2,475–$3,925 standard / **~$2,400–$3,800** with ACH), **Growth** ($4,650–$7,725 / **~$4,500–$7,500** ACH), or **Partner** ($8,250–$12,375+ / **~$8,000–$12,000+** ACH).
 4. **NWA local** vs. **remote US** workflow (async updates, asset delivery, milestone calls).
 5. Decision process and budget range; recommend proposal vs. paid discovery as the next step.
 
@@ -29,7 +29,7 @@ Aligned with the business plan discovery framework: clarify goals, pain points, 
 
 ### Paid discovery (larger custom builds)
 
-Before quoting a **fixed build price** for larger custom work—especially **Partner** ($8,000–$12,000+)—use **paid discovery** (deeper planning workshops, expanded sitemaps, written scope). Smaller **Launch** / **Growth** projects typically move from the free intro call straight to a fixed proposal when scope is clear.
+Before quoting a **fixed build price** for larger custom work—especially **Partner** ($8,250–$12,375+ standard)—use **paid discovery** (deeper planning workshops, expanded sitemaps, written scope). Smaller **Launch** / **Growth** projects typically move from the free intro call straight to a fixed proposal when scope is clear.
 
 ### Red flags / polite decline
 
@@ -65,7 +65,7 @@ Keep sales lightweight:
 | **Optional add-ons** | Only if relevant (e.g., **Copywriting sprint**, **Local photo day**, **Online store add-on**, **Welcome email series**—priced clearly on the live site). |
 | **What’s included** | Match tier deliverables in [`business-plan.md`](./business-plan.md) (pages, SEO level, integrations, revision rounds). |
 | **What’s not included** | Custom features outside tier, unlimited revisions, ongoing content entry after launch (unless on a care plan), third-party subscription fees, etc. |
-| **Payment schedule** | Standard **50% deposit** to schedule, **50% at go-live**; optional **40/40/20** on larger builds (especially Partner). |
+| **Payment schedule** | Standard **50% deposit** to schedule, **50% at go-live**; optional **40/40/20** on larger builds (especially Partner). **Quoted build prices are the standard amount for card payment**; clients who pay build invoices via **Stripe ACH bank transfer receive a 3% discount** (see Stage 7). |
 | **Revision limit** | **1 round** (Launch); **2 rounds** (Growth, Partner). |
 | **Warranty** | **30-day post-launch bug-fix warranty** (build defects—not new features or content changes). |
 | **Ownership** | Client owns **all files, accounts, and logins**; studio uses access only to deliver the project. |
@@ -75,9 +75,9 @@ Keep sales lightweight:
 
 | Package | Price range | Timeline | Revision rounds |
 | --- | --- | --- | ---: |
-| **Launch** | $2,400–$3,800 | 2–4 weeks | 1 |
-| **Growth** | $4,500–$7,500 | 4–8 weeks | 2 |
-| **Partner** | $8,000–$12,000+ | 6–12 weeks | 2 |
+| **Launch** | $2,475–$3,925 (card / standard); **~$2,400–$3,800** ACH | 2–4 weeks | 1 |
+| **Growth** | $4,650–$7,725; **~$4,500–$7,500** ACH | 4–8 weeks | 2 |
+| **Partner** | $8,250–$12,375+; **~$8,000–$12,000+** ACH | 6–12 weeks | 2 |
 
 Sell **outcomes** (calls, forms, bookings); keep scope clear—do not discount packages; offer smaller scoped entry or add-ons instead.
 
@@ -90,7 +90,7 @@ Sell **outcomes** (calls, forms, bookings); keep scope clear—do not discount p
 A build enters the production queue **only after both**:
 
 1. **Signed contract** (e-signature completed).
-2. **50% deposit paid** via **Stripe invoice** (ACH bank transfer preferred; card also accepted).
+2. **50% deposit paid** via **Stripe invoice** at the amount matching the client’s chosen payment method (standard price on card; **3% ACH bank-transfer discount** on ACH-only invoices—see Stage 7).
 
 On larger builds (especially Partner), optional **40/40/20** milestone billing may replace 50/50—document milestones in the contract.
 
@@ -185,9 +185,25 @@ Document dates in the project log so expectations stay fair for both sides.
 ### Stripe invoices (all project billing)
 
 - Send invoices through **Stripe**.
-- **Build invoices** (50% deposit, optional **40/40/20** mid-milestone, and final 50% / go-live): **Stripe ACH Direct Debit (bank transfer)** is the **preferred** payment method—it keeps processing lean on typical **$1,500+** installments while **credit/debit cards stay enabled** for clients who prefer card. Mention this gently on invoice emails (see [`templates/client-emails.md`](./templates/client-emails.md)); do **not** quote fee percentages to clients.
-- **Care-plan invoices:** Smaller monthly recurring charges—**ACH or card** is fine; no strong preference needed in client copy.
 - Match contract schedule; do not start net-new billable scope without approval.
+
+### Build invoice payment policy (deposit, milestone, go-live)
+
+**Client-facing rule:** **Standard quoted prices apply to card payments.** Clients who pay **build invoices**—deposit, optional **40/40/20** mid-milestone, or final go-live—via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount.
+
+**Operational workflow:**
+
+1. When the client **accepts the proposal**, confirm their **preferred payment method** for build invoices (ACH bank transfer vs. card).
+2. **If ACH:** Add a **3% ACH discount** line item on the Stripe invoice, enable **ACH Direct Debit only** on that invoice (so a card cannot be used on a discounted invoice), and send.
+3. **If card:** Invoice the **standard quoted price** with **card payment enabled** (no discount line).
+
+**Internal pricing note:** Build **~3% into standard quoted build prices** so the **ACH-discounted total** lands on Drake’s target build rate. Discounting 3% off a bare target rate nets slightly less than card after Stripe’s ACH + Invoicing fees.
+
+**Framing (required):** Always describe this as a **3% ACH bank-transfer discount** off the standard price—**never** as a “credit card surcharge,” “card fee,” or debit/prepaid surcharge. Do **not** quote Stripe processing percentages to clients.
+
+**Care plans:** Bill at the **standard listed monthly price** via **ACH or card**—**no ACH discount** on care-plan invoices.
+
+Client email wording: [`templates/client-emails.md`](./templates/client-emails.md).
 
 ### Standard build schedule
 
@@ -227,7 +243,7 @@ Before DNS cutover or public launch:
 
 ### Final payment
 
-- Collect **final 50%** (or remaining milestone) via **Stripe** **at go-live**, before or concurrent with final DNS cutover and handoff—per contract. Same **ACH-preferred, card-available** approach as deposit and mid-milestone build invoices.
+- Collect **final 50%** (or remaining milestone) via **Stripe** **at go-live**, before or concurrent with final DNS cutover and handoff—per contract. Use the same **payment-method choice** as earlier build invoices: **standard price + card**, or **3% ACH bank-transfer discount** on an **ACH-only** invoice.
 
 ### Handoff packet
 
@@ -274,7 +290,7 @@ Target **≥ 50% of launches** enrolling in a care plan within **60 days**—Yea
 | **4 — Build communication** | Weekly email/Loom; milestone calls; revision batches | Active production |
 | **5 — Stalls** | Pause at **10–14 days** idle; Day **5 / 10 / 14** reminders | Materials / feedback received |
 | **6 — Scope changes** | Phase 2 list vs. **$75/hr** or addendum | Written approval for urgent scope |
-| **7 — Invoicing** | Stripe; **50/50** or **40/40/20**; care via recurring | Deposits & go-live payment |
+| **7 — Invoicing** | Stripe; **50/50** or **40/40/20**; **3% ACH discount** on build invoices when ACH-only; care at standard price | Deposits & go-live payment |
 | **8 — Launch & handoff** | QA; final payment; Loom + ownership + warranty dates | Go-live |
 | **9 — Follow-up** | Day **7**, **25–30**, **60–90**; reviews & referrals | Warranty end / care conversion |
 

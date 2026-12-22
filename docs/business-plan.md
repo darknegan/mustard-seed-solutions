@@ -31,7 +31,7 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 
 ### 1) Launch Package
 
-- **Price range:** `$2,400-$3,800` one-time
+- **Price range:** `$2,475–$3,925` one-time (card / standard invoice); **~$2,400–$3,800** when paying build invoices via **Stripe ACH bank transfer** (3% discount)
 - **Best for:** New or outdated sites needing a clean, professional relaunch
 - **Includes:**
   - Discovery + sitemap
@@ -44,7 +44,7 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 
 ### 2) Growth Package
 
-- **Price range:** `$4,500-$7,500` one-time
+- **Price range:** `$4,650–$7,725` one-time (standard); **~$4,500–$7,500** with **3% ACH bank-transfer discount** on build invoices
 - **Best for:** Businesses needing stronger lead generation and local visibility
 - **Includes:** Everything in Launch, plus:
   - Conversion-focused page structure
@@ -56,7 +56,7 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 
 ### 3) Partner Package
 
-- **Price range:** `$8,000-$12,000+` one-time
+- **Price range:** `$8,250–$12,375+` one-time (standard); **~$8,000–$12,000+** with **3% ACH bank-transfer discount** on build invoices
 - **Best for:** Multi-service or scaling businesses that need deeper support
 - **Includes:** Everything in Growth, plus:
   - Expanded site architecture
@@ -109,6 +109,18 @@ Care plans are **month-to-month**. **Unused included hours roll over one month.*
 
 - Standard structure: `50%` deposit to schedule, `50%` when the site goes live.
 - Optional larger-project structure: `40/40/20`.
+- **Listed build prices** on proposals and the site are the **standard amount for card payment** (~3% above target service rates so card fees are covered without a surcharge). Clients who pay **build invoices** (deposit, milestone, final) via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount (ACH-only on discounted invoices). **Care plans** stay **$125 / $275 / $525** per month via ACH or card—no ACH discount on care.
+
+## Optional add-ons (build projects)
+
+Priced at standard (card) amounts; **3% ACH discount** applies when bundled on ACH-only build invoices:
+
+| Add-on | Standard | ~with 3% ACH discount |
+| --- | ---: | ---: |
+| Copywriting sprint (up to five pages) | **+$775** | **~$750** |
+| Local photo day (half day, NWA) | **+$625** | **~$600** |
+| Online store add-on (up to 25 products) | **+$1,250** | **~$1,200** |
+| Welcome email series (five emails) | **+$525** | **~$500** |
 
 ## Post-Launch Warranty
 

@@ -32,8 +32,8 @@ Do **not** start active build until **both** are true:
 | Logo (vector preferred — SVG, AI, EPS) | Client | ☐ Received | |
 | Brand colors & fonts | Client | ☐ Received | |
 | Brand guidelines (if any) | Client | ☐ N/A / Received | |
-| Page copy per agreed sitemap | Client or Copywriting sprint | ☐ | ☐ **Copywriting sprint +$750** ordered |
-| Photos (team, location, work) | Client or Local photo day | ☐ | ☐ **Local photo day +$600** scheduled: [Date] |
+| Page copy per agreed sitemap | Client or Copywriting sprint | ☐ | ☐ **Copywriting sprint +$775** (+$750 ACH) ordered |
+| Photos (team, location, work) | Client or Local photo day | ☐ | ☐ **Local photo day +$625** (+$600 ACH) scheduled: [Date] |
 | Reviews/testimonials to feature | Client | ☐ | |
 | Legal pages input (privacy policy contact, etc.) | Client | ☐ | |
 
@@ -58,8 +58,8 @@ Do **not** start active build until **both** are true:
 
 **Add-ons in scope:**
 
-- [ ] Online store add-on (+$1,200) — product list / Stripe or Square
-- [ ] Welcome email series (+$500) — tool access confirmed
+- [ ] Online store add-on (+$1,250 / ~$1,200 ACH) — product list / Stripe or Square
+- [ ] Welcome email series (+$525 / ~$500 ACH) — tool access confirmed
 
 ---
 

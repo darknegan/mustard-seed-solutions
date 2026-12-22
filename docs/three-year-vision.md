@@ -52,7 +52,7 @@ Year 2 is deliberately **not** locked to a single build-vs.-care recipe. Drake a
 
 | Direction | Rough logic (planning only) |
 | --- | --- |
-| **More builds** | Higher close count and/or more **Growth** ($4,500–$7,500) and **Partner** ($8,000–$12,000+) in the blend |
+| **More builds** | Higher close count and/or more **Growth** ($4,650–$7,725 / **~$4,500–$7,500** ACH) and **Partner** ($8,250–$12,375+ / **~$8,000–$12,000+** ACH) in the blend |
 | **More recurring** | Grow active care plans and **Pro** / **Ongoing Partner** tiers; builds become fewer but MRR floor rises |
 | **Capacity step-up** | Move toward **25–30+ billable hours/week** on studio work (still solo) if day job allows |
 
@@ -87,7 +87,7 @@ Verified studio overhead from [`docs/year-one-revenue-model.md`](./year-one-reve
 | Claude Pro + annual Grok Premium | **$540** | **$540** |
 | Cloudflare (studio) | **$0** (Free) or **$60** if Workers Paid | Same |
 | Arkansas LLC | **$45** filing (optional) | **$150** franchise tax (if LLC formed) |
-| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (ACH-preferred vs all-card) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** encourage **ACH on build invoices**; cards stay optional (see year-one doc §6) |
+| Stripe (builds + care) | **~$317–$1,399** at Year-one gross (build ACH vs all-card on builds) | Scales with revenue; US cards **2.9% + $0.30**, ACH **0.8%** cap **$5**, Invoicing **+0.4%**, Billing **+0.7%**. **Policy:** **3% ACH bank-transfer discount** on **build** invoices; standard quotes include **~3%** so ACH-discounted builds hit revenue targets; care at standard price (see year-one doc §6) |
 
 Year **1** known fixed overhead (**~$598–$704** depending on LLC / Workers Paid) is **well below** the **15–20% of gross** operating band used for Year **3** (**$18,000–$30,000** on **$120k–$150k** gross). That ceiling leaves room as revenue scales for **CPA, liability insurance, paid tools, and Stripe**—items still **`[TBD — confirm actual quotes]`** or quoted at higher volume.
 
@@ -149,9 +149,9 @@ All numbers below match the business plan and public site—**no unapproved pric
 
 | Package | Price range | Revision rounds | Timeline |
 | --- | --- | ---: | --- |
-| **Launch** | $2,400–$3,800 | 1 | 2–4 weeks |
-| **Growth** | $4,500–$7,500 | 2 | 4–8 weeks |
-| **Partner** | $8,000–$12,000+ | 2 | 6–12 weeks |
+| **Launch** | $2,475–$3,925 (**~$2,400–$3,800** ACH) | 1 | 2–4 weeks |
+| **Growth** | $4,650–$7,725 (**~$4,500–$7,500** ACH) | 2 | 4–8 weeks |
+| **Partner** | $8,250–$12,375+ (**~$8,000–$12,000+** ACH) | 2 | 6–12 weeks |
 
 ### Care plans (month-to-month)
 
@@ -173,7 +173,7 @@ Unused included hours **roll over one month**. Work beyond included hours: **$75
 
 - **30-day** post-launch bug-fix warranty on every build
 - **Northwest Arkansas** primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US** clients welcome
-- **Payment terms:** **50%** deposit to schedule, **final 50% due when the site goes live**; optional **40/40/20** on larger builds
+- **Payment terms:** **50%** deposit to schedule, **final 50% due when the site goes live**; optional **40/40/20** on larger builds. **Build invoices:** standard quoted price for card; **3% Stripe ACH bank-transfer discount** when client chooses ACH (see [`docs/client-procedures.md`](./client-procedures.md)). **Care plans:** standard monthly price via ACH or card.
 - **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
 - Sell outcomes (calls, forms, bookings), not page counts; scope boundaries via revision limits
 

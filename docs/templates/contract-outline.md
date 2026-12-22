@@ -22,7 +22,11 @@ If the Proposal and this agreement conflict on **price, payment, revision count,
 
 ## 2. Payment terms (Stripe)
 
-All project fees are invoiced through **Stripe**. For **build** milestones (deposit, optional mid-milestone, and go-live), **ACH bank transfer** is the preferred payment method and **payment cards** remain accepted. Client pays each Stripe invoice by the due date on the invoice.
+All project fees are invoiced through **Stripe**. Client pays each Stripe invoice by the due date on the invoice.
+
+**Build milestones** (deposit, optional mid-milestone, and go-live): amounts in the Proposal are **standard quoted prices** for **payment card** settlement. If Client elects **Stripe ACH bank transfer** for build invoices, Client receives a **3% discount** off the standard amount on each applicable build invoice; those discounted invoices are sent with **ACH Direct Debit only** (cards not enabled on that invoice). If Client elects card, invoices reflect the **standard quoted price** with card payment enabled. Client’s choice is confirmed when Client accepts the Proposal.
+
+**Care plans** (if any): billed at the **standard listed monthly price** via **ACH or card**—no ACH discount on care-plan invoices.
 
 **Standard schedule (most Launch and Growth projects):**
 
@@ -37,7 +41,7 @@ All project fees are invoiced through **Stripe**. For **build** milestones (depo
 
 **Taxes:** [TBD — attorney to draft]
 
-Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form; Client may pay those invoices by **ACH or card**.
+Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form.
 
 ---
 
