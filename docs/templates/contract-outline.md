@@ -1,0 +1,146 @@
+# Master services agreement — business terms outline
+
+> **Legal review required:** [TBD — have a local Arkansas attorney review and turn this outline into your final master services agreement before your first signed contract. This is a plain-English business terms outline, not legal advice.]
+
+Use this outline with the signed [`proposal-template.md`](./proposal-template.md) (or attached PDF). Replace `[placeholders]` before legal review.
+
+---
+
+## 1. Parties & scope
+
+**Provider:** Mustard Seed Solutions (“Studio”), operated by Drake, serving Northwest Arkansas and remote US clients where the workflow fits.
+
+**Client:** [Legal business or individual name], [Address].
+
+**Effective date:** [Date].
+
+**Scope:** The Studio will design, build, and launch the website project described in **Proposal dated [Proposal Date]** for [Client / Business Name] (“Proposal”), incorporated by reference. The Proposal lists package tier, price, add-ons, timeline targets, revision rounds, and what is not included.
+
+If the Proposal and this agreement conflict on **price, payment, revision count, or warranty**, the **signed Proposal** controls unless a later signed addendum says otherwise.
+
+---
+
+## 2. Payment terms (Stripe)
+
+All project fees are invoiced through **Stripe** (payment cards and ACH). Client pays Stripe invoices by the due date on each invoice.
+
+**Standard schedule (most Launch and Growth projects):**
+
+| Milestone | Percentage | Due |
+| --- | ---: | --- |
+| Deposit — books production slot | **50%** | On or before kickoff / per Proposal |
+| Go-live | **50%** | At go-live, before or concurrent with DNS cutover and handoff |
+
+**Optional larger-build schedule (especially Partner):** **40%** deposit, **40%** at agreed mid-milestone, **20%** at go-live—only if stated in the Proposal.
+
+**Late payment:** [TBD — attorney to draft remedies, pause work, interest if any]
+
+**Taxes:** [TBD — attorney to draft]
+
+Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form.
+
+---
+
+## 3. Revision limits
+
+- **Launch package:** **1** revision round.
+- **Growth and Partner packages:** **2** revision rounds.
+
+A **revision round** means one **consolidated** batch of feedback from Client per round—not ongoing piecemeal requests.
+
+Feedback outside the included rounds, or requests that change scope, follow **Out-of-scope changes** (Section 6).
+
+---
+
+## 4. Out-of-scope changes
+
+**Non-urgent / nice-to-have:** Logged for **Phase 2 / post-launch** (future project, care-plan hours, or separate mini-scope). Not worked unless agreed in writing.
+
+**Urgent mid-project changes:** Quoted **in writing before work starts**—**$75/hour** or a **mini fixed-fee addendum**. Studio begins only after **written Client approval** (email reply or signed addendum).
+
+The same **$75/hour** baseline applies to care-plan work **beyond included monthly hours**, with Client approval first.
+
+---
+
+## 5. Client responsibilities & stall / pause clause
+
+Client will timely provide:
+
+- Brand assets, copy, photos (or purchased add-ons)
+- Access to **Client-owned** accounts (domain, DNS, hosting, analytics, forms, booking, payments)
+- Consolidated feedback within each revision round
+- Approvals needed for launch
+
+**Pause rule:** If Client is **idle** on required **content, assets, or feedback** for **10–14 calendar days**:
+
+1. Project **timeline pauses** (target dates shift).
+2. Project moves to **rescheduled** status and re-enters the Studio’s **next open production slot** when materials arrive.
+
+Studio may send reminders at approximately **Day 5**, **Day 10**, and **Day 14** and will document idle dates in the project log.
+
+---
+
+## 6. Ownership & intellectual property
+
+Upon **final payment** of all project fees due under the Proposal:
+
+- Client owns **all project deliverables**, including files, designs, and content created for Client under the Proposal.
+- **Accounts and logins** (domain registrar, DNS/Cloudflare, hosting, CMS, analytics, integrations) are set up in **Client’s name**; Studio retains no ownership of those accounts.
+- Studio grants any license needed for Client to use deliverables for Client’s business.
+
+Studio may display the work in a portfolio unless Client opts out in writing: [TBD — attorney to refine].
+
+Pre-existing Studio tools, templates, and know-how remain Studio property; Client receives a license to the integrated result as delivered.
+
+---
+
+## 7. Thirty-day post-launch bug-fix warranty
+
+Studio provides a **30-day post-launch bug-fix warranty** starting on the **go-live date** stated in writing at handoff.
+
+**Covered:** Defects in build/implementation (broken layouts, forms not submitting due to implementation, links wired incorrectly at launch, etc.).
+
+**Not covered:** New features, redesign, net-new pages, content changes, third-party outages, Client or third-party configuration changes after handoff, or issues outside original scope.
+
+After the warranty window, Client may enroll in a **month-to-month care plan** or maintain the site independently.
+
+**Warranty start:** [Launch date]  
+**Warranty end:** [Launch date + 30 days]
+
+---
+
+## 8. Cancellation & kill fee
+
+[TBD — attorney to draft: termination by either party, refund policy on deposit, work completed to date, and kill fee if Client cancels mid-project.]
+
+---
+
+## 9. Limitation of liability & governing law
+
+[TBD — Arkansas governing law, venue, limitation of liability cap, disclaimer of consequential damages — attorney to draft.]
+
+---
+
+## 10. General
+
+- **Independent contractor:** Studio is not Client’s employee.
+- **Entire agreement:** Proposal + this agreement + signed addenda.
+- **Amendments:** In writing, signed by both parties (e-sign acceptable if stated).
+- **Notices:** [Client email] / [Studio email]
+
+---
+
+## Signature block
+
+**Client — [Legal name]**
+
+Signature: ___________________________  
+Name: ___________________________  
+Title (if entity): ___________________________  
+Date: ___________________________
+
+**Mustard Seed Solutions**
+
+Signature: ___________________________  
+Name: Drake  
+Date: ___________________________
