@@ -1,0 +1,213 @@
+# Year-One Revenue Model (Mustard Seed Solutions)
+
+Approved planning assumptions for Drake’s first year of studio revenue. Package names, prices, timelines, and policies match [`docs/business-plan.md`](./business-plan.md) and the live site.
+
+## Approved assumptions (summary)
+
+| Assumption | Value |
+| --- | --- |
+| **Baseline hourly rate** (extra work beyond care-plan hours; client approval required) | **$75/hour** |
+| **Weekly capacity** | **20 billable hours/week** target; **15–16 realistic billable hours/week** after sales, admin, and non-billable overhead |
+| **Workload mix** | **1–3 concurrent build projects** plus growing monthly care plans |
+| **Build planning anchor** | **~$3,000 average** per closed build (mostly Launch in range **$2,400–$3,800**; occasional **Growth** $4,500–$7,500 or **Partner** $8,000–$12,000+ changes the blend) |
+| **Care-plan ramp** | Grow to **4–5 active care plans by year end** |
+
+**Care-plan tiers (fixed):**
+
+| Tier | Price | Included hours/month |
+| --- | ---: | ---: |
+| Essentials | $125/month | 1 hour |
+| Pro | $275/month | 3 hours |
+| Ongoing Partner | $525/month | 6 hours |
+
+Care plans are **month-to-month**; **unused included hours roll over one month**. Extra work beyond included hours bills at **$75/hour** with client approval.
+
+**Operating policies (aligned with business plan & site):**
+
+- **30-day** post-launch bug-fix warranty on every build package
+- **Revision rounds:** 1 on Launch; 2 on Growth and Partner
+- **Service area:** Northwest Arkansas primary (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`); **remote US clients** welcome
+- **Payment terms:** **50%** deposit to schedule, **50%** when the site goes live (optional **40/40/20** on larger builds)
+- **Discovery:** free **20-minute** intro call; **paid discovery** for larger custom builds (especially Partner)
+
+---
+
+## 1. Assumptions & capacity guardrails
+
+### Billable hours budget
+
+| Metric | Calculation | Hours |
+| --- | --- | ---: |
+| Target (year) | 20 hrs/week × 52 weeks | 1,040 |
+| **Realistic low (year)** | 15 hrs/week × 52 weeks | **780** |
+| **Realistic high (year)** | 16 hrs/week × 52 weeks | **832** |
+| **Realistic low (quarter)** | 15 hrs/week × 13 weeks | **195** |
+| **Realistic high (quarter)** | 16 hrs/week × 13 weeks | **208** |
+
+Build delivery, care-plan included work, warranty fixes, and approved overages all draw from this same pool. Sales, proposals, bookkeeping, and outreach are **not** in the 15–16 billable hours.
+
+### How care-plan hours compete with builds
+
+Included care hours are **reserved delivery**, not upside margin. As active plans grow, they consume a larger share of quarterly billable hours even when MRR is still ramping.
+
+**Example tier mix at year end (5 active plans — base & stretch scenarios):**
+
+| Plan | Tier | $/month | Hrs/month |
+| --- | --- | ---: | ---: |
+| A, B | Essentials | $125 × 2 | 2 |
+| C, D | Pro | $275 × 2 | 6 |
+| E | Ongoing Partner | $525 × 1 | 6 |
+| **Total** | | **$1,325 MRR** | **14 hrs/month** |
+
+- **Per quarter (steady state at 5 plans):** 14 × 3 = **42 hours** on care-plan included work (~20–22% of a 195-hour quarter).
+- **Rule of thumb:** each new **Pro** adds ~3 hrs/month; each **Ongoing Partner** adds ~6 hrs/month. Stack concurrent **builds (1–3)** only when care hours + build hours still fit under **195–208 hrs/quarter**.
+
+Concurrent Launch builds often land in the **~35–50 billable hours** range per project over 2–4 weeks; Growth/Partner run longer (4–12 weeks) and need fewer overlapping projects.
+
+---
+
+## 2. Quarterly milestones (Q1–Q4)
+
+| Quarter | Build targets | Care plans (active at quarter end) | Operational focus | Capacity check |
+| --- | --- | ---: | --- | --- |
+| **Q1** | **Conservative:** 1 Launch closing (~$2,700). **Base / stretch:** 2 Launch closes (~$3,000 avg → $6,000). | **0–1** (base: 1 Essentials by month 2) | Positioning, intro calls, first proposals; portfolio / site polish | **1** active build typical; care load minimal |
+| **Q2** | **Conservative:** 1 build. **Base / stretch:** 2 builds (~$3,000; stretch may include 1 Growth) | **1–3** (base: 2 plans) | Repeatable delivery; ask every launch client about care; local outreach | **1–2** concurrent builds; care **~3–9 hrs/mo** |
+| **Q3** | **Conservative:** 2 builds. **Base:** 2 × $3,000. **Stretch:** mix with 1 Growth-tier close | **2–4** (base: 3 plans) | Testimonials; refine proposal template; care onboarding | **2** concurrent builds common; care **~7–12 hrs/mo** |
+| **Q4** | **Conservative:** 2 builds. **Base / stretch:** 2 builds (stretch: higher ASP) | **4–5** (target mix per §4) | Year-end pipeline; renew month-to-month plans; plan year two | **1–3** builds + care **~12–14 hrs/mo** at 4–5 plans — guardrail quarter |
+
+---
+
+## 3. Revenue ranges (conservative / base / stretch)
+
+### Formulas
+
+1. **Quarterly build revenue** = Σ (each closed build’s contract value) recognized when invoiced per payment terms (model assumes majority of project value collected within the quarter the build goes live).
+2. **Quarterly care revenue** = Σ (monthly recurring care invoices actually billed each month in the quarter).
+3. **Year-one total revenue** = sum of Q1–Q4 (build + care).
+4. **Year-end MRR** = sum of active care-plan prices at end of December.
+5. **Annualized run rate (ARR)** = year-end MRR × 12 (care only; excludes future one-time builds).
+
+### Build revenue (one-time)
+
+| Quarter | Conservative | Base | Stretch |
+| --- | ---: | ---: | ---: |
+| Q1 | 1 × $2,700 = **$2,700** | 2 × $3,000 = **$6,000** | 2 × $3,000 = **$6,000** |
+| Q2 | 1 × $2,800 = **$2,800** | 2 × $3,000 = **$6,000** | $3,000 + $5,500 (Launch + Growth) = **$8,500** |
+| Q3 | 2 × $2,900 = **$5,800** | 2 × $3,000 = **$6,000** | $3,000 + $4,500 = **$7,500** |
+| Q4 | 2 × $3,000 = **$6,000** | 2 × $3,000 = **$6,000** | $3,000 + $6,000 = **$9,000** |
+| **Year build total** | **6 builds → $17,300** | **8 builds → $24,000** | **8 builds → $31,000** |
+
+*Conservative* reflects a slower Q1–Q2 ramp and sub–$3,000 Launch averages. *Base* is **2 builds per quarter × $3,000**. *Stretch* keeps 8 builds but adds **Growth-tier** pricing in Q2–Q4.
+
+### Care-plan revenue (recurring)
+
+Ramp timing: new plans start at the **beginning of the stated month**; quarterly care cash = sum of MRR for each month in the quarter.
+
+| Quarter | Conservative ramp | Base ramp | Stretch ramp |
+| --- | ---: | ---: | ---: |
+| Q1 | No plans → **$0** | 1 Essentials months 2–3: $125 + $125 = **$250** | 1 Essentials × 3 months = **$375** |
+| Q2 | 1 Essentials months 2–3: **$250** | 2 plans ($125+$275) × 3 = **$1,200** | 3 plans ($675 MRR) × 3 = **$2,025** |
+| Q3 | 2 plans ($400 MRR) × 3 = **$1,200** | 3 plans ($675 MRR) × 3 = **$2,025** | 4 plans ($1,200 MRR) × 3 = **$3,600** |
+| Q4 | 4 plans ($1,200 MRR) × 3 = **$3,600** | 5 plans ($1,325 MRR) × 3 = **$3,975** | 5 plans ($1,325 MRR) × 3 = **$3,975** |
+| **Year care total** | **$5,050** | **$7,450** | **$9,975** |
+
+**Check:** $250 + $1,200 + $2,025 + $3,975 = **$7,450** (base). $0 + $250 + $1,200 + $3,600 = **$5,050** (conservative). $375 + $2,025 + $3,600 + $3,975 = **$9,975** (stretch).
+
+### Combined quarterly & annual totals
+
+| Quarter | Conservative | Base | Stretch |
+| --- | ---: | ---: | ---: |
+| Q1 | $2,700 + $0 = **$2,700** | $6,000 + $250 = **$6,250** | $6,000 + $375 = **$6,375** |
+| Q2 | $2,800 + $250 = **$3,050** | $6,000 + $1,200 = **$7,200** | $8,500 + $2,025 = **$10,525** |
+| Q3 | $5,800 + $1,200 = **$7,000** | $6,000 + $2,025 = **$8,025** | $7,500 + $3,600 = **$11,100** |
+| Q4 | $6,000 + $3,600 = **$9,600** | $6,000 + $3,975 = **$9,975** | $9,000 + $3,975 = **$12,975** |
+| **Year-one total** | **$22,350** | **$31,450** | **$40,975** |
+
+**Check:** $2,700 + $3,050 + $7,000 + $9,600 = **$22,350**. $6,250 + $7,200 + $8,025 + $9,975 = **$31,450**. $6,375 + $10,525 + $11,100 + $12,975 = **$40,975**.
+
+### Year-end MRR & annualized care run rate
+
+| Scenario | Active plans (Dec 31) | Example mix | Year-end MRR | ARR (MRR × 12) |
+| --- | ---: | --- | ---: | ---: |
+| Conservative | 4 | 1 Essentials, 2 Pro, 1 Ongoing Partner | $125 + $550 + $525 = **$1,200** | **$14,400** |
+| Base | 5 | 2 Essentials, 2 Pro, 1 Ongoing Partner | $250 + $550 + $525 = **$1,325** | **$15,900** |
+| Stretch | 5 | Same as base | **$1,325** | **$15,900** |
+
+**Extra work** at **$75/hour** (beyond care plans, with approval) is **not** included above; track monthly as upside against the same 15–16 billable-hr/week cap.
+
+---
+
+## 4. Care-plan ramp & hour load
+
+### Quarter-by-quarter active count & example mix
+
+| Quarter end | Conservative | Base / stretch (by Q4) | Monthly included hrs (example) |
+| ---: | ---: | ---: | ---: |
+| Q1 | 0 | 1 (Essentials) | 1 |
+| Q2 | 1 (Essentials) | 2 (Essentials + Pro) | 4 |
+| Q3 | 2 (Essentials + Pro) | 3 (Essentials + 2 Pro) | 7 |
+| Q4 | 4 (1E + 2P + 1O) | 5 (2E + 2P + 1O) | 12 → **14** |
+
+### Monthly MRR & hours committed (base path)
+
+| Month (illustrative) | Active plans | MRR | Included hrs/month |
+| --- | ---: | ---: | ---: |
+| Jan | 0 | $0 | 0 |
+| Feb | 1 | $125 | 1 |
+| Mar | 1 | $125 | 1 |
+| Apr | 2 | $400 | 4 |
+| May | 2 | $400 | 4 |
+| Jun | 2 | $400 | 4 |
+| Jul | 3 | $675 | 7 |
+| Aug | 3 | $675 | 7 |
+| Sep | 3 | $675 | 7 |
+| Oct | 5 | $1,325 | 14 |
+| Nov | 5 | $1,325 | 14 |
+| Dec | 5 | $1,325 | 14 |
+
+Roll-over policy can create short spikes in delivered hours; treat **14 hrs/month** as the steady-state planning load at five plans.
+
+---
+
+## 5. Build pipeline & conversion notes
+
+These are **internal planning assumptions to measure**, not market benchmarks. Replace with actuals from CRM / spreadsheet each month.
+
+| Metric | Conservative | Base | Stretch | Notes |
+| --- | ---: | ---: | ---: | --- |
+| Closed builds (year) | 6 | 8 | 8 | Tied to §3 |
+| Avg builds closed / quarter (steady state) | 1.5 | 2 | 2 | After Q1 ramp |
+| Intro calls needed (if **50%** intro → proposal) | Track | Track | Track | Log booked intro calls weekly |
+| Proposals needed (if **40%** proposal → signed) | ~15 / year for 6 closes | ~20 / year for 8 closes | ~20 / year | 8 ÷ 0.4 = 20 |
+| Concurrent build slots | 1–2 | 1–3 | 1–3 | Respect §1 hour cap |
+| Care attach (goal) | ≥ 50% of launches → plan within 60 days | Same | Same | Essentials entry, upgrade to Pro |
+
+**Example base-year funnel (illustrative):** 8 signed builds at 40% proposal win → **~20 proposals**; at 50% intro-to-proposal → **~40 intro calls** — adjust denominators when real conversion data exists.
+
+---
+
+## 6. Expense & net-margin notes
+
+Do **not** treat margin as final until actual expenses are filled in. Categories to track (amounts are placeholders only):
+
+| Category | Year-one budget |
+| --- | --- |
+| Cloudflare / hosting (client + studio) | [TBD — fill in actuals] |
+| Domains & business email | [TBD — fill in actuals] |
+| Software subscriptions (design, PM, accounting) | [TBD — fill in actuals] |
+| Payment processing (Stripe / card fees) | [TBD — fill in actuals] |
+| LLC, accounting, insurance | [TBD — fill in actuals] |
+| Tax reserve (federal / state / self-employment) | [TBD — fill in actuals] |
+
+**Net margin (when actuals exist):**
+
+`Net ≈ (year-one total revenue from §3) − (sum of expenses above) − (estimated tax on net profit)`
+
+Payment timing: **50% deposits** improve cash before delivery; care plans smooth months between launches. Reconcile quarterly against **195–208 realistic billable hours** so care + builds do not outrun capacity.
+
+---
+
+## Related documents
+
+- [`docs/business-plan.md`](./business-plan.md) — packages, care plans, payment terms, warranty, discovery
+- Key metrics section in the business plan — discovery calls, proposal acceptance, average project value, MRR, lead-to-client conversion
