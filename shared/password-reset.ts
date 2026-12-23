@@ -19,6 +19,19 @@ export function isLocalDevHostname(hostname: string): boolean {
   return hostname === 'localhost' || hostname === '127.0.0.1';
 }
 
+export function requestHostnameFromUrl(requestUrl: string): string {
+  try {
+    return new URL(requestUrl).hostname;
+  } catch {
+    return '';
+  }
+}
+
+/** Dev-only: log full reset links when the incoming request host is local. */
+export function shouldLogDevResetLink(requestUrl: string): boolean {
+  return isLocalDevHostname(requestHostnameFromUrl(requestUrl));
+}
+
 export function normalizeOrigin(origin: string): string | null {
   try {
     const url = new URL(origin);
@@ -31,7 +44,7 @@ export function normalizeOrigin(origin: string): string | null {
   }
 }
 
-export function isAllowedSiteOrigin(origin: string): boolean {
+export function isAllowedSiteOrigin(origin: string, requestHostname: string): boolean {
   const normalized = normalizeOrigin(origin);
   if (!normalized) {
     return false;
@@ -41,10 +54,13 @@ export function isAllowedSiteOrigin(origin: string): boolean {
   }
   try {
     const { hostname } = new URL(normalized);
-    return isLocalDevHostname(hostname);
+    if (isLocalDevHostname(hostname)) {
+      return isLocalDevHostname(requestHostname);
+    }
   } catch {
     return false;
   }
+  return false;
 }
 
 /**
@@ -52,9 +68,11 @@ export function isAllowedSiteOrigin(origin: string): boolean {
  * Does not use Origin, Referer, or Host headers from untrusted clients for redirect targets.
  */
 export function resolvePasswordResetOrigin(requestUrl: string, siteUrlEnv: string | undefined): string {
+  const requestHostname = requestHostnameFromUrl(requestUrl);
+
   if (siteUrlEnv) {
     const configured = normalizeOrigin(siteUrlEnv.trim());
-    if (configured && isAllowedSiteOrigin(configured)) {
+    if (configured && isAllowedSiteOrigin(configured, requestHostname)) {
       return configured;
     }
   }
@@ -65,7 +83,7 @@ export function resolvePasswordResetOrigin(requestUrl: string, siteUrlEnv: strin
       return req.origin;
     }
     const httpsOrigin = `https://${req.hostname}`;
-    if (isAllowedSiteOrigin(httpsOrigin)) {
+    if (isAllowedSiteOrigin(httpsOrigin, requestHostname)) {
       return httpsOrigin;
     }
   } catch {
@@ -137,19 +155,18 @@ export function isValidEmail(email: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
-export function generateResetToken(): { raw: string; hash: string } {
+export async function hashToken(raw: string): Promise<string> {
+  const data = new TextEncoder().encode(raw);
+  const digest = await crypto.subtle.digest('SHA-256', data);
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+export async function generateResetToken(): Promise<{ raw: string; hash: string }> {
   const bytes = new Uint8Array(TOKEN_BYTES);
   crypto.getRandomValues(bytes);
   const raw = [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
-  return { raw, hash: hashToken(raw) };
-}
-
-export function hashToken(raw: string): string {
-  return bcrypt.hashSync(raw, 10);
-}
-
-export async function verifyTokenHash(raw: string, hash: string): Promise<boolean> {
-  return bcrypt.compare(raw, hash);
+  const hash = await hashToken(raw);
+  return { raw, hash };
 }
 
 export interface PasswordResetDependencies {
@@ -174,7 +191,7 @@ export async function requestPasswordReset(
     return;
   }
 
-  const { raw, hash } = generateResetToken();
+  const { raw, hash } = await generateResetToken();
   const now = deps.now ?? new Date();
   const expiresAt = new Date(now.getTime() + RESET_TTL_MS).toISOString();
 
@@ -214,29 +231,29 @@ export async function completePasswordReset(
   input: ResetPasswordInput,
 ): Promise<'ok' | 'invalid'> {
   const now = deps.now ?? new Date();
+  const tokenHash = await hashToken(input.token);
 
-  const { data: rows, error } = await deps.supabase
+  const { data: row, error: lookupError } = await deps.supabase
     .from('password_reset_tokens')
-    .select('id, user_id, token_hash, expires_at')
+    .select('id, user_id')
+    .eq('token_hash', tokenHash)
     .is('used_at', null)
     .gt('expires_at', now.toISOString())
-    .order('created_at', { ascending: false })
-    .limit(50);
+    .maybeSingle();
 
-  if (error || !rows?.length) {
+  if (lookupError || !row) {
     return 'invalid';
   }
 
-  let matchRow: (typeof rows)[number] | null = null;
-  for (const row of rows) {
-    const hash = row.token_hash as string;
-    if (await verifyTokenHash(input.token, hash)) {
-      matchRow = row;
-      break;
-    }
-  }
+  const { data: claimed, error: claimError } = await deps.supabase
+    .from('password_reset_tokens')
+    .update({ used_at: now.toISOString() })
+    .eq('id', row.id as string)
+    .is('used_at', null)
+    .select('id, user_id')
+    .maybeSingle();
 
-  if (!matchRow) {
+  if (claimError || !claimed) {
     return 'invalid';
   }
 
@@ -245,19 +262,14 @@ export async function completePasswordReset(
   const { error: userErr } = await deps.supabase
     .from('users')
     .update({ password_hash: passwordHash })
-    .eq('id', matchRow.user_id as string);
+    .eq('id', claimed.user_id as string);
 
   if (userErr) {
     console.error('password reset user update:', userErr);
     return 'invalid';
   }
 
-  await deps.supabase
-    .from('password_reset_tokens')
-    .update({ used_at: now.toISOString() })
-    .eq('id', matchRow.id as string);
-
-  await deps.supabase.from('password_reset_tokens').delete().eq('user_id', matchRow.user_id as string);
+  await deps.supabase.from('password_reset_tokens').delete().eq('user_id', claimed.user_id as string);
 
   return 'ok';
 }

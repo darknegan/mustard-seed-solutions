@@ -9,7 +9,10 @@ import {
   parseForgotPasswordBody,
   parseResetPasswordBody,
   requestPasswordReset,
+  isLocalDevHostname,
+  requestHostnameFromUrl,
   resolvePasswordResetOrigin,
+  shouldLogDevResetLink,
 } from '../shared/password-reset.js';
 import { routeTodos } from './todos.js';
 
@@ -416,6 +419,14 @@ async function forgotPassword(request: Request, env: Env): Promise<Response> {
 
   const resetOrigin = resolvePasswordResetOrigin(request.url, env.SITE_URL);
   const supabase = getSupabase(env);
+  const requestHost = requestHostnameFromUrl(request.url);
+  const allowDevResetLinkLog = shouldLogDevResetLink(request.url);
+
+  if (!env.RESEND_API_KEY && !allowDevResetLinkLog) {
+    console.warn(
+      '[auth/forgot-password] RESEND_API_KEY not set; reset email was not sent.',
+    );
+  }
 
   await requestPasswordReset(
     {
@@ -423,9 +434,13 @@ async function forgotPassword(request: Request, env: Env): Promise<Response> {
       sendEmail: env.RESEND_API_KEY
         ? (emailPayload) => sendPasswordResetEmail(env, emailPayload)
         : undefined,
-      logDevResetLink: (link) => {
-        console.info('[auth/forgot-password] Dev reset link (no RESEND_API_KEY):', link);
-      },
+      logDevResetLink: allowDevResetLinkLog
+        ? (link) => {
+            if (isLocalDevHostname(requestHost)) {
+              console.info('[auth/forgot-password] Dev reset link (local, no RESEND_API_KEY):', link);
+            }
+          }
+        : undefined,
     },
     parsed,
     resetOrigin,
