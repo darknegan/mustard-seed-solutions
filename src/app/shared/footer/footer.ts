@@ -38,6 +38,7 @@ export class FooterComponent {
       links: [
         { label: 'About', href: '/about' },
         { label: 'Process', href: '/process' },
+        { label: 'Portfolio', href: '/portfolio' },
         { label: 'Service area', href: '/about' },
         { label: 'Free consult', href: '/#contact' },
       ],

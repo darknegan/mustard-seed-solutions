@@ -1,0 +1,44 @@
+<article
+  class="portfolio-card"
+  [class.portfolio-card--reversed]="reversed()"
+>
+  <div class="portfolio-card__frame">
+    <app-project-browser-frame
+      [projectName]="project().name"
+      [url]="project().url"
+      [domain]="project().domain"
+      [previewSrc]="project().previewSrc"
+      [imageLoading]="imageLoading()"
+    />
+  </div>
+
+  <div class="portfolio-card__copy">
+    <div class="portfolio-card__meta">
+      <span class="portfolio-card__category">{{ project().categoryLabel }}</span>
+      <span class="portfolio-card__live">
+        <span class="portfolio-card__live-dot" aria-hidden="true"></span>
+        Live
+      </span>
+    </div>
+
+    <h2 class="portfolio-card__title mss-h2">{{ project().name }}</h2>
+
+    <p class="portfolio-card__desc mss-body mss-text-secondary">{{ project().description }}</p>
+
+    <ul class="portfolio-card__tags">
+      @for (tag of project().tags; track tag) {
+        <li class="portfolio-card__tag">{{ tag }}</li>
+      }
+    </ul>
+
+    <a
+      class="portfolio-card__cta p-button p-component p-button-rounded mss-btn-primary"
+      [href]="project().url"
+      target="_blank"
+      rel="noopener noreferrer"
+      [attr.aria-label]="'Visit ' + project().name + ' live site (opens in a new tab)'"
+    >
+      Visit live site ↗
+    </a>
+  </div>
+</article>

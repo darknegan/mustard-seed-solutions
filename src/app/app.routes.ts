@@ -1,6 +1,7 @@
 import { Routes } from '@angular/router';
 
 import { AboutPageComponent } from './about/about-page';
+import { PortfolioPageComponent } from './portfolio/portfolio-page';
 import { Home } from './home/home';
 import { ProcessPageComponent } from './process/process-page';
 import { SolutionsPageComponent } from './solutions/solutions-page';
@@ -31,6 +32,11 @@ export const routes: Routes = [
     path: 'about',
     component: AboutPageComponent,
     title: 'About — Mustard Seed Solutions',
+  },
+  {
+    path: 'portfolio',
+    component: PortfolioPageComponent,
+    title: 'Portfolio — Mustard Seed Solutions',
   },
   {
     path: 'privacy',

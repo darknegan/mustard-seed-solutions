@@ -1,0 +1,46 @@
+<div id="top" class="portfolio-page">
+  <section
+    class="portfolio-hero mss-section mss-section--base mss-section--page-top"
+    aria-labelledby="portfolio-heading"
+  >
+    <div class="portfolio-hero__bg" aria-hidden="true">
+      <div class="portfolio-hero__grid"></div>
+      <div class="portfolio-hero__glow portfolio-hero__glow--sky"></div>
+      <div class="portfolio-hero__glow portfolio-hero__glow--orange"></div>
+    </div>
+
+    <div class="mss-container portfolio-hero__inner">
+      <span class="mss-eyebrow">Portfolio</span>
+
+      <h1 id="portfolio-heading" class="portfolio-hero__title mss-display-lg">
+        Real sites, built and <span class="portfolio-hero__accent">cared for</span>
+      </h1>
+
+      <p class="portfolio-hero__lede mss-body-lg mss-text-secondary">
+        A look at websites Mustard Seed Solutions has designed and built for churches, a cabin rental
+        business, and a regional board game convention.
+      </p>
+
+      <app-portfolio-filter-bar
+        [options]="filterOptions"
+        [selected]="selectedFilter()"
+        [resultLabel]="resultCountLabel()"
+        (selectedChange)="onFilterChange($event)"
+      />
+    </div>
+  </section>
+
+  <section class="portfolio-showcase mss-section mss-section--base" aria-label="Project showcase">
+    <div class="mss-container portfolio-showcase__list">
+      @for (project of visibleProjects(); track project.id; let i = $index) {
+        <app-portfolio-card
+          [project]="project"
+          [reversed]="i % 2 === 1"
+          [imageLoading]="i === 0 ? 'eager' : 'lazy'"
+        />
+      }
+    </div>
+  </section>
+
+  <app-cta />
+</div>
