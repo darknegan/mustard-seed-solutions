@@ -1,0 +1,103 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.portfolio-page {
+  min-height: 50vh;
+  width: 100%;
+}
+
+.portfolio-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(180deg, #050913 0%, #070b14 60%, #050913 100%);
+}
+
+.portfolio-hero__bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.portfolio-hero__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(148, 184, 230, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 184, 230, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 30% 0%, black 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 30% 0%, black 20%, transparent 75%);
+}
+
+.portfolio-hero__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(160px);
+  opacity: 0.2;
+}
+
+.portfolio-hero__glow--sky {
+  width: min(480px, 65vw);
+  height: min(480px, 65vw);
+  top: -160px;
+  left: -120px;
+  background: radial-gradient(circle, var(--mss-sky) 0%, transparent 65%);
+}
+
+.portfolio-hero__glow--orange {
+  width: min(420px, 60vw);
+  height: min(420px, 60vw);
+  top: 40px;
+  right: -100px;
+  background: radial-gradient(circle, var(--mss-orange-strong) 0%, transparent 65%);
+}
+
+.portfolio-hero__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.portfolio-hero__title {
+  margin: 0;
+  max-width: 16ch;
+}
+
+.portfolio-hero__accent {
+  font-style: italic;
+  color: var(--mss-orange-strong);
+}
+
+.portfolio-hero__lede {
+  margin: 0;
+  max-width: 62ch;
+}
+
+.portfolio-showcase {
+  padding-top: 0;
+}
+
+.portfolio-showcase__list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .portfolio-hero__title {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.75px;
+    max-width: none;
+  }
+
+  .portfolio-hero__lede {
+    font-size: 16px;
+  }
+}

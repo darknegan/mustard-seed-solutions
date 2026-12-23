@@ -35,6 +35,7 @@ export class NavComponent {
     { label: 'About', href: '/about' },
     { label: 'Process', href: '/process' },
     { label: 'Solutions', href: '/solutions' },
+    { label: 'Portfolio', href: '/portfolio' },
   ];
 
   protected toggleMobile(): void {
