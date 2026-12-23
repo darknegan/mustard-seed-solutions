@@ -26,7 +26,7 @@ interface CarePlanTier {
   readonly priceNote: string;
   readonly summary: string;
   readonly features: readonly string[];
-  readonly includedHours: string;
+  readonly scope: string;
   readonly responseTime: string;
   readonly cta: string;
   readonly recommended?: boolean;
@@ -157,8 +157,8 @@ export class SolutionsComponent {
       name: 'Essentials',
       price: '$95',
       priceNote: '/ month',
-      summary: 'Hosting, safety, and updates handled — you reach out when you need a change.',
-      includedHours: 'Baseline only — ad-hoc updates at $75 / hour',
+      summary: 'Hosting, safety, and updates handled — request a scoped update or upgrade when you need changes.',
+      scope: 'Shared baseline only',
       responseTime: 'Within 2 business days',
       features: [
         'Hosting and a secure connection (HTTPS) for visitors',
@@ -166,6 +166,7 @@ export class SolutionsComponent {
         'Alerts if the site goes down',
         'Software and security updates behind the scenes',
         'Month-to-month — you own every file, account, and login',
+        'Content or layout changes? Ask for a scoped update or move to Pro',
       ],
       cta: 'Choose Essentials',
       accent: 'sky',
@@ -175,14 +176,14 @@ export class SolutionsComponent {
       name: 'Pro',
       price: '$275',
       priceNote: '/ month',
-      summary: 'Included hours each month for small layout fixes and visual pages — not heavy data builds.',
-      includedHours: '3 hours / month (unused hours roll over 1 month)',
+      summary: 'Ongoing content updates and small site improvements — not heavy data builds.',
+      scope: 'Content updates and small functional tweaks',
       responseTime: 'Within 24 hours on business days',
       features: [
         'Everything in Essentials',
-        'Small functional tweaks beyond text edits (such as layout fixes)',
+        'Ongoing content updates on your site',
+        'Small functional tweaks beyond content changes (such as layout fixes)',
         'Small visual-only pages that do not pull from a database',
-        'Extra work beyond included hours only with your OK, at $75 / hour',
       ],
       cta: 'Choose Pro',
       recommended: true,
@@ -193,8 +194,8 @@ export class SolutionsComponent {
       name: 'Elite',
       price: '$525',
       priceNote: '/ month',
-      summary: 'A steady web partner — bigger landing pages and conversion work without surprise one-off invoices.',
-      includedHours: '6 hours / month (unused hours roll over 1 month)',
+      summary: 'A steady web partner — bigger landing pages and conversion work without separate one-off invoices.',
+      scope: 'Strategy, priority support, and larger in-plan projects',
       responseTime: 'Same business day (Monday–Friday)',
       features: [
         'Everything in Pro',
@@ -212,7 +213,7 @@ export class SolutionsComponent {
       id: 'lead-capture',
       name: 'Lead Capture & Payments',
       icon: 'pi pi-wallet',
-      price: '+$100 / mo',
+      price: '+$50/mo · Setup from $350',
       summary:
         'Ongoing management and updates for multi-step intake or CRM-connected forms, quote and estimator calculators, and Stripe payment, deposit, or donation checkout flows.',
     },
@@ -220,7 +221,7 @@ export class SolutionsComponent {
       id: 'content-media',
       name: 'Content & Media',
       icon: 'pi pi-image',
-      price: '+$150 / mo',
+      price: '+$75/mo · Setup from $450',
       summary:
         'Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages.',
     },
@@ -228,7 +229,7 @@ export class SolutionsComponent {
       id: 'growth-tools',
       name: 'Growth Tools',
       icon: 'pi pi-calendar',
-      price: '+$150 / mo',
+      price: '+$75/mo · Setup from $450',
       summary:
         'Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local search updates, and automated Google review and reputation workflows.',
     },
@@ -236,7 +237,7 @@ export class SolutionsComponent {
       id: 'analytics',
       name: 'Analytics',
       icon: 'pi pi-chart-bar',
-      price: '+$125 / mo',
+      price: '+$50/mo · Setup from $300',
       summary:
         'Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what is trending and driving sales.',
     },

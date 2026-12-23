@@ -176,7 +176,8 @@ Document dates in the project log so expectations stay fair for both sides.
 
 - **Quote in writing before work starts:** **$75/hour** or a **mini fixed-fee addendum**.
 - Obtain **written client approval** (email reply or signed addendum).
-- Same **$75/hour** baseline applies to care-plan work **beyond included hours** (with approval)—see business plan.
+
+**Internal:** **$75/hour** is the estimating baseline for urgent build scope (not published on the website). Care plans are **not** billed for extra-time overages initially—see business plan guardrails.
 
 ---
 
@@ -218,15 +219,26 @@ Client email wording: [`templates/client-emails.md`](./templates/client-emails.m
 
 Bill automatically via **Stripe recurring billing**:
 
-| Tier | Price | Included hours/month |
-| --- | ---: | ---: |
-| **Essentials** | $95/mo | 0 (baseline only; ad-hoc at $75/hour) |
-| **Pro** | $275/mo | 3 hours |
-| **Elite** | $525/mo | 6 hours |
+| Tier | Price | Scope (client-facing) | Response |
+| --- | ---: | --- | --- |
+| **Essentials** | $95/mo | Shared baseline only | 2 business days |
+| **Pro** | $275/mo | Essentials + content updates, small tweaks & visual pages | 24 hr (business days) |
+| **Elite** | $525/mo | Pro + same-day priority, strategy call, larger in-plan projects | Same business day (Mon–Fri) |
 
-**Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. Care plans are **month-to-month**; **unused included hours roll over one month** on **Pro** and **Elite**. Extra hours: **$75/hour**, **client approval first**. Standard monthly price via **ACH or card** — **no ACH discount** on care.
+**Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. Care plans are **month-to-month**. Standard monthly price via **ACH or card** — **no ACH discount** on care. **100% client ownership** of files, accounts, and logins.
 
-**Monthly care plan add-ons** (lead capture, content, growth tools, analytics) stack on any active care tier — see [`docs/business-plan.md`](./business-plan.md). If the underlying feature is **not built yet**, scope **initial setup separately** (fixed quote or **$75/hour**) before the monthly add-on starts.
+**Monthly care plan add-ons** (lead capture, content, growth tools, analytics) stack on any active care tier — see [`docs/business-plan.md`](./business-plan.md) for monthly + **initial setup from** pricing. Setup is quoted separately when the feature is not live yet (waived/adjusted if built during the website project).
+
+### Internal capacity guardrails (not on website or client proposals)
+
+| Tier / add-on | Internal planning hrs/mo |
+| --- | ---: |
+| Essentials | ~0 hands-on |
+| Pro | ~3 |
+| Elite | ~6 |
+| Each monthly add-on (ongoing) | ~0.5–1 |
+
+**$75/hour** is for internal estimating and non-care ad-hoc work only. **No extra-time overages** on care plans initially—revisit with multiple active plans.
 
 ---
 
@@ -268,7 +280,7 @@ Deliver:
 ### Day 25–30 warranty wrap-up
 
 - Resolve remaining **warranty-eligible bugs**.
-- Transition to a **monthly care plan** if agreed (**Essentials** $95, **Pro** $275, **Elite** $525—month-to-month, **1-month hour rollover** on Pro and Elite).
+- Transition to a **monthly care plan** if agreed (**Essentials** $95, **Pro** $275, **Elite** $525—month-to-month).
 - Ask for a **Google review / testimonial** and **referrals** while the launch is still fresh.
 
 ### Day 60–90 touchpoint (no care plan)

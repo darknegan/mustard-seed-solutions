@@ -231,11 +231,11 @@ Your **30-day warranty** ends **[End date]**. I’ll close out any remaining **b
 
 | Plan | / month | Best for |
 | --- | ---: | --- |
-| **Essentials** | **$95** | Hosting, security, backups, updates — ad-hoc changes at $75/hr |
-| **Pro** | **$275** | 3 hrs/mo — layout tweaks, small visual pages, 24-hr response |
-| **Elite** | **$525** | 6 hrs/mo — same-day response, monthly strategy call, bigger builds in-plan |
+| **Essentials** | **$95** | Hosting, security, backups, updates — 2-business-day response |
+| **Pro** | **$275** | Content updates, layout tweaks, small visual pages — 24-hr business-day response |
+| **Elite** | **$525** | Same-day response (Mon–Fri), monthly strategy call, larger in-plan projects |
 
-Unused hours **roll over one month**; extra work is **$75/hr** with your OK. Reply if you’d like to enroll or hop on a quick call.
+All plans are **month-to-month**; you own every file, account, and login. Reply if you’d like to enroll or hop on a quick call.
 
 **One favor:** If the site’s been good for you, a **Google review** or short testimonial helps other local owners find us—and I’m grateful for **referrals** to businesses who need the same clarity you wanted.
 

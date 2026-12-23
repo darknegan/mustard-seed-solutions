@@ -60,9 +60,9 @@ Feedback outside the included rounds, or requests that change scope, follow **Ou
 
 **Non-urgent / nice-to-have:** Logged for **Phase 2 / post-launch** (future project, care-plan hours, or separate mini-scope). Not worked unless agreed in writing.
 
-**Urgent mid-project changes:** Quoted **in writing before work starts**—**$75/hour** or a **mini fixed-fee addendum**. Studio begins only after **written Client approval** (email reply or signed addendum).
+**Urgent mid-project changes:** Quoted **in writing before work starts** as a **mini fixed-fee addendum** (or other written quote). Studio begins only after **written Client approval** (email reply or signed addendum).
 
-The same **$75/hour** baseline applies to care-plan work **beyond included monthly hours**, with Client approval first.
+**Care plans:** Described by **scope and response times**, not hourly caps. Ongoing care does **not** include extra-time overage billing in standard terms—net-new scope is quoted in writing before work starts.
 
 ---
 

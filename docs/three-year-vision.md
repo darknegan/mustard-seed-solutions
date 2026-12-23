@@ -124,7 +124,7 @@ At **$75/hour**, **$120,000–$150,000** gross equals:
 | $120,000 | **1,600** hrs/yr | 52 | **~31** |
 | $150,000 | **2,000** hrs/yr | 52 | **~38** |
 
-That is **planning math**, not a mandate to bill 38 hours every week. Sustainable Year 3 revenue usually combines **packaged builds**, **care-plan hours**, and **approved overages** at **$75/hour**—not 2,000 pure hourly hours. Rate increases remain a **future review**, not an assumption in today’s pricing.
+That is **planning math**, not a mandate to bill 38 hours every week. Sustainable Year 3 revenue usually combines **packaged builds**, **care-plan delivery** (internal ~3 / ~6 hrs/mo on Pro / Elite), and **ad-hoc rescue** at **$75/hour**—not 2,000 pure hourly hours. **Care-plan extra-time overages** are **off** initially (revisit with multiple active plans). Rate increases remain a **future review**, not an assumption in today’s pricing.
 
 **Starting capacity (Year 1):** **20 billable hours/week** target; **15–16** realistic with a full-time day job.
 
@@ -155,18 +155,20 @@ All numbers below match the business plan and public site—**no unapproved pric
 
 ### Care plans (month-to-month)
 
-Shared baseline every tier (hosting/HTTPS, backups, malware scanning, downtime alerts, software updates). Unused included hours **roll over one month** on **Pro** and **Elite**. Work beyond included hours: **$75/hour**, **client approval required**. Standard monthly price via ACH or card — **no ACH discount** on care.
+Shared baseline every tier (hosting/HTTPS, backups, malware scanning, downtime alerts, software updates). **Public site and proposals:** scope, deliverables, and response times only—**no hourly rate, included hours, rollovers, or extra-time charges**. Standard monthly price via ACH or card — **no ACH discount** on care.
 
-| Tier | Price | Included hours/month |
-| --- | ---: | ---: |
-| **Essentials** | $95/month | 0 (baseline; ad-hoc at $75/hour) |
-| **Pro** | $275/month | 3 hours |
-| **Elite** | $525/month | 6 hours |
+| Tier | Price | Client-facing scope (summary) |
+| --- | ---: | --- |
+| **Essentials** | $95/month | Baseline only — 2-business-day response |
+| **Pro** | $275/month | Essentials + content/small tweaks — 24-hr business-day response |
+| **Elite** | $525/month | Pro + same-day priority, strategy call, larger in-plan projects |
+
+**Internal planning guardrails (not published):** Pro ~**3 hrs/mo**, Elite ~**6 hrs/mo**, each monthly add-on ~**0.5–1 hr/mo** light upkeep; **$75/hour** for estimating. **No care-plan overage billing** initially.
 
 ### Work mix & capacity
 
 - **1–3 concurrent build projects** plus growing monthly care plans
-- **$75/hour** baseline for overages and planning (see §2)
+- **$75/hour** internal baseline for planning and ad-hoc rescue (see §2)
 - **20 billable hours/week** starting target; **15–16** realistic in Year 1 with day job
 
 ### Policies & sales motion
