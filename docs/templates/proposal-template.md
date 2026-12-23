@@ -146,26 +146,26 @@ You own **100%** of deliverables: files, accounts, and logins. Domain, DNS, host
 
 **Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. **Month-to-month** — no long-term lock-in. You keep **100% ownership** of files, accounts, and logins. Billed at the **standard monthly price** via **ACH or card** — **no ACH discount** on care plans.
 
-Unused included hours **roll over one month** on **Pro** and **Elite**. Work beyond included hours: **$75/hour**, only with your approval.
+| Tier | Monthly | What’s included | Response |
+| --- | ---: | --- | --- |
+| **Essentials** | **$95** | Shared baseline (hosting, HTTPS, backups, malware scanning, downtime alerts, software updates) | **2 business days** |
+| **Pro** | **$275** | Everything in Essentials, plus ongoing content updates, small functional tweaks (e.g. layout fixes), and small visual-only pages | **24-hour business days** |
+| **Elite** | **$525** | Everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, and larger in-plan projects (e.g. campaign landing pages) without separate one-off invoices | **Same business day** (Mon–Fri) |
 
-| Tier | Monthly | Included work |
-| --- | ---: | --- |
-| **Essentials** | **$95** | Shared baseline only — **2-business-day** response; ad-hoc updates at **$75/hour** |
-| **Pro** | **$275** | **3 hours/month** — everything in Essentials, plus small functional tweaks (e.g. layout fixes) and small visual-only pages; **24-hour business-day** response |
-| **Elite** | **$525** | **6 hours/month** — everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, and larger builds (e.g. campaign landing pages) without separate one-off invoices |
+Scoped updates outside your plan tier can be quoted in writing before work starts (fixed fee).
 
 **Care plan interest:** ☐ Essentials ☐ Pro ☐ Elite ☐ Not at this time
 
 ### Monthly care plan add-ons (optional, with any active care plan)
 
-Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at the **standard monthly price** via **ACH or card** (no ACH discount). Each add-on reflects roughly **1–2 hours/month** of ongoing service at **$75/hour**. If the feature is **not built yet**, initial build/setup is quoted **separately** (fixed scope or **$75/hour**) before the monthly add-on covers ongoing work.
+Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at the **standard monthly price** via **ACH or card** (no ACH discount). **Initial setup** (when the feature is not live yet) is a **separate fixed fee** before ongoing monthly management—waived or adjusted if we built it during your website project.
 
-| Add-on package | / month | Ongoing service |
-| --- | ---: | --- |
-| **Lead Capture & Payments** | **+$100** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
-| **Content & Media** | **+$150** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
-| **Growth Tools** | **+$150** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
-| **Analytics** | **+$125** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
+| Add-on package | Monthly | Initial setup (from) | Ongoing service |
+| --- | ---: | ---: | --- |
+| **Lead Capture & Payments** | **+$100** | **$350** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
+| **Content & Media** | **+$150** | **$450** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
+| **Growth Tools** | **+$150** | **$450** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
+| **Analytics** | **+$125** | **$300** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
 
 **Monthly care add-on interest:** ☐ Lead Capture & Payments ☐ Content & Media ☐ Growth Tools ☐ Analytics ☐ None
 

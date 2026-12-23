@@ -6,7 +6,7 @@ Approved planning assumptions for Drake’s first year of studio revenue. Packag
 
 | Assumption | Value |
 | --- | --- |
-| **Baseline hourly rate** (extra work beyond care-plan hours; client approval required) | **$75/hour** |
+| **Baseline hourly rate** (internal planning / build rescue — **not published** on website; **no care-plan extra-time overages** initially) | **$75/hour** |
 | **Weekly capacity** | **20 billable hours/week** target; **15–16 realistic billable hours/week** after sales, admin, and non-billable overhead |
 | **Workload mix** | **1–3 concurrent build projects** plus growing monthly care plans |
 | **Build planning anchor** | **~$3,000 average ACH** per closed build (**~$3,093 standard** card quote — listed build prices are **~3% higher** so ACH after the **3% discount** hits the target service rate); mostly Launch **~$2,400–$3,800** ACH (**$2,475–$3,925** standard); occasional **Growth** or **Partner** changes the blend |
@@ -14,13 +14,13 @@ Approved planning assumptions for Drake’s first year of studio revenue. Packag
 
 **Care-plan tiers (fixed):**
 
-| Tier | Price | Included hours/month |
+| Tier | Price | Internal planning hrs/mo (not on website) |
 | --- | ---: | ---: |
-| Essentials | $95/month | 0 (baseline only; ad-hoc at $75/hour) |
-| Pro | $275/month | 3 hours |
-| Elite | $525/month | 6 hours |
+| Essentials | $95/month | ~0 hands-on |
+| Pro | $275/month | ~3 |
+| Elite | $525/month | ~6 |
 
-Care plans are **month-to-month**; **unused included hours roll over one month** on Pro and Elite. Extra work beyond included hours bills at **$75/hour** with client approval.
+Care plans are **month-to-month**; public pricing is **scope + response times** only. **No extra-time overage billing** on care initially (revisit with multiple active plans). Each monthly add-on: **~1–2 hrs/mo** ongoing after setup.
 
 **Operating policies (aligned with business plan & site):**
 
@@ -135,7 +135,7 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Base | 5 | 2 Essentials, 2 Pro, 1 Elite | $190 + $550 + $525 = **$1,265** | **$15,180** |
 | Stretch | 5 | Same as base | **$1,265** | **$15,180** |
 
-**Extra work** at **$75/hour** (beyond care plans, with approval) is **not** included above; track monthly as upside against the same 15–16 billable-hr/week cap.
+**Ad-hoc / rescue work** at **$75/hour** (internal rate; not care-plan overages) is **not** included above; track monthly as upside against the same 15–16 billable-hr/week cap.
 
 ---
 
@@ -152,7 +152,7 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 
 ### Monthly MRR & hours committed (base path)
 
-| Month (illustrative) | Active plans | MRR | Included hrs/month |
+| Month (illustrative) | Active plans | MRR | Internal planning hrs/month |
 | --- | ---: | ---: | ---: |
 | Jan | 0 | $0 | 0 |
 | Feb | 1 | $95 | 0 |
@@ -167,7 +167,7 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Nov | 5 | $1,265 | 12 |
 | Dec | 5 | $1,265 | 12 |
 
-Roll-over policy can create short spikes in delivered hours; treat **12 hrs/month** as the steady-state planning load at five plans.
+Treat **12 hrs/month** as the steady-state **internal** delivery budget at five plans (not client-facing hour caps).
 
 ---
 

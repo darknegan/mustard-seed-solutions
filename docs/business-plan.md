@@ -80,31 +80,35 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 
 - **Month-to-month** — no long-term lock-in
 - **100% client ownership** of files, accounts, and logins
-- Work beyond included hours: **$75/hour**, only with the client’s approval first
 - Billed at **standard monthly pricing** via **Stripe ACH or card** — **no 3% ACH discount** on care plans
-
-**Unused included hours roll over one month** on **Pro** and **Elite**.
+- **Public website and client proposals** describe care by **scope, deliverables, and response times** — not hourly rates or included hours (see internal guardrails below).
 
 ### Essentials — $95/month
 
 - Shared baseline only (hosting/HTTPS, scheduled backups, malware scanning, downtime alerts, software updates)
-- **2-business-day** response time; ad-hoc updates billed at **$75/hour**
+- **2-business-day** response time; scoped content/layout updates or upgrade to Pro when changes are needed (no hourly rate on the website)
 
 ### Pro — $275/month
 
-- **3 hours/month** included; **1-month rollover** of unused hours
 - Everything in Essentials, plus:
+  - Ongoing content updates
   - Small functional tweaks beyond content changes (such as layout fixes)
   - Small visual-only pages (not data-based)
 - **24-hour business-day** response time
 
 ### Elite — $525/month
 
-- **6 hours/month** included; **1-month rollover** of unused hours
 - Everything in Pro, plus:
   - **Priority same-day** response (Monday–Friday)
   - **Monthly strategy call**
   - Larger build projects (such as campaign landing pages or conversion overhauls) without separate one-off invoices
+
+### Internal planning guardrails (not published on the website)
+
+- **Baseline hourly rate:** **$75/hour** — for estimating builds, ad-hoc rescue work, and capacity planning only.
+- **Typical monthly delivery budget (internal):** Essentials ~0 hrs hands-on; Pro ~3 hrs/month; Elite ~6 hrs/month; each monthly add-on ~1–2 hrs/month ongoing after setup.
+- **Extra-time overages on care plans:** Drake is **not charging** clients for care-plan overages initially; revisit once multiple active care plans are in place.
+- **Hour rollovers:** Not offered publicly; do not quote rollovers in client-facing materials.
 
 ## Sales Model
 
@@ -131,16 +135,16 @@ Priced at standard (card) amounts; **3% ACH discount** applies when bundled on A
 
 ## Monthly care plan add-on packages
 
-**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Pricing reflects roughly **1–2 hours/month** of ongoing work at the **$75/hour** baseline.
+**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Website copy shows **monthly price + starting setup fee**; internal estimating uses ~**1–2 hrs/month** ongoing per add-on at **$75/hour** (internal only — see guardrails above).
 
-**Initial build or setup:** If the client does not yet have the underlying feature or integration, **initial build/setup is scoped separately** (fixed quote or **$75/hour**) before the monthly add-on covers ongoing management and updates.
+**Initial setup** covers getting the feature or integration built and configured before ongoing monthly management starts — **waived or adjusted** if already built as part of a new website build. Quote setup using the ranges below (fixed fee in proposals).
 
-| Package | Monthly add-on | Ongoing service |
-| --- | ---: | --- |
-| **Lead Capture & Payments** | **+$100/month** | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
-| **Content & Media** | **+$150/month** | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
-| **Growth Tools** | **+$150/month** | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
-| **Analytics** | **+$125/month** | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
+| Package | Monthly add-on | Initial setup (client-facing “from”) | Internal setup range | Ongoing service |
+| --- | ---: | ---: | --- | --- |
+| **Lead Capture & Payments** | **+$100/month** | **from $350** | $350–$750 (forms/CRM/calculator/Stripe scope) | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
+| **Content & Media** | **+$150/month** | **from $450** | $450–$750 (gallery/portfolio/blog/resource hub) | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
+| **Growth Tools** | **+$150/month** | **from $450** | $450–$750 (booking/scheduling, GBP, review automation) | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
+| **Analytics** | **+$125/month** | **from $300** | $300–$450 (conversion tracking, funnels, heatmaps) | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
 
 ## Post-Launch Warranty
 
