@@ -277,4 +277,5 @@ Payment timing: **50% deposits** improve cash before delivery; care plans smooth
 ## Related documents
 
 - [`docs/business-plan.md`](./business-plan.md) — packages, care plans, payment terms, warranty, discovery
+- [`docs/go-to-market-plan.md`](./go-to-market-plan.md) — acquisition phases, pipeline tracking, outreach volume guardrails
 - Key metrics section in the business plan — discovery calls, proposal acceptance, average project value, MRR, lead-to-client conversion

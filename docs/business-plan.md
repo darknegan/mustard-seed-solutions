@@ -116,6 +116,14 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 - Keep scope clear with revision limits and explicit boundaries.
 - Offer smaller scoped entry points instead of discounting.
 
+## Client acquisition & go-to-market
+
+Phased outreach, portfolio use, pipeline tracking, and reusable email templates live in **[`docs/go-to-market-plan.md`](./go-to-market-plan.md)** (Dec 2026 decisions):
+
+- **Phase 1 (now):** Warm referrals only while finishing four active builds; launch-wrap checklist per site for portfolio + testimonials.
+- **Phase 2 (after those sites):** Continue warm referrals and add direct, personalized outreach to NWA businesses with outdated sites—see weekly workflow there.
+- **Focus:** Broad NWA small business primary; churches/ministries/nonprofits secondary; remote US welcome; vertical review after **3–5** paid closes in Phase 2.
+
 ## Payment Terms
 
 - Standard structure: `50%` deposit to schedule, `50%` when the site goes live.
@@ -172,8 +180,8 @@ Projects start with a **free 20-minute intro call** to confirm fit, goals, and n
 - Publish service and pricing anchor language.
 
 ### Week 3
-- Outreach to at least 30 local businesses with personalized notes.
-- Offer quick website audits to open conversations.
+- Follow **[`go-to-market-plan.md`](./go-to-market-plan.md) Phase 1:** warm referral and testimonial asks (not a 30-business cold sprint while active builds are in flight).
+- Offer a **free 20-minute intro call** when a warm lead is ready—save broad local outbound for Phase 2 in the go-to-market plan.
 
 ### Week 4
 - Close first 1-2 clients.
@@ -190,3 +198,5 @@ I help small businesses in Northwest Arkansas launch websites that are clear, tr
 - Average project value
 - Monthly recurring revenue from care plans
 - Lead-to-client conversion rate
+
+See also acquisition metrics and pipeline stages in [`go-to-market-plan.md`](./go-to-market-plan.md).
