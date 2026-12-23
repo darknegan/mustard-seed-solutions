@@ -163,7 +163,7 @@ Shared baseline every tier (hosting/HTTPS, backups, malware scanning, downtime a
 | **Pro** | $275/month | Essentials + content/small tweaks — 24-hr business-day response |
 | **Elite** | $525/month | Pro + same-day priority, strategy call, larger in-plan projects |
 
-**Internal planning guardrails (not published):** Pro ~**3 hrs/mo**, Elite ~**6 hrs/mo**, each monthly add-on ~**1–2 hrs/mo** ongoing; **$75/hour** for estimating. **No care-plan overage billing** initially.
+**Internal planning guardrails (not published):** Pro ~**3 hrs/mo**, Elite ~**6 hrs/mo**, each monthly add-on ~**0.5–1 hr/mo** light upkeep; **$75/hour** for estimating. **No care-plan overage billing** initially.
 
 ### Work mix & capacity
 

@@ -162,10 +162,10 @@ Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at 
 
 | Add-on package | Monthly | Initial setup (from) | Ongoing service |
 | --- | ---: | ---: | --- |
-| **Lead Capture & Payments** | **+$100** | **$350** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
-| **Content & Media** | **+$150** | **$450** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
-| **Growth Tools** | **+$150** | **$450** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
-| **Analytics** | **+$125** | **$300** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
+| **Lead Capture & Payments** | **+$50** | **$350** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
+| **Content & Media** | **+$75** | **$450** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
+| **Growth Tools** | **+$75** | **$450** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
+| **Analytics** | **+$50** | **$300** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
 
 **Monthly care add-on interest:** ☐ Lead Capture & Payments ☐ Content & Media ☐ Growth Tools ☐ Analytics ☐ None
 

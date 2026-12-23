@@ -236,7 +236,7 @@ Bill automatically via **Stripe recurring billing**:
 | Essentials | ~0 hands-on |
 | Pro | ~3 |
 | Elite | ~6 |
-| Each monthly add-on (ongoing) | ~1–2 |
+| Each monthly add-on (ongoing) | ~0.5–1 |
 
 **$75/hour** is for internal estimating and non-care ad-hoc work only. **No extra-time overages** on care plans initially—revisit with multiple active plans.
 

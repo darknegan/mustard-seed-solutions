@@ -20,7 +20,7 @@ Approved planning assumptions for Drake’s first year of studio revenue. Packag
 | Pro | $275/month | ~3 |
 | Elite | $525/month | ~6 |
 
-Care plans are **month-to-month**; public pricing is **scope + response times** only. **No extra-time overage billing** on care initially (revisit with multiple active plans). Each monthly add-on: **~1–2 hrs/mo** ongoing after setup.
+Care plans are **month-to-month**; public pricing is **scope + response times** only. **No extra-time overage billing** on care initially (revisit with multiple active plans). Each monthly add-on: **~0.5–1 hr/mo** light upkeep after setup.
 
 **Operating policies (aligned with business plan & site):**
 

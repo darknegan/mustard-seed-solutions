@@ -213,7 +213,7 @@ export class SolutionsComponent {
       id: 'lead-capture',
       name: 'Lead Capture & Payments',
       icon: 'pi pi-wallet',
-      price: '+$100/mo · Setup from $350',
+      price: '+$50/mo · Setup from $350',
       summary:
         'Ongoing management and updates for multi-step intake or CRM-connected forms, quote and estimator calculators, and Stripe payment, deposit, or donation checkout flows.',
     },
@@ -221,7 +221,7 @@ export class SolutionsComponent {
       id: 'content-media',
       name: 'Content & Media',
       icon: 'pi pi-image',
-      price: '+$150/mo · Setup from $450',
+      price: '+$75/mo · Setup from $450',
       summary:
         'Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages.',
     },
@@ -229,7 +229,7 @@ export class SolutionsComponent {
       id: 'growth-tools',
       name: 'Growth Tools',
       icon: 'pi pi-calendar',
-      price: '+$150/mo · Setup from $450',
+      price: '+$75/mo · Setup from $450',
       summary:
         'Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local search updates, and automated Google review and reputation workflows.',
     },
@@ -237,7 +237,7 @@ export class SolutionsComponent {
       id: 'analytics',
       name: 'Analytics',
       icon: 'pi pi-chart-bar',
-      price: '+$125/mo · Setup from $300',
+      price: '+$50/mo · Setup from $300',
       summary:
         'Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what is trending and driving sales.',
     },

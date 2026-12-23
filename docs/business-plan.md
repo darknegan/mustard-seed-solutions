@@ -106,7 +106,7 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 ### Internal planning guardrails (not published on the website)
 
 - **Baseline hourly rate:** **$75/hour** — for estimating builds, ad-hoc rescue work, and capacity planning only.
-- **Typical monthly delivery budget (internal):** Essentials ~0 hrs hands-on; Pro ~3 hrs/month; Elite ~6 hrs/month; each monthly add-on ~1–2 hrs/month ongoing after setup.
+- **Typical monthly delivery budget (internal):** Essentials ~0 hrs hands-on; Pro ~3 hrs/month; Elite ~6 hrs/month; each monthly add-on ~0.5–1 hr/month light upkeep after setup.
 - **Extra-time overages on care plans:** Drake is **not charging** clients for care-plan overages initially; revisit once multiple active care plans are in place.
 - **Hour rollovers:** Not offered publicly; do not quote rollovers in client-facing materials.
 
@@ -135,16 +135,16 @@ Priced at standard (card) amounts; **3% ACH discount** applies when bundled on A
 
 ## Monthly care plan add-on packages
 
-**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Website copy shows **monthly price + starting setup fee**; internal estimating uses ~**1–2 hrs/month** ongoing per add-on at **$75/hour** (internal only — see guardrails above).
+**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Website copy shows **monthly price + starting setup fee**; internal estimating uses ~**0.5–1 hr/month** light upkeep per add-on at **$75/hour** (internal only — see guardrails above).
 
 **Initial setup** covers getting the feature or integration built and configured before ongoing monthly management starts — **waived or adjusted** if already built as part of a new website build. Quote setup using the ranges below (fixed fee in proposals).
 
 | Package | Monthly add-on | Initial setup (client-facing “from”) | Internal setup range | Ongoing service |
 | --- | ---: | ---: | --- | --- |
-| **Lead Capture & Payments** | **+$100/month** | **from $350** | $350–$750 (forms/CRM/calculator/Stripe scope) | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
-| **Content & Media** | **+$150/month** | **from $450** | $450–$750 (gallery/portfolio/blog/resource hub) | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
-| **Growth Tools** | **+$150/month** | **from $450** | $450–$750 (booking/scheduling, GBP, review automation) | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
-| **Analytics** | **+$125/month** | **from $300** | $300–$450 (conversion tracking, funnels, heatmaps) | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
+| **Lead Capture & Payments** | **+$50/month** | **from $350** | $350–$750 (forms/CRM/calculator/Stripe scope) | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
+| **Content & Media** | **+$75/month** | **from $450** | $450–$750 (gallery/portfolio/blog/resource hub) | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
+| **Growth Tools** | **+$75/month** | **from $450** | $450–$750 (booking/scheduling, GBP, review automation) | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
+| **Analytics** | **+$50/month** | **from $300** | $300–$450 (conversion tracking, funnels, heatmaps) | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
 
 ## Post-Launch Warranty
 
