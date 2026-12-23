@@ -4,3 +4,10 @@
 JWT_SECRET=
 SUPABASE_URL=
 SUPABASE_SERVICE_ROLE_KEY=
+
+# Optional: canonical site origin for password-reset links (production allowlist or localhost).
+# SITE_URL=https://mustard-seed-solutions.com
+
+# Optional: Resend API — sends real password-reset emails when set (otherwise link is logged in dev).
+# RESEND_API_KEY=
+# PASSWORD_RESET_FROM_EMAIL=Mustard Seed Solutions <portal@mustard-seed-solutions.com>

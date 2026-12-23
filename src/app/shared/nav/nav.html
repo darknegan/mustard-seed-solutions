@@ -12,12 +12,26 @@
 
     <nav class="nav__links" aria-label="Primary">
       @for (link of links; track link.href) {
-        <a class="nav__link" [href]="link.href" (click)="closeMobile()">{{ link.label }}</a>
+        <a
+          class="nav__link"
+          routerLinkActive="is-active"
+          [routerLinkActiveOptions]="{ exact: isExactNavLink(link.href) }"
+          ariaCurrentWhenActive="page"
+          [routerLink]="link.href"
+          (click)="closeMobile()"
+          >{{ link.label }}</a
+        >
       }
     </nav>
 
     <div class="nav__cta">
-      <a class="nav__link nav__link--ghost" href="/#contact">Free consult</a>
+      <a
+        class="nav__link nav__link--ghost"
+        routerLink="/"
+        fragment="contact"
+        (click)="closeMobile()"
+        >Free consult</a
+      >
       @if (!auth.isLoggedIn()) {
         <a
           routerLink="/login"
@@ -30,6 +44,7 @@
     </div>
 
     <button
+      #menuToggle
       type="button"
       class="nav__menu-btn"
       [attr.aria-expanded]="mobileOpen()"
@@ -45,9 +60,19 @@
 
   <div id="mobile-links" class="nav__mobile" [class.is-open]="mobileOpen()">
     @for (link of links; track link.href) {
-      <a class="nav__mobile-link" [href]="link.href" (click)="closeMobile()">{{ link.label }}</a>
+      <a
+        class="nav__mobile-link"
+        routerLinkActive="is-active"
+        [routerLinkActiveOptions]="{ exact: isExactNavLink(link.href) }"
+        ariaCurrentWhenActive="page"
+        [routerLink]="link.href"
+        (click)="closeMobile()"
+        >{{ link.label }}</a
+      >
     }
-    <a class="nav__mobile-link" href="/#contact" (click)="closeMobile()">Free consult</a>
+    <a class="nav__mobile-link" routerLink="/" fragment="contact" (click)="closeMobile()"
+      >Free consult</a
+    >
     @if (!auth.isLoggedIn()) {
       <a
         routerLink="/login"

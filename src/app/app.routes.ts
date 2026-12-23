@@ -51,6 +51,13 @@ export const routes: Routes = [
     data: { hideChrome: true },
   },
   {
+    path: 'reset-password',
+    loadComponent: () =>
+      import('./reset-password/reset-password-page').then((m) => m.ResetPasswordPageComponent),
+    title: 'Reset password — Mustard Seed Solutions',
+    data: { hideChrome: true },
+  },
+  {
     path: 'dashboard',
     loadComponent: () => import('./dashboard/dashboard-page').then((m) => m.DashboardPageComponent),
     canActivate: [requireAuthGuard],

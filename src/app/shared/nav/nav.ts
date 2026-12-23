@@ -1,5 +1,13 @@
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  HostListener,
+  inject,
+  signal,
+  viewChild,
+  ElementRef,
+} from '@angular/core';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 import { AuthService } from '@app/shared/services/auth.service';
 
@@ -11,7 +19,7 @@ interface NavLink {
 @Component({
   selector: 'app-nav',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, RouterLinkActive],
   templateUrl: './nav.html',
   styleUrl: './nav.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -20,6 +28,7 @@ export class NavComponent {
   protected readonly auth = inject(AuthService);
 
   protected readonly mobileOpen = signal(false);
+  private readonly menuToggle = viewChild<ElementRef<HTMLButtonElement>>('menuToggle');
 
   protected readonly links: readonly NavLink[] = [
     { label: 'Home', href: '/' },
@@ -34,5 +43,19 @@ export class NavComponent {
 
   protected closeMobile(): void {
     this.mobileOpen.set(false);
+  }
+
+  @HostListener('document:keydown.escape')
+  protected onDocumentEscape(): void {
+    if (!this.mobileOpen()) {
+      return;
+    }
+    this.closeMobile();
+    const toggle = this.menuToggle();
+    toggle?.nativeElement.focus();
+  }
+
+  protected isExactNavLink(href: string): boolean {
+    return href === '/';
   }
 }

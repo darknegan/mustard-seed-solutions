@@ -216,8 +216,31 @@
 .hero__ctas {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 16px;
   margin-top: 4px;
+}
+
+.hero__ctas a.hero__cta-btn.p-button {
+  line-height: 1.5 !important;
+  min-height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+:host ::ng-deep .hero__ctas .hero__cta-btn.p-button {
+  line-height: 1.5 !important;
+  min-height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+:host ::ng-deep .hero__ctas .hero__cta-btn.p-button .p-button-label {
+  line-height: 1.5 !important;
 }
 
 .hero__stats {

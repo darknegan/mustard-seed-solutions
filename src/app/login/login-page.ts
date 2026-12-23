@@ -49,8 +49,10 @@ export class LoginPageComponent {
   private readonly auth = inject(AuthService);
 
   protected readonly isSignup = signal(false);
+  protected readonly isForgotPassword = signal(false);
   protected readonly loading = signal(false);
   protected readonly errorMessage = signal('');
+  protected readonly infoMessage = signal('');
 
   protected readonly benefits: readonly PortalBenefit[] = [
     { id: 'visibility', label: 'Real-time project visibility' },
@@ -61,6 +63,10 @@ export class LoginPageComponent {
   protected readonly loginForm = this.fb.group({
     email: ['', [Validators.required, Validators.email]],
     password: ['', Validators.required],
+  });
+
+  protected readonly forgotForm = this.fb.group({
+    email: ['', [Validators.required, Validators.email]],
   });
 
   protected readonly signupForm = this.fb.group({
@@ -74,7 +80,51 @@ export class LoginPageComponent {
 
   protected toggleMode(): void {
     this.isSignup.update((v) => !v);
+    this.isForgotPassword.set(false);
     this.errorMessage.set('');
+    this.infoMessage.set('');
+  }
+
+  protected openForgotPassword(): void {
+    const loginEmail = this.loginForm.controls.email.value;
+    this.isForgotPassword.set(true);
+    this.isSignup.set(false);
+    this.errorMessage.set('');
+    this.infoMessage.set('');
+    if (loginEmail) {
+      this.forgotForm.controls.email.setValue(loginEmail);
+    }
+  }
+
+  protected cancelForgotPassword(): void {
+    this.isForgotPassword.set(false);
+    this.errorMessage.set('');
+    this.infoMessage.set('');
+  }
+
+  protected async submitForgotPassword(): Promise<void> {
+    if (this.forgotForm.invalid) {
+      this.forgotForm.markAllAsTouched();
+      return;
+    }
+
+    this.loading.set(true);
+    this.errorMessage.set('');
+    this.infoMessage.set('');
+
+    try {
+      const { email } = this.forgotForm.getRawValue();
+      const message = await this.auth.requestPasswordReset(email);
+      this.infoMessage.set(message);
+    } catch (err) {
+      const message =
+        err instanceof HttpErrorResponse || err instanceof Error
+          ? this.resolveAuthFailure(err)
+          : LoginPageComponent.authFailureFallback;
+      this.errorMessage.set(message);
+    } finally {
+      this.loading.set(false);
+    }
   }
 
   protected async submitLogin(): Promise<void> {

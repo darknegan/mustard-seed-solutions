@@ -110,6 +110,12 @@
   transition: color 0.15s ease;
 }
 
+.footer__link--email {
+  overflow-wrap: anywhere;
+  word-break: normal;
+  max-width: 100%;
+}
+
 .footer__link:hover,
 .footer__link:focus-visible {
   color: var(--mss-orange);
