@@ -30,7 +30,12 @@
           <ul class="footer__list">
             @for (link of column.links; track link.label) {
               <li>
-                <a class="footer__link" [href]="link.href">{{ link.label }}</a>
+                <a
+                  class="footer__link"
+                  [class.footer__link--email]="link.href.startsWith('mailto:')"
+                  [href]="link.href"
+                  >{{ link.label }}</a
+                >
               </li>
             }
           </ul>

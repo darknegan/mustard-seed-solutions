@@ -3,6 +3,16 @@ import { body, validationResult } from 'express-validator';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 
+import {
+  completePasswordReset,
+  PASSWORD_RESET_GENERIC_MESSAGE,
+  PASSWORD_RESET_SUCCESS_MESSAGE,
+  parseForgotPasswordBody,
+  parseResetPasswordBody,
+  requestPasswordReset,
+  resolvePasswordResetOrigin,
+} from '../../../shared/password-reset.js';
+
 import { env } from '../config/env.js';
 import { getSupabase } from '../config/supabase.js';
 
@@ -214,4 +224,84 @@ authRouter.get('/me', async (req: Request, res: Response): Promise<void> => {
       createdAt: user.created_at,
     },
   });
+});
+
+async function sendPasswordResetEmail(payload: {
+  to: string;
+  subject: string;
+  html: string;
+}): Promise<void> {
+  if (!env.resendApiKey) {
+    console.warn('[auth/forgot-password] RESEND_API_KEY not set; email not sent.');
+    return;
+  }
+
+  const from =
+    env.passwordResetFromEmail || 'Mustard Seed Solutions <portal@mustard-seed-solutions.com>';
+
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.resendApiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from,
+      to: payload.to,
+      subject: payload.subject,
+      html: payload.html,
+    }),
+  });
+
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(`Resend error ${res.status}: ${text.slice(0, 200)}`);
+  }
+}
+
+authRouter.post('/forgot-password', async (req: Request, res: Response): Promise<void> => {
+  const parsed = parseForgotPasswordBody(req.body);
+  if (!parsed) {
+    res.status(400).json({ error: 'Invalid request body.' });
+    return;
+  }
+
+  const syntheticRequestUrl = env.siteUrl
+    ? `${env.siteUrl.replace(/\/$/, '')}/api/auth/forgot-password`
+    : `http://${req.hostname}:${env.port}/api/auth/forgot-password`;
+
+  const resetOrigin = resolvePasswordResetOrigin(syntheticRequestUrl, env.siteUrl || undefined);
+  const supabase = getSupabase();
+
+  await requestPasswordReset(
+    {
+      supabase,
+      sendEmail: env.resendApiKey ? sendPasswordResetEmail : undefined,
+      logDevResetLink: (link) => {
+        console.info('[auth/forgot-password] Dev reset link (no RESEND_API_KEY):', link);
+      },
+    },
+    parsed,
+    resetOrigin,
+  );
+
+  res.json({ message: PASSWORD_RESET_GENERIC_MESSAGE });
+});
+
+authRouter.post('/reset-password', async (req: Request, res: Response): Promise<void> => {
+  const parsed = parseResetPasswordBody(req.body);
+  if (!parsed) {
+    res.status(400).json({ error: 'Invalid request body.' });
+    return;
+  }
+
+  const supabase = getSupabase();
+  const outcome = await completePasswordReset({ supabase }, parsed);
+
+  if (outcome === 'invalid') {
+    res.status(400).json({ error: 'This reset link is invalid or has expired.' });
+    return;
+  }
+
+  res.json({ message: PASSWORD_RESET_SUCCESS_MESSAGE });
 });

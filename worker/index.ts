@@ -2,6 +2,15 @@ import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import bcrypt from 'bcryptjs';
 import { SignJWT, jwtVerify } from 'jose';
 
+import {
+  completePasswordReset,
+  PASSWORD_RESET_GENERIC_MESSAGE,
+  PASSWORD_RESET_SUCCESS_MESSAGE,
+  parseForgotPasswordBody,
+  parseResetPasswordBody,
+  requestPasswordReset,
+  resolvePasswordResetOrigin,
+} from '../shared/password-reset.js';
 import { routeTodos } from './todos.js';
 
 export interface Env {
@@ -9,6 +18,12 @@ export interface Env {
   JWT_SECRET: string;
   SUPABASE_URL: string;
   SUPABASE_SERVICE_ROLE_KEY: string;
+  /** Optional canonical site origin (must match production allowlist or localhost). */
+  SITE_URL?: string;
+  /** Resend API key for password-reset emails in production. */
+  RESEND_API_KEY?: string;
+  /** From address for Resend (e.g. portal@mustard-seed-solutions.com). */
+  PASSWORD_RESET_FROM_EMAIL?: string;
 }
 
 const SALT_ROUNDS = 12;
@@ -354,6 +369,94 @@ async function getAdminMockPlanningBriefs(request: Request, env: Env): Promise<R
   });
 }
 
+async function sendPasswordResetEmail(
+  env: Env,
+  payload: { to: string; subject: string; html: string },
+): Promise<void> {
+  if (!env.RESEND_API_KEY) {
+    console.warn('[auth/forgot-password] RESEND_API_KEY not set; email not sent.');
+    return;
+  }
+  const from =
+    env.PASSWORD_RESET_FROM_EMAIL?.trim() ||
+    'Mustard Seed Solutions <portal@mustard-seed-solutions.com>';
+
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.RESEND_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from,
+      to: payload.to,
+      subject: payload.subject,
+      html: payload.html,
+    }),
+  });
+
+  if (!res.ok) {
+    const text = await res.text();
+    throw new Error(`Resend error ${res.status}: ${text.slice(0, 200)}`);
+  }
+}
+
+async function forgotPassword(request: Request, env: Env): Promise<Response> {
+  let body: unknown;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ error: 'Invalid JSON body.' }, 400);
+  }
+
+  const parsed = parseForgotPasswordBody(body);
+  if (!parsed) {
+    return json({ error: 'Invalid request body.' }, 400);
+  }
+
+  const resetOrigin = resolvePasswordResetOrigin(request.url, env.SITE_URL);
+  const supabase = getSupabase(env);
+
+  await requestPasswordReset(
+    {
+      supabase,
+      sendEmail: env.RESEND_API_KEY
+        ? (emailPayload) => sendPasswordResetEmail(env, emailPayload)
+        : undefined,
+      logDevResetLink: (link) => {
+        console.info('[auth/forgot-password] Dev reset link (no RESEND_API_KEY):', link);
+      },
+    },
+    parsed,
+    resetOrigin,
+  );
+
+  return json({ message: PASSWORD_RESET_GENERIC_MESSAGE });
+}
+
+async function resetPassword(request: Request, env: Env): Promise<Response> {
+  let body: unknown;
+  try {
+    body = await request.json();
+  } catch {
+    return json({ error: 'Invalid JSON body.' }, 400);
+  }
+
+  const parsed = parseResetPasswordBody(body);
+  if (!parsed) {
+    return json({ error: 'Invalid request body.' }, 400);
+  }
+
+  const supabase = getSupabase(env);
+  const outcome = await completePasswordReset({ supabase }, parsed);
+
+  if (outcome === 'invalid') {
+    return json({ error: 'This reset link is invalid or has expired.' }, 400);
+  }
+
+  return json({ message: PASSWORD_RESET_SUCCESS_MESSAGE });
+}
+
 async function me(request: Request, env: Env): Promise<Response> {
   const authHeader = request.headers.get('Authorization');
 
@@ -417,6 +520,12 @@ async function handleAuth(request: Request, env: Env): Promise<Response> {
   }
   if (path === '/api/auth/me' && request.method === 'GET') {
     return me(request, env);
+  }
+  if (path === '/api/auth/forgot-password' && request.method === 'POST') {
+    return forgotPassword(request, env);
+  }
+  if (path === '/api/auth/reset-password' && request.method === 'POST') {
+    return resetPassword(request, env);
   }
 
   return json({ error: 'Not found' }, 404);

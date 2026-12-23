@@ -30,6 +30,8 @@
   color: var(--mss-sky);
   text-decoration: underline;
   text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
 .legal-page__link:hover,

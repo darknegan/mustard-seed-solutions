@@ -30,6 +30,9 @@ export const env = {
   jwtSecret: process.env['JWT_SECRET'] ?? '',
   supabaseUrl: (process.env['SUPABASE_URL'] ?? '').trim(),
   supabaseServiceRoleKey: (process.env['SUPABASE_SERVICE_ROLE_KEY'] ?? '').trim(),
+  siteUrl: (process.env['SITE_URL'] ?? '').trim(),
+  resendApiKey: (process.env['RESEND_API_KEY'] ?? '').trim(),
+  passwordResetFromEmail: (process.env['PASSWORD_RESET_FROM_EMAIL'] ?? '').trim(),
 } as const;
 
 /** Reject dashboard / marketing URLs — those return HTML and break the JS client with opaque errors. */

@@ -358,6 +358,21 @@
   line-height: 1.57;
 }
 
+.login-card__field-label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-card__success {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: var(--mss-radius-md);
+  background: var(--mss-success-bg);
+  border: 1px solid var(--mss-success-border);
+  color: var(--mss-success-text);
+  font-size: 14px;
+}
+
 .login-card__label-row {
   display: flex;
   align-items: center;
