@@ -15,6 +15,14 @@ import {
   shouldLogDevResetLink,
 } from '../../../shared/password-reset.js';
 
+import {
+  AUTH_RATE_LIMIT_ERROR_MESSAGE,
+  checkAuthRouteRateLimit,
+  clientIpFromExpress,
+} from '../../../shared/auth-rate-limit.js';
+import { jwtMatchesStoredTokenVersion, readTokenVersionFromPayload, tokenVersionFromDbValue } from '../../../shared/jwt-session.js';
+import { fetchLoginUserByEmail, fetchUserTokenVersion } from '../../../shared/user-token-version.js';
+
 import { env } from '../config/env.js';
 import { getSupabase } from '../config/supabase.js';
 
@@ -43,12 +51,17 @@ const loginValidation = [
 
 // ── Helpers ────────────────────────────────────────────────
 
-function createToken(user: { id: string; email: string; role: string }): string {
+function createToken(user: { id: string; email: string; role: string; tokenVersion: number }): string {
   return jwt.sign(
-    { userId: user.id, email: user.email, role: user.role },
+    { userId: user.id, email: user.email, role: user.role, tokenVersion: user.tokenVersion },
     env.jwtSecret,
     { expiresIn: TOKEN_EXPIRY },
   );
+}
+
+function respondAuthRateLimited(res: Response, retryAfterSeconds: number): void {
+  res.setHeader('Retry-After', String(retryAfterSeconds));
+  res.status(429).json({ error: AUTH_RATE_LIMIT_ERROR_MESSAGE });
 }
 
 function handleValidationErrors(req: Request, res: Response): boolean {
@@ -109,7 +122,12 @@ authRouter.post('/signup', signupValidation, async (req: Request, res: Response)
     return;
   }
 
-  const token = createToken({ id: newUser.id, email: newUser.email, role: newUser.role });
+  const token = createToken({
+    id: newUser.id,
+    email: newUser.email,
+    role: newUser.role,
+    tokenVersion: 0,
+  });
 
   res.status(201).json({
     token,
@@ -129,17 +147,19 @@ authRouter.post('/signup', signupValidation, async (req: Request, res: Response)
 authRouter.post('/login', loginValidation, async (req: Request, res: Response): Promise<void> => {
   if (handleValidationErrors(req, res)) return;
 
+  const loginLimit = checkAuthRouteRateLimit('login', clientIpFromExpress(req));
+  if (!loginLimit.allowed) {
+    respondAuthRateLimited(res, loginLimit.retryAfterSeconds);
+    return;
+  }
+
   const { email, password } = req.body as { email: string; password: string };
 
   const supabase = getSupabase();
 
-  const { data: user, error } = await supabase
-    .from('users')
-    .select('id, email, password_hash, role, first_name, last_name, company_name, is_active')
-    .eq('email', email)
-    .maybeSingle();
+  const { data: userRow, error } = await fetchLoginUserByEmail(supabase, email);
 
-  if (error || !user) {
+  if (error || !userRow) {
     const isProd = process.env['NODE_ENV'] === 'production';
     if (error) {
       console.error('[auth/login] Supabase:', error.message, error.code, error.details ?? '');
@@ -152,6 +172,18 @@ authRouter.post('/login', loginValidation, async (req: Request, res: Response): 
     res.status(401).json({ error: 'Invalid email or password.' });
     return;
   }
+
+  const user = userRow as {
+    id: string;
+    email: string;
+    password_hash: string;
+    role: string;
+    first_name: string;
+    last_name: string;
+    company_name: string;
+    is_active: boolean;
+    token_version?: number;
+  };
 
   if (!user.is_active) {
     res.status(403).json({ error: 'This account has been deactivated.' });
@@ -166,7 +198,14 @@ authRouter.post('/login', loginValidation, async (req: Request, res: Response): 
     return;
   }
 
-  const token = createToken({ id: user.id, email: user.email, role: user.role });
+  const tokenVersion = tokenVersionFromDbValue(user.token_version);
+
+  const token = createToken({
+    id: user.id,
+    email: user.email,
+    role: user.role,
+    tokenVersion,
+  });
 
   res.json({
     token,
@@ -191,15 +230,31 @@ authRouter.get('/me', async (req: Request, res: Response): Promise<void> => {
     return;
   }
 
-  let payload: { userId: string };
+  let payload: { userId: string } & Record<string, unknown>;
   try {
-    payload = jwt.verify(authHeader.slice(7), env.jwtSecret) as { userId: string };
+    payload = jwt.verify(authHeader.slice(7), env.jwtSecret) as { userId: string } & Record<
+      string,
+      unknown
+    >;
   } catch {
     res.status(401).json({ error: 'Invalid or expired token.' });
     return;
   }
 
   const supabase = getSupabase();
+
+  const jwtVersion = readTokenVersionFromPayload(payload);
+  const storedVersion = await fetchUserTokenVersion(supabase, payload.userId);
+
+  if (storedVersion === null) {
+    res.status(401).json({ error: 'Invalid or expired token.' });
+    return;
+  }
+
+  if (!jwtMatchesStoredTokenVersion(jwtVersion, storedVersion)) {
+    res.status(401).json({ error: 'Invalid or expired token.' });
+    return;
+  }
 
   const { data: user, error } = await supabase
     .from('users')
@@ -268,6 +323,12 @@ authRouter.post('/forgot-password', async (req: Request, res: Response): Promise
     return;
   }
 
+  const forgotLimit = checkAuthRouteRateLimit('forgot', clientIpFromExpress(req));
+  if (!forgotLimit.allowed) {
+    respondAuthRateLimited(res, forgotLimit.retryAfterSeconds);
+    return;
+  }
+
   const syntheticRequestUrl = env.siteUrl
     ? `${env.siteUrl.replace(/\/$/, '')}/api/auth/forgot-password`
     : `http://${req.hostname}:${env.port}/api/auth/forgot-password`;
@@ -306,6 +367,12 @@ authRouter.post('/reset-password', async (req: Request, res: Response): Promise<
   const parsed = parseResetPasswordBody(req.body);
   if (!parsed) {
     res.status(400).json({ error: 'Invalid request body.' });
+    return;
+  }
+
+  const resetLimit = checkAuthRouteRateLimit('reset', clientIpFromExpress(req));
+  if (!resetLimit.allowed) {
+    respondAuthRateLimited(res, resetLimit.retryAfterSeconds);
     return;
   }
 

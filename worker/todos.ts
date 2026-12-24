@@ -1,5 +1,7 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { jwtVerify } from 'jose';
+
+import { verifyBearerToken } from '../shared/bearer-auth.js';
+import { fetchUserTokenVersion } from '../shared/user-token-version.js';
 
 export interface TodosWorkerEnv {
   readonly JWT_SECRET: string;
@@ -68,28 +70,28 @@ function getSupabase(env: TodosWorkerEnv): SupabaseClient {
   });
 }
 
+async function loadUserTokenVersion(supabase: SupabaseClient, userId: string): Promise<number | null> {
+  return fetchUserTokenVersion(supabase, userId);
+}
+
 async function getAuthContext(
   request: Request,
   env: TodosWorkerEnv,
   json: JsonFn,
 ): Promise<{ userId: string; role: string } | Response> {
-  const authHeader = request.headers.get('Authorization');
-  if (!authHeader?.startsWith('Bearer ')) {
+  const supabase = getSupabase(env);
+  const outcome = await verifyBearerToken(
+    request.headers.get('Authorization'),
+    env.JWT_SECRET,
+    (userId) => loadUserTokenVersion(supabase, userId),
+  );
+  if (outcome === 'missing') {
     return json({ error: 'Not authenticated.' }, 401);
   }
-  const token = authHeader.slice(7);
-  try {
-    const key = new TextEncoder().encode(env.JWT_SECRET);
-    const { payload } = await jwtVerify(token, key);
-    const userId = payload['userId'];
-    const role = payload['role'];
-    if (typeof userId !== 'string' || typeof role !== 'string') {
-      return json({ error: 'Invalid or expired token.' }, 401);
-    }
-    return { userId, role };
-  } catch {
+  if (outcome === 'invalid') {
     return json({ error: 'Invalid or expired token.' }, 401);
   }
+  return outcome;
 }
 
 function mapRow(row: ClientTodoRowDb): ClientTodoJson {

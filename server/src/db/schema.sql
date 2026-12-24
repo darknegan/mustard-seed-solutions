@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS users (
   role          TEXT NOT NULL DEFAULT 'client'
                 CHECK (role IN ('client', 'admin')),
   is_active     BOOLEAN NOT NULL DEFAULT TRUE,
+  token_version INT NOT NULL DEFAULT 0,
 
   -- timestamps
   created_at    TIMESTAMPTZ NOT NULL DEFAULT now(),
@@ -111,6 +112,17 @@ CREATE INDEX IF NOT EXISTS idx_password_reset_tokens_user_id
 
 CREATE INDEX IF NOT EXISTS idx_password_reset_tokens_expires_at
   ON password_reset_tokens (expires_at);
+
+ALTER TABLE password_reset_tokens ENABLE ROW LEVEL SECURITY;
+
+-- ============================================================
+-- PRODUCTION MIGRATION (Drake — run in Supabase SQL Editor)
+-- Idempotent; safe to re-run.
+-- ============================================================
+
+ALTER TABLE users ADD COLUMN IF NOT EXISTS token_version INTEGER NOT NULL DEFAULT 0;
+
+ALTER TABLE password_reset_tokens ENABLE ROW LEVEL SECURITY;
 
 DO $$
 BEGIN
