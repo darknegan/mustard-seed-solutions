@@ -113,13 +113,19 @@
             </div>
 
             <div class="tier__cta">
-              <p-button
-                [label]="pkg.cta"
-                icon="pi pi-arrow-right"
-                iconPos="right"
-                [styleClass]="pkg.featured ? 'mss-btn-primary' : 'mss-btn-ghost'"
-                [rounded]="true"
-              />
+              <a
+                routerLink="/"
+                fragment="contact"
+                class="p-button p-component p-button-rounded"
+                [class.mss-btn-primary]="pkg.featured"
+                [class.mss-btn-ghost]="!pkg.featured"
+              >
+                <span class="p-button-label">{{ pkg.cta }}</span>
+                <span
+                  class="p-button-icon p-button-icon-right pi pi-arrow-right"
+                  aria-hidden="true"
+                ></span>
+              </a>
             </div>
           </article>
         }
@@ -228,13 +234,19 @@
             </div>
 
             <div class="tier__cta">
-              <p-button
-                [label]="plan.cta"
-                icon="pi pi-arrow-right"
-                iconPos="right"
-                [styleClass]="plan.recommended ? 'mss-btn-primary' : 'mss-btn-ghost'"
-                [rounded]="true"
-              />
+              <a
+                routerLink="/"
+                fragment="contact"
+                class="p-button p-component p-button-rounded"
+                [class.mss-btn-primary]="plan.recommended"
+                [class.mss-btn-ghost]="!plan.recommended"
+              >
+                <span class="p-button-label">{{ plan.cta }}</span>
+                <span
+                  class="p-button-icon p-button-icon-right pi pi-arrow-right"
+                  aria-hidden="true"
+                ></span>
+              </a>
             </div>
           </article>
         }

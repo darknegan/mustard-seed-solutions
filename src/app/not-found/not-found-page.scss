@@ -1,0 +1,31 @@
+:host {
+  display: block;
+}
+
+.not-found__inner {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.not-found__inner > .mss-eyebrow {
+  align-self: flex-start;
+  width: fit-content;
+}
+
+.not-found__heading {
+  margin: 0;
+}
+
+.not-found__lede {
+  margin: 0;
+  max-width: 560px;
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+}

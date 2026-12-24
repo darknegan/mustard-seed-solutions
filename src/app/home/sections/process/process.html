@@ -143,14 +143,14 @@
         </p>
       </div>
       <div class="process__cta-actions">
-        <p-button
-          label="Book a discovery call"
-          icon="pi pi-calendar"
-          iconPos="left"
-          size="large"
-          styleClass="mss-btn-primary"
-          [rounded]="true"
-        />
+        <a
+          routerLink="/"
+          fragment="contact"
+          class="p-button p-component p-button-lg p-button-rounded mss-btn-primary"
+        >
+          <span class="p-button-icon p-button-icon-left pi pi-calendar" aria-hidden="true"></span>
+          <span class="p-button-label">Book a discovery call</span>
+        </a>
         <a
           routerLink="/solutions"
           class="p-button p-component p-button-lg mss-btn-ghost"

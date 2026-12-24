@@ -383,8 +383,9 @@
   display: flex;
   width: 100%;
 }
-.tier__cta ::ng-deep .p-button {
-  width: 100%;
+.tier__cta .p-button {
+  width: auto;
+  max-width: 100%;
   justify-content: center;
 }
 
