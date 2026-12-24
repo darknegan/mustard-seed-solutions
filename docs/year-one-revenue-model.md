@@ -257,11 +257,11 @@ Set aside **25–30% of net business profit** in a separate tax savings account.
 | **Gross revenue** | $22,800 | $31,840 | $41,905 |
 | **Known fixed costs** | $598.47 | $598.47 | $598.47 |
 | **Estimated Stripe fees** | $325 – $779 | $458 – $1,087 | $581 – $1,417 |
-| **Estimated pre-tax operating net**¹ | $21,425 – $21,877 | $30,155 – $30,784 | $39,890 – $40,726 |
+| **Estimated pre-tax operating net**¹ | $21,423 – $21,877 | $30,155 – $30,784 | $39,890 – $40,726 |
 | **Illustrative 30% tax reserve** | $6,427 – $6,563 | $9,046 – $9,235 | $11,967 – $12,218 |
-| **Estimated after-tax take-home**² | $14,998 – $15,314 | $21,109 – $21,549 | $27,923 – $28,508 |
+| **Estimated after-tax take-home**² | $14,996 – $15,314 | $21,109 – $21,549 | $27,923 – $28,508 |
 
-¹ If **$45** AR LLC is filed in Year 1, subtract **$45** from pre-tax net (e.g. Conservative **$21,380 – $21,832**).  
+¹ If **$45** AR LLC is filed in Year 1, subtract **$45** from pre-tax net (e.g. Conservative **$21,378 – $21,832**).  
 ² Planning estimate only; actual tax depends on W-2, deductions, and **`[TBD — confirm with CPA]`**. **CPA / liability insurance** quotes not included.
 
 **Net margin formula:**
