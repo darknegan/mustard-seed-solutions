@@ -11,6 +11,7 @@ class StubPage {}
 const routes: Route[] = [
   { path: '', component: StubPage, title: 'Home — Mustard Seed Solutions' },
   { path: 'about', component: StubPage, title: 'About — Mustard Seed Solutions' },
+  { path: 'login', component: StubPage, title: 'Client sign in — Mustard Seed Solutions' },
   { path: '**', component: StubPage, title: 'Page not found', data: { notFound: true } },
 ];
 
@@ -41,5 +42,33 @@ describe('PageMetaService', () => {
 
     const twitterCard = document.querySelector('meta[name="twitter:card"]')?.getAttribute('content');
     expect(twitterCard).toBe('summary');
+  });
+
+  it('clears canonical and sets noindex on login after a public route', async () => {
+    const router = TestBed.inject(Router);
+    const navigated = firstValueFrom(
+      router.events.pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd)),
+    );
+    await router.navigateByUrl('/about');
+    await navigated;
+    await router.navigateByUrl('/login');
+    await navigated;
+
+    expect(document.querySelector('link[rel="canonical"]')).toBeNull();
+    expect(document.querySelector('meta[name="robots"]')?.getAttribute('content')).toBe('noindex');
+    expect(document.querySelector('meta[property="og:url"]')).toBeNull();
+    expect(document.querySelector('meta[property="og:title"]')).toBeNull();
+  });
+
+  it('omits canonical and sets noindex on not-found routes', async () => {
+    const router = TestBed.inject(Router);
+    const navigated = firstValueFrom(
+      router.events.pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd)),
+    );
+    await router.navigateByUrl('/missing-page');
+    await navigated;
+
+    expect(document.querySelector('link[rel="canonical"]')).toBeNull();
+    expect(document.querySelector('meta[name="robots"]')?.getAttribute('content')).toBe('noindex');
   });
 });
