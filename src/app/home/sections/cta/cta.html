@@ -17,14 +17,14 @@
         </p>
 
         <div class="cta__actions">
-          <p-button
-            label="Book a free consult"
-            icon="pi pi-calendar"
-            iconPos="left"
-            size="large"
-            styleClass="mss-btn-primary"
-            [rounded]="true"
-          />
+          <a
+            routerLink="/"
+            fragment="contact"
+            class="p-button p-component p-button-lg p-button-rounded mss-btn-primary"
+          >
+            <span class="p-button-icon p-button-icon-left pi pi-calendar" aria-hidden="true"></span>
+            <span class="p-button-label">Book a free consult</span>
+          </a>
           <a
             href="mailto:drake@mustard-seed-solutions.com"
             class="p-button p-component p-button-lg mss-btn-on-brand p-button-rounded"

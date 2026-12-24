@@ -25,7 +25,7 @@ export const PORTFOLIO_PROJECTS: readonly PortfolioProject[] = [
     description:
       'Six private A-frame cabins on 70 acres in Rogers, Arkansas. A warm, photo-led rental site with cabin pages, local activities and recommendations, and online booking with date and guest search.',
     tags: ['Online Booking', 'Angular', 'Multi-Cabin Stays'],
-    previewSrc: '/portfolio/preview-remotely-rogers.png',
+    previewSrc: '/portfolio/preview-remotely-rogers.webp',
   },
   {
     id: 'adventurecon',
@@ -37,7 +37,7 @@ export const PORTFOLIO_PROJECTS: readonly PortfolioProject[] = [
     description:
       'Website for AdventureCon, a Northwest Arkansas board game convention at the Rogers Convention Center, July 9–11, 2027. Covers the schedule, a searchable game library of 500+ games, venue and floor plan, pricing, hotels and badge sales.',
     tags: ['React', 'Event Schedule', 'Game Library'],
-    previewSrc: '/portfolio/preview-adventurecon.png',
+    previewSrc: '/portfolio/preview-adventurecon.webp',
   },
   {
     id: 'vietnamese-gospel-church',
@@ -49,7 +49,7 @@ export const PORTFOLIO_PROJECTS: readonly PortfolioProject[] = [
     description:
       'A bilingual English and Tiếng Việt website for a Vietnamese-American church family. Includes Home, About, Ministries, Events, Sermons, Gallery, Visit and Give, with a language toggle on every page.',
     tags: ['Bilingual EN / VI', 'Angular', 'Cloudflare Workers'],
-    previewSrc: '/portfolio/preview-vietnamese-gospel-church.png',
+    previewSrc: '/portfolio/preview-vietnamese-gospel-church.webp',
   },
   {
     id: 'gospel-community-church',
@@ -61,7 +61,7 @@ export const PORTFOLIO_PROJECTS: readonly PortfolioProject[] = [
     description:
       'Website for Gospel Community Church, a church in Northwest Arkansas with a focus on the English-speaking Asian American community. Includes Home, About, Leadership and Events, plus Member Login and Give through Church Center.',
     tags: ['Angular', 'Church Center', 'Cloudflare Workers'],
-    previewSrc: '/portfolio/preview-gospel-community-church.png',
+    previewSrc: '/portfolio/preview-gospel-community-church.webp',
   },
 ] as const;
 

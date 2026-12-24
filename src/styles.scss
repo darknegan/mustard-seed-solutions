@@ -290,15 +290,62 @@ svg {
   }
 }
 
+/* PrimeNG button layout (marketing uses <a class="p-button"> without <p-button>, so button-style may not load) */
+a.p-button,
+button.p-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-sizing: border-box;
+  margin: 0;
+  cursor: pointer;
+  user-select: none;
+  vertical-align: middle;
+  text-decoration: none;
+  overflow: hidden;
+  position: relative;
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  border: 1px solid transparent;
+  outline-color: transparent;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    outline-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.p-button-label {
+  font-weight: 500;
+}
+
+.p-button-icon {
+  flex-shrink: 0;
+}
+
+.p-button-icon-right {
+  order: 1;
+}
+
 /* PrimeNG button tuning for brand */
 .p-button {
   border-radius: var(--mss-radius-pill) !important;
   font-weight: 600;
   letter-spacing: 0.005em;
   padding: 0.75rem 1.5rem;
+  min-height: 3.125rem;
 }
 .p-button.p-button-lg {
   padding: 0.9rem 1.75rem;
+  font-size: 1.125rem;
+  min-height: 3.61125rem;
+}
+.p-button.p-button-lg .p-button-icon {
+  font-size: 1.125rem;
 }
 
 /* Brand-specific variants */

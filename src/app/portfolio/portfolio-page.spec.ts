@@ -5,6 +5,7 @@ import { NavComponent } from '@app/shared/nav/nav';
 import { AuthService } from '@app/shared/services/auth.service';
 
 import { PortfolioPageComponent } from './portfolio-page';
+import { PORTFOLIO_PROJECTS } from './portfolio.models';
 import { FooterComponent } from '../shared/footer/footer';
 
 describe('PortfolioPageComponent', () => {
@@ -13,6 +14,12 @@ describe('PortfolioPageComponent', () => {
       imports: [PortfolioPageComponent],
       providers: [provideRouter([{ path: 'portfolio', component: PortfolioPageComponent }])],
     }).compileComponents();
+  });
+
+  it('uses WebP portfolio preview assets', () => {
+    for (const project of PORTFOLIO_PROJECTS) {
+      expect(project.previewSrc.endsWith('.webp')).toBe(true);
+    }
   });
 
   it('renders hero and all four projects with live URLs', () => {

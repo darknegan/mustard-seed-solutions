@@ -23,6 +23,8 @@ import {
   resolvePasswordResetOrigin,
   shouldLogDevResetLink,
 } from '../shared/password-reset.js';
+import { routeStaticAndSpa } from './spa-assets.js';
+import { serveSitemapRequest } from './sitemap-response.js';
 import { routeTodos } from './todos.js';
 
 export interface Env {
@@ -632,6 +634,12 @@ export default {
       return todosResponse;
     }
 
-    return env.ASSETS.fetch(request);
+    const sitemapResponse = serveSitemapRequest(request, env.SITE_URL);
+    if (sitemapResponse !== null) {
+      return sitemapResponse;
+    }
+
+    const spaResponse = await routeStaticAndSpa(request, env.ASSETS);
+    return spaResponse ?? env.ASSETS.fetch(request);
   },
 };
