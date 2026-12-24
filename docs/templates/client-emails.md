@@ -241,3 +241,83 @@ All plans are **month-to-month**; you own every file, account, and login. Reply 
 
 Thanks for trusting me with [Business Name],  
 Drake
+
+---
+
+## 9. Testimonial + warm referral ask (portfolio / completed sites)
+
+Use **7–14 days** after go-live (or with §8). One specific compliment + two easy asks. No hourly rates or care-plan hour caps.
+
+**Subject:** Quick favor — how [Business Name] is going?
+
+Hi [First name],
+
+Hope [Business Name] has been [getting inquiries / bookings / fewer “where do I find you?” questions] since launch. I’m grateful for the chance to build with you.
+
+**Two small favors (either is fine):**
+
+1. **Testimonial** — A sentence or two about what was helpful, or a **Google review** if you’re willing: [review link if you have one]
+2. **Referral** — Anyone in **Northwest Arkansas** (or remote) who runs a small business or ministry and is stuck with an **outdated or hard-to-use** site—happy to offer them the same **free 20-minute intro call** with no pressure.
+
+If you’re open to it, I’d also like to feature **[Business Name]** on my portfolio with a screenshot and short blurb—reply **yes** or **no** either way.
+
+Thanks again,  
+Drake · Mustard Seed Solutions
+
+---
+
+## 10. Warm intro ask (friends, church, community)
+
+Low-pressure; one intro at a time. Do not mention internal pricing guardrails.
+
+**Subject:** Would you intro one NWA owner who needs a clearer site?
+
+Hi [First name],
+
+I’m keeping Mustard Seed Solutions to a **small number of builds at a time** while I finish a few sites—but I’m open to **warm intros** only for now.
+
+Do you know **one** local owner (Fayetteville / Bentonville / Rogers / Springdale area) whose website feels **outdated, slow on mobile, or unclear** about how to call or book? I help with practical sites focused on **calls, form leads, and bookings**—starting with a **free 20-minute intro call**.
+
+If someone comes to mind, a **name + email** or a **three-way intro** is perfect. No obligation on your side or theirs.
+
+Appreciate you,  
+Drake
+
+---
+
+## 11. Direct outreach — local business with outdated site (Phase 2)
+
+Personalize the bracket lines; one concrete observation; no attachments; no invented SEO stats.
+
+**Subject:** [Business Name] — quick thought on your website
+
+Hi [First name],
+
+I’m Drake with **Mustard Seed Solutions**, a small freelance studio here in **Northwest Arkansas**. I was looking at **[Business Name]** because [specific genuine detail — e.g., your reviews / your location on [Street] / the service you offer] and noticed **[one specific site issue — e.g., the homepage is tough to read on my phone / I couldn’t find hours or a contact form in a few taps / the site still shows outdated info]**.
+
+Not trying to pile on—I work with local owners who want something **clearer and easier for customers** to call, request a quote, or book—without a giant agency process.
+
+If it’s useful, I’d be glad to do a **free 20-minute intro call** to see whether a **Launch** or **Growth** package fits (or whether you’re fine as-is). **No pitch deck**—just honest fit.
+
+Worth a short call, or should I leave you alone?
+
+Best,  
+Drake · Mustard Seed Solutions  
+[Scheduling link] · [Your phone optional]
+
+---
+
+## 12. Direct outreach — one polite follow-up (Phase 2)
+
+Send **once**, **5–7 business days** after §11 if no reply; then archive.
+
+**Subject:** Re: [Business Name] — still happy to help if useful
+
+Hi [First name],
+
+Following up once on my note about **[brief repeat of the one site observation]**.
+
+If a refresh isn’t on your radar, no worries—I'll close the loop. If you’d like a **free 20-minute intro call**, here’s my link: [scheduling link].
+
+Thanks for your time,  
+Drake
