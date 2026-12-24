@@ -58,7 +58,7 @@ Feedback outside the included rounds, or requests that change scope, follow **Ou
 
 ## 4. Out-of-scope changes
 
-**Non-urgent / nice-to-have:** Logged for **Phase 2 / post-launch** (future project, care-plan hours, or separate mini-scope). Not worked unless agreed in writing.
+**Non-urgent / nice-to-have:** Logged for **Phase 2 / post-launch** (future project, care plan, or separate mini-scope). Not worked unless agreed in writing.
 
 **Urgent mid-project changes:** Quoted **in writing before work starts** as a **mini fixed-fee addendum** (or other written quote). Studio begins only after **written Client approval** (email reply or signed addendum).
 

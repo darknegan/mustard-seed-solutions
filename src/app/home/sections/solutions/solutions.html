@@ -246,39 +246,6 @@
         You own every file, account, and login.
       </p>
 
-      <div
-        class="solutions__addons solutions__addons--care"
-        id="monthly-care-addons"
-        aria-label="Monthly care plan add-on packages"
-      >
-        <div class="solutions__addons-head">
-          <span class="mss-eyebrow mss-eyebrow--orange">Monthly add-on packages</span>
-          <h3 class="mss-h2">Stack ongoing help on top of any care plan.</h3>
-          <p class="mss-body mss-text-secondary">
-            Each package is <strong>month-to-month</strong> on top of Essentials, Pro, or Elite — billed at
-            the standard monthly price via bank transfer or card. <strong>Initial setup</strong> covers getting
-            the feature or integration built and configured before ongoing monthly management starts — waived or
-            adjusted if we already built it as part of your new website.
-          </p>
-        </div>
-        <div class="solutions__addons-grid solutions__addons-grid--care">
-          @for (addon of monthlyCareAddOns; track addon.id) {
-            <div class="addon addon--care">
-              <div class="addon__icon" aria-hidden="true">
-                <i [class]="addon.icon"></i>
-              </div>
-              <div class="addon__body">
-                <div class="addon__row">
-                  <h4 class="addon__name">{{ addon.name }}</h4>
-                  <span class="addon__price">{{ addon.price }}</span>
-                </div>
-                <p class="addon__summary mss-body-sm mss-text-secondary">{{ addon.summary }}</p>
-              </div>
-            </div>
-          }
-        </div>
-      </div>
-
       <div class="solutions__reassure">
         <div class="reassure">
           <i class="pi pi-refresh reassure__icon" aria-hidden="true"></i>
@@ -303,9 +270,9 @@
           <div>
             <div class="reassure__title">Strategy on your tier</div>
             <p class="reassure__text">
-              <strong>Elite</strong> includes a monthly strategy call and room for larger in-plan projects.
-              <strong>Pro</strong> focuses on steady content and small improvements. We tie every suggestion
-              to real business goals — not vanity metrics.
+              <strong>Pro</strong> includes ongoing search and analytics upkeep plus a monthly performance summary.
+              <strong>Elite</strong> adds strategy calls, campaign pages, light social posts, and help with paid ads.
+              Booking tools, forms, and heavier upfront builds are scoped in your website project or quoted one-time.
             </p>
           </div>
         </div>

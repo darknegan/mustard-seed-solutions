@@ -46,14 +46,6 @@ interface AddOn {
   readonly summary: string;
 }
 
-interface MonthlyCareAddOn {
-  readonly id: string;
-  readonly name: string;
-  readonly icon: string;
-  readonly price: string;
-  readonly summary: string;
-}
-
 @Component({
   selector: 'app-solutions',
   standalone: true,
@@ -166,7 +158,7 @@ export class SolutionsComponent {
         'Alerts if the site goes down',
         'Software and security updates behind the scenes',
         'Month-to-month — you own every file, account, and login',
-        'Content or layout changes? Ask for a scoped update or move to Pro',
+        'Need content or layout changes? Upgrade to Pro or ask for a one-time scoped update',
       ],
       cta: 'Choose Essentials',
       accent: 'sky',
@@ -174,16 +166,19 @@ export class SolutionsComponent {
     {
       id: 'pro',
       name: 'Pro',
-      price: '$275',
+      price: '$295',
       priceNote: '/ month',
-      summary: 'Ongoing content updates and small site improvements — not heavy data builds.',
-      scope: 'Content updates and small functional tweaks',
+      summary:
+        'Steady content and small improvements plus ongoing SEO and a simple monthly performance summary.',
+      scope: 'Content, small tweaks, and ongoing SEO & analytics',
       responseTime: 'Within 24 hours on business days',
       features: [
         'Everything in Essentials',
         'Ongoing content updates on your site',
         'Small functional tweaks beyond content changes (such as layout fixes)',
         'Small visual-only pages that do not pull from a database',
+        'Ongoing SEO: basic on-page upkeep, Google Business Profile and local search basics',
+        'Visit tracking and a plain-English monthly performance summary (GA4 and Cloudflare)',
       ],
       cta: 'Choose Pro',
       recommended: true,
@@ -192,54 +187,22 @@ export class SolutionsComponent {
     {
       id: 'elite',
       name: 'Elite',
-      price: '$525',
+      price: '$695',
       priceNote: '/ month',
-      summary: 'A steady web partner — bigger landing pages and conversion work without separate one-off invoices.',
-      scope: 'Strategy, priority support, and larger in-plan projects',
+      summary:
+        'Priority partnership: bigger campaigns, light social posts, and help running a few paid ads (you pay ad platforms directly).',
+      scope: 'Strategy, campaigns, light social, and ad management',
       responseTime: 'Same business day (Monday–Friday)',
       features: [
         'Everything in Pro',
         'Priority same-day response on weekdays',
         'Monthly strategy call on what to build and say next',
-        'Larger in-plan projects (such as campaign landing pages or conversion overhauls)',
+        'Larger in-plan projects (such as campaign landing pages or conversion updates)',
+        'Light social media: 1–2 image-and-caption posts per week on 1–2 platforms using your photos',
+        'Management of 1–2 active Google or Meta ad campaigns (ad spend billed to you by the platform)',
       ],
       cta: 'Choose Elite',
       accent: 'violet',
-    },
-  ];
-
-  protected readonly monthlyCareAddOns: readonly MonthlyCareAddOn[] = [
-    {
-      id: 'lead-capture',
-      name: 'Lead Capture & Payments',
-      icon: 'pi pi-wallet',
-      price: '+$50/mo · Setup from $350',
-      summary:
-        'Ongoing management and updates for multi-step intake or CRM-connected forms, quote and estimator calculators, and Stripe payment, deposit, or donation checkout flows.',
-    },
-    {
-      id: 'content-media',
-      name: 'Content & Media',
-      icon: 'pi pi-image',
-      price: '+$75/mo · Setup from $450',
-      summary:
-        'Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages.',
-    },
-    {
-      id: 'growth-tools',
-      name: 'Growth Tools',
-      icon: 'pi pi-calendar',
-      price: '+$75/mo · Setup from $450',
-      summary:
-        'Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local search updates, and automated Google review and reputation workflows.',
-    },
-    {
-      id: 'analytics',
-      name: 'Analytics',
-      icon: 'pi pi-chart-bar',
-      price: '+$50/mo · Setup from $300',
-      summary:
-        'Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what is trending and driving sales.',
     },
   ];
 
