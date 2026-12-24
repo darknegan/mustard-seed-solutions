@@ -17,10 +17,10 @@ Approved planning assumptions for Drake’s first year of studio revenue. Packag
 | Tier | Price | Internal planning hrs/mo (not on website) |
 | --- | ---: | ---: |
 | Essentials | $95/month | ~0 hands-on |
-| Pro | $275/month | ~3 |
-| Elite | $525/month | ~6 |
+| Pro | $295/month | ~3.9 |
+| Elite | $695/month | ~9.3 |
 
-Care plans are **month-to-month**; public pricing is **scope + response times** only. **No extra-time overage billing** on care initially (revisit with multiple active plans). Each monthly add-on: **~0.5–1 hr/mo** light upkeep after setup.
+Care plans are **month-to-month**; public pricing is **scope + response times** only. **No extra-time overage billing** on care initially (revisit with multiple active plans).
 
 **Operating policies (aligned with business plan & site):**
 
@@ -57,12 +57,12 @@ Included care hours are **reserved delivery**, not upside margin. As active plan
 | Plan | Tier | $/month | Hrs/month |
 | --- | --- | ---: | ---: |
 | A, B | Essentials | $95 × 2 | 0 |
-| C, D | Pro | $275 × 2 | 6 |
-| E | Elite | $525 × 1 | 6 |
-| **Total** | | **$1,265 MRR** | **12 hrs/month** |
+| C, D | Pro | $295 × 2 | 7.8 |
+| E | Elite | $695 × 1 | 9.3 |
+| **Total** | | **$1,475 MRR** | **~17.1 hrs/month** |
 
-- **Per quarter (steady state at 5 plans):** 12 × 3 = **36 hours** on care-plan included work (~18–19% of a 195-hour quarter).
-- **Rule of thumb:** each new **Pro** adds ~3 hrs/month; each **Elite** adds ~6 hrs/month. **Essentials** adds baseline-only delivery (no included hours). Stack concurrent **builds (1–3)** only when care hours + build hours still fit under **195–208 hrs/quarter**.
+- **Per quarter (steady state at 5 plans):** ~17 × 3 = **~51 hours** on care-plan included work (~26% of a 195-hour quarter).
+- **Rule of thumb:** each new **Pro** adds ~3.9 hrs/month; each **Elite** adds ~9.3 hrs/month. **Essentials** adds baseline-only delivery (no included hours). Stack concurrent **builds (1–3)** only when care hours + build hours still fit under **195–208 hrs/quarter**.
 
 Concurrent Launch builds often land in the **~35–50 billable hours** range per project over 2–4 weeks; Growth/Partner run longer (4–12 weeks) and need fewer overlapping projects.
 
@@ -73,9 +73,9 @@ Concurrent Launch builds often land in the **~35–50 billable hours** range per
 | Quarter | Build targets | Care plans (active at quarter end) | Operational focus | Capacity check |
 | --- | --- | ---: | --- | --- |
 | **Q1** | **Conservative:** 1 Launch closing (~$2,700). **Base / stretch:** 2 Launch closes (~$3,000 avg → $6,000). | **0–1** (base: 1 Essentials by month 2) | Positioning, intro calls, first proposals; portfolio / site polish | **1** active build typical; care load minimal |
-| **Q2** | **Conservative:** 1 build. **Base / stretch:** 2 builds (~$3,000; stretch may include 1 Growth) | **1–3** (base: 2 plans) | Repeatable delivery; ask every launch client about care; local outreach | **1–2** concurrent builds; care **~3–9 hrs/mo** |
-| **Q3** | **Conservative:** 2 builds. **Base:** 2 × $3,000. **Stretch:** mix with 1 Growth-tier close | **2–4** (base: 3 plans) | Testimonials; refine proposal template; care onboarding | **2** concurrent builds common; care **~6–11 hrs/mo** |
-| **Q4** | **Conservative:** 2 builds. **Base / stretch:** 2 builds (stretch: higher ASP) | **4–5** (target mix per §4) | Year-end pipeline; renew month-to-month plans; plan year two | **1–3** builds + care **~10–12 hrs/mo** at 4–5 plans — guardrail quarter |
+| **Q2** | **Conservative:** 1 build. **Base / stretch:** 2 builds (~$3,000; stretch may include 1 Growth) | **1–3** (base: 2 plans) | Repeatable delivery; ask every launch client about care; local outreach | **1–2** concurrent builds; care **~4–12 hrs/mo** |
+| **Q3** | **Conservative:** 2 builds. **Base:** 2 × $3,000. **Stretch:** mix with 1 Growth-tier close | **2–4** (base: 3 plans) | Testimonials; refine proposal template; care onboarding | **2** concurrent builds common; care **~8–17 hrs/mo** |
+| **Q4** | **Conservative:** 2 builds. **Base / stretch:** 2 builds (stretch: higher ASP) | **4–5** (target mix per §4) | Year-end pipeline; renew month-to-month plans; plan year two | **1–3** builds + care **~15–17 hrs/mo** at 4–5 plans — guardrail quarter |
 
 ---
 
@@ -108,32 +108,32 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Quarter | Conservative ramp | Base ramp | Stretch ramp |
 | --- | ---: | ---: | ---: |
 | Q1 | No plans → **$0** | 1 Essentials months 2–3: $95 + $95 = **$190** | 1 Essentials × 3 months = **$285** |
-| Q2 | 1 Essentials months 2–3: **$190** | 2 plans ($95+$275) × 3 = **$1,110** | 3 plans ($645 MRR) × 3 = **$1,935** |
-| Q3 | 2 plans ($370 MRR) × 3 = **$1,110** | 3 plans ($645 MRR) × 3 = **$1,935** | 4 plans ($1,170 MRR) × 3 = **$3,510** |
-| Q4 | 4 plans ($1,170 MRR) × 3 = **$3,510** | 5 plans ($1,265 MRR) × 3 = **$3,795** | 5 plans ($1,265 MRR) × 3 = **$3,795** |
-| **Year care total** | **$4,810** | **$7,030** | **$9,525** |
+| Q2 | 1 Essentials months 2–3: **$190** | 2 plans ($95+$295) × 3 = **$1,170** | 3 plans ($685 MRR) × 3 = **$2,055** |
+| Q3 | 2 plans ($390 MRR) × 3 = **$1,170** | 3 plans ($685 MRR) × 3 = **$2,055** | 4 plans ($1,380 MRR) × 3 = **$4,140** |
+| Q4 | 4 plans ($1,380 MRR) × 3 = **$4,140** | 5 plans ($1,475 MRR) × 3 = **$4,425** | 5 plans ($1,475 MRR) × 3 = **$4,425** |
+| **Year care total** | **$5,500** | **$7,840** | **$10,905** |
 
-**Check:** $190 + $1,110 + $1,935 + $3,795 = **$7,030** (base). $0 + $190 + $1,110 + $3,510 = **$4,810** (conservative). $285 + $1,935 + $3,510 + $3,795 = **$9,525** (stretch).
+**Check:** $190 + $1,170 + $2,055 + $4,425 = **$7,840** (base). $0 + $190 + $1,170 + $4,140 = **$5,500** (conservative). $285 + $2,055 + $4,140 + $4,425 = **$10,905** (stretch).
 
 ### Combined quarterly & annual totals
 
 | Quarter | Conservative | Base | Stretch |
 | --- | ---: | ---: | ---: |
 | Q1 | $2,700 + $0 = **$2,700** | $6,000 + $190 = **$6,190** | $6,000 + $285 = **$6,285** |
-| Q2 | $2,800 + $190 = **$2,990** | $6,000 + $1,110 = **$7,110** | $8,500 + $1,935 = **$10,435** |
-| Q3 | $5,800 + $1,110 = **$6,910** | $6,000 + $1,935 = **$7,935** | $7,500 + $3,510 = **$11,100** |
-| Q4 | $6,000 + $3,510 = **$9,510** | $6,000 + $3,795 = **$9,795** | $9,000 + $3,795 = **$12,795** |
-| **Year-one total** | **$22,110** | **$31,030** | **$40,525** |
+| Q2 | $2,800 + $190 = **$2,990** | $6,000 + $1,170 = **$7,170** | $8,500 + $2,055 = **$10,555** |
+| Q3 | $5,800 + $1,170 = **$6,970** | $6,000 + $2,055 = **$8,055** | $7,500 + $4,140 = **$11,640** |
+| Q4 | $6,000 + $4,140 = **$10,140** | $6,000 + $4,425 = **$10,425** | $9,000 + $4,425 = **$13,425** |
+| **Year-one total** | **$22,800** | **$31,840** | **$41,905** |
 
-**Check:** $2,700 + $2,990 + $6,910 + $9,510 = **$22,110**. $6,190 + $7,110 + $7,935 + $9,795 = **$31,030**. $6,285 + $10,435 + $11,100 + $12,795 = **$40,525**.
+**Check:** $2,700 + $2,990 + $6,970 + $10,140 = **$22,800**. $6,190 + $7,170 + $8,055 + $10,425 = **$31,840**. $6,285 + $10,555 + $11,640 + $13,425 = **$41,905**.
 
 ### Year-end MRR & annualized care run rate
 
 | Scenario | Active plans (Dec 31) | Example mix | Year-end MRR | ARR (MRR × 12) |
 | --- | ---: | --- | ---: | ---: |
-| Conservative | 4 | 1 Essentials, 2 Pro, 1 Elite | $95 + $550 + $525 = **$1,170** | **$14,040** |
-| Base | 5 | 2 Essentials, 2 Pro, 1 Elite | $190 + $550 + $525 = **$1,265** | **$15,180** |
-| Stretch | 5 | Same as base | **$1,265** | **$15,180** |
+| Conservative | 4 | 1 Essentials, 2 Pro, 1 Elite | $95 + $590 + $695 = **$1,380** | **$16,560** |
+| Base | 5 | 2 Essentials, 2 Pro, 1 Elite | $190 + $590 + $695 = **$1,475** | **$17,700** |
+| Stretch | 5 | Same as base | **$1,475** | **$17,700** |
 
 **Ad-hoc / rescue work** at **$75/hour** (internal rate; not care-plan overages) is **not** included above; track monthly as upside against the same 15–16 billable-hr/week cap.
 
@@ -146,9 +146,9 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Quarter end | Conservative | Base / stretch (by Q4) | Monthly included hrs (example) |
 | ---: | ---: | ---: | ---: |
 | Q1 | 0 | 1 (Essentials) | 0 |
-| Q2 | 1 (Essentials) | 2 (Essentials + Pro) | 3 |
-| Q3 | 2 (Essentials + Pro) | 3 (Essentials + 2 Pro) | 6 |
-| Q4 | 4 (1E + 2P + 1Elite) | 5 (2E + 2P + 1Elite) | 10 → **12** |
+| Q2 | 1 (Essentials) | 2 (Essentials + Pro) | ~3.9 |
+| Q3 | 2 (Essentials + Pro) | 3 (Essentials + 2 Pro) | ~7.8 |
+| Q4 | 4 (1E + 2P + 1Elite) | 5 (2E + 2P + 1Elite) | **~17** |
 
 ### Monthly MRR & hours committed (base path)
 
@@ -157,17 +157,17 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Jan | 0 | $0 | 0 |
 | Feb | 1 | $95 | 0 |
 | Mar | 1 | $95 | 0 |
-| Apr | 2 | $370 | 3 |
-| May | 2 | $370 | 3 |
-| Jun | 2 | $370 | 3 |
-| Jul | 3 | $645 | 6 |
-| Aug | 3 | $645 | 6 |
-| Sep | 3 | $645 | 6 |
-| Oct | 5 | $1,265 | 12 |
-| Nov | 5 | $1,265 | 12 |
-| Dec | 5 | $1,265 | 12 |
+| Apr | 2 | $390 | 3.9 |
+| May | 2 | $390 | 3.9 |
+| Jun | 2 | $390 | 3.9 |
+| Jul | 3 | $685 | 7.8 |
+| Aug | 3 | $685 | 7.8 |
+| Sep | 3 | $685 | 7.8 |
+| Oct | 5 | $1,475 | 17.1 |
+| Nov | 5 | $1,475 | 17.1 |
+| Dec | 5 | $1,475 | 17.1 |
 
-Treat **12 hrs/month** as the steady-state **internal** delivery budget at five plans (not client-facing hour caps).
+Treat **~17 hrs/month** as the steady-state **internal** delivery budget at five plans (not client-facing hour caps).
 
 ---
 
@@ -226,23 +226,23 @@ Tables below use **$598.47** (no LLC, Free Cloudflare) unless noted.
 
 | Scenario | Gross (§3) | Build contract total | Care cash total |
 | --- | ---: | ---: | ---: |
-| Conservative | $22,110 | $17,300 (6 builds) | $4,810 |
-| Base | $31,030 | $24,000 (8 builds) | $7,030 |
-| Stretch | $40,525 | $31,000 (8 builds) | $9,525 |
+| Conservative | $22,800 | $17,300 (6 builds) | $5,500 |
+| Base | $31,840 | $24,000 (8 builds) | $7,840 |
+| Stretch | $41,905 | $31,000 (8 builds) | $10,905 |
 
 **Assumptions:** Builds bill **50% / 50%** on Invoicing; care charges **monthly** on Billing. Fee math uses quarterly build and care totals from §3 and the care ramp in §4 (monthly invoice counts: Conservative **20**, Base **32**, Stretch **39**).
 
 | Scenario | **All-card on builds** (~**3.3%** builds + ~**3.6%** care + **$0.30**/charge) | **Build invoices paid via ACH** (client sees **3% discount** off standard quote; studio nets target on discounted amount; ACH + 0.4% invoicing on **$1,500+** halves → **$5** ACH cap; care stays card at standard price) | **Build-fee savings (ACH vs card on same standard quote)** |
 | --- | ---: | ---: | ---: |
-| Conservative | **$753** | **$314** | **~$439** |
-| Base | **$1,060** | **$447** | **~$613** |
-| Stretch | **$1,382** | **$568** | **~$814** |
+| Conservative | **$779** | **$325** | **~$454** |
+| Base | **$1,087** | **$458** | **~$629** |
+| Stretch | **$1,417** | **$581** | **~$836** |
 
 Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. care mix. When clients pay **$1,500+** build installments by ACH (typical **50%** halves on **$3,000** Launch closes), studio fees stay nearer the ACH column than all-card—**~$500–$800/year** build-fee spread at Base/Stretch volume in the table above.
 
 **Studio policy (aligned with ACH column above):** **Standard quoted build prices** assume card payment; clients who pay **build** invoices via **Stripe ACH bank transfer** receive a **3% discount** (ACH-only on discounted invoices). **Quotes build in ~3%** so the **ACH-discounted total** hits modeled build revenue. **Care plans:** standard monthly price via ACH or card—no ACH discount. Client-facing copy in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—frame as **ACH discount**, never surcharges or processing fees.
 
-**Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $4,810 × 3.6% + 20 × $0.30 = **$178.56**; total **$753.06** (rounded **$753**).
+**Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,500 × 3.6% + 20 × $0.30 = **$204.00**; total **$778.50** (rounded **$779**).
 
 ### Tax reserve (planning band — not CPA advice)
 
@@ -254,14 +254,14 @@ Set aside **25–30% of net business profit** in a separate tax savings account.
 
 | Line | Conservative | Base | Stretch |
 | --- | ---: | ---: | ---: |
-| **Gross revenue** | $22,110 | $31,030 | $40,525 |
+| **Gross revenue** | $22,800 | $31,840 | $41,905 |
 | **Known fixed costs** | $598.47 | $598.47 | $598.47 |
-| **Estimated Stripe fees** | $314 – $753 | $447 – $1,060 | $568 – $1,382 |
-| **Estimated pre-tax operating net**¹ | $20,759 – $21,198 | $29,372 – $29,985 | $38,545 – $39,359 |
-| **Illustrative 30% tax reserve** | $6,228 – $6,359 | $8,812 – $8,996 | $11,564 – $11,808 |
-| **Estimated after-tax take-home**² | $14,531 – $14,839 | $20,560 – $20,989 | $26,981 – $27,551 |
+| **Estimated Stripe fees** | $325 – $779 | $458 – $1,087 | $581 – $1,417 |
+| **Estimated pre-tax operating net**¹ | $21,423 – $21,877 | $30,155 – $30,784 | $39,890 – $40,726 |
+| **Illustrative 30% tax reserve** | $6,427 – $6,563 | $9,046 – $9,235 | $11,967 – $12,218 |
+| **Estimated after-tax take-home**² | $14,996 – $15,314 | $21,109 – $21,549 | $27,923 – $28,508 |
 
-¹ If **$45** AR LLC is filed in Year 1, subtract **$45** from pre-tax net (e.g. Conservative **$20,714 – $21,153**).  
+¹ If **$45** AR LLC is filed in Year 1, subtract **$45** from pre-tax net (e.g. Conservative **$21,378 – $21,832**).  
 ² Planning estimate only; actual tax depends on W-2, deductions, and **`[TBD — confirm with CPA]`**. **CPA / liability insurance** quotes not included.
 
 **Net margin formula:**

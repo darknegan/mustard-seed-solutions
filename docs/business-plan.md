@@ -88,27 +88,33 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 - Shared baseline only (hosting/HTTPS, scheduled backups, malware scanning, downtime alerts, software updates)
 - **2-business-day** response time; scoped content/layout updates or upgrade to Pro when changes are needed (no hourly rate on the website)
 
-### Pro — $275/month
+### Pro — $295/month
 
 - Everything in Essentials, plus:
   - Ongoing content updates
   - Small functional tweaks beyond content changes (such as layout fixes)
   - Small visual-only pages (not data-based)
+  - **Ongoing SEO & analytics:** basic on-page SEO upkeep, Google Business Profile / local search basics, GA4 and Cloudflare analytics with a **monthly performance summary**
 - **24-hour business-day** response time
 
-### Elite — $525/month
+### Elite — $695/month
 
 - Everything in Pro, plus:
   - **Priority same-day** response (Monday–Friday)
   - **Monthly strategy call**
-  - Larger build projects (such as campaign landing pages or conversion overhauls) without separate one-off invoices
+  - Larger in-plan projects (such as campaign landing pages or conversion updates) without separate one-off invoices
+  - **Advertising / marketing & light social media management:** light social (1–2 image/caption posts per week on 1–2 platforms using client-supplied photos; no heavy video or daily inbox management); management of **1–2 active Google or Meta ad campaigns** with **ad spend paid directly by the client**
 
 ### Internal planning guardrails (not published on the website)
 
 - **Baseline hourly rate:** **$75/hour** — for estimating builds, ad-hoc rescue work, and capacity planning only.
-- **Typical monthly delivery budget (internal):** Essentials ~0 hrs hands-on; Pro ~3 hrs/month; Elite ~6 hrs/month; each monthly add-on ~0.5–1 hr/month light upkeep after setup.
+- **Typical monthly delivery budget (internal):** Essentials ~0 hrs hands-on; Pro ~**3.9 hrs/month**; Elite ~**9.3 hrs/month**.
 - **Extra-time overages on care plans:** Drake is **not charging** clients for care-plan overages initially; revisit once multiple active care plans are in place.
 - **Hour rollovers:** Not offered publicly; do not quote rollovers in client-facing materials.
+
+### Former monthly care add-ons (internal — where scope lives now)
+
+Lead capture, booking/scheduling, custom intake forms, and payment/giving links are **scoped into the initial build** or quoted as **one-time projects** (routine upkeep once live is covered under **Pro** / **Elite**). **Light** content and media updates are included in **Pro** / **Elite**; heavier upfront lifts remain **one-time build add-ons** (copywriting sprint, photo day, store, welcome email series) or custom build scope.
 
 ## Sales Model
 
@@ -128,7 +134,7 @@ Phased outreach, portfolio use, pipeline tracking, and reusable email templates 
 
 - Standard structure: `50%` deposit to schedule, `50%` when the site goes live.
 - Optional larger-project structure: `40/40/20`.
-- **Listed build prices** on proposals and the site are the **standard amount for card payment** (~3% above target service rates so card fees are covered without a surcharge). Clients who pay **build invoices** (deposit, milestone, final) via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount (ACH-only on discounted invoices). **Care plans** stay **$95 / $275 / $525** per month via ACH or card—no ACH discount on care.
+- **Listed build prices** on proposals and the site are the **standard amount for card payment** (~3% above target service rates so card fees are covered without a surcharge). Clients who pay **build invoices** (deposit, milestone, final) via **Stripe ACH bank transfer** receive a **3% discount** off that standard amount (ACH-only on discounted invoices). **Care plans** stay **$95 / $295 / $695** per month via ACH or card—no ACH discount on care.
 
 ## Optional add-ons (build projects)
 
@@ -140,19 +146,6 @@ Priced at standard (card) amounts; **3% ACH discount** applies when bundled on A
 | Local photo day (half day, NWA) | **+$625** | **~$600** |
 | Online store add-on (up to 25 products) | **+$1,250** | **~$1,200** |
 | Welcome email series (five emails) | **+$525** | **~$500** |
-
-## Monthly care plan add-on packages
-
-**Ongoing monthly services** paired alongside any active care plan (**Essentials**, **Pro**, or **Elite**). Each package is **month-to-month**, billed at **standard monthly pricing** via **Stripe ACH or card** (no ACH discount on care). Website copy shows **monthly price + starting setup fee**; internal estimating uses ~**0.5–1 hr/month** light upkeep per add-on at **$75/hour** (internal only — see guardrails above).
-
-**Initial setup** covers getting the feature or integration built and configured before ongoing monthly management starts — **waived or adjusted** if already built as part of a new website build. Quote setup using the ranges below (fixed fee in proposals).
-
-| Package | Monthly add-on | Initial setup (client-facing “from”) | Internal setup range | Ongoing service |
-| --- | ---: | ---: | --- | --- |
-| **Lead Capture & Payments** | **+$50/month** | **from $350** | $350–$750 (forms/CRM/calculator/Stripe scope) | Ongoing management and updates for multi-step intake or CRM-connected forms, quote/estimator calculators, and Stripe payment, deposit, or donation checkout flows |
-| **Content & Media** | **+$75/month** | **from $450** | $450–$750 (gallery/portfolio/blog/resource hub) | Ongoing publishing and updates for project galleries and portfolios, blogs and resource hubs, and seasonal or promotional landing pages |
-| **Growth Tools** | **+$75/month** | **from $450** | $450–$750 (booking/scheduling, GBP, review automation) | Ongoing management for booking, scheduling, or rental availability systems, Google Business Profile and local SEO updates, and automated Google review and reputation workflows |
-| **Analytics** | **+$50/month** | **from $300** | $300–$450 (conversion tracking, funnels, heatmaps) | Ongoing traffic and view-to-purchase conversion tracking, heatmap reviews, and a plain-English monthly report on what’s trending and driving sales |
 
 ## Post-Launch Warranty
 

@@ -172,13 +172,13 @@ Hi [First name],
 
 [Requested change] is a smart want—it’s just **outside** what we scoped for **[current package / revision round]**.
 
-I’ve logged it on your **Phase 2 / post-launch** list so we protect your launch date. We can tackle it via a **care plan** hour block, a **mini project**, or the next build phase—your call after go-live.
+I’ve logged it on your **Phase 2 / post-launch** list so we protect your launch date. We can tackle it via a **care plan**, a **mini project**, or the next build phase—your call after go-live.
 
 For now, let’s keep feedback focused on **[current milestone / revision round]**.
 
 Drake
 
-### (b) Urgent — written quote ($75/hr or mini fixed fee)
+### (b) Urgent — written fixed-fee quote
 
 **Subject:** Written quote for [change] — approval needed before work
 
@@ -186,10 +186,9 @@ Hi [First name],
 
 We can do **[urgent change]** before launch, but it’s **out of scope** for the current agreement.
 
-**Option A — hourly:** **$75/hour**, est. **[X] hours** ≈ **$[Amount]**  
-**Option B — mini fixed fee:** **$[Amount]** for [deliverable]
+**Fixed fee:** **$[Amount]** for [deliverable] — described in the short addendum: [link]
 
-I’ll start **only after you reply “approved”** (or sign the short addendum: [link]).
+I’ll start **only after you reply “approved”** or sign the addendum.
 
 If this can wait, we’ll keep it on the Phase 2 list instead.
 
@@ -232,8 +231,8 @@ Your **30-day warranty** ends **[End date]**. I’ll close out any remaining **b
 | Plan | / month | Best for |
 | --- | ---: | --- |
 | **Essentials** | **$95** | Hosting, security, backups, updates — 2-business-day response |
-| **Pro** | **$275** | Content updates, layout tweaks, small visual pages — 24-hr business-day response |
-| **Elite** | **$525** | Same-day response (Mon–Fri), monthly strategy call, larger in-plan projects |
+| **Pro** | **$295** | Content updates, layout tweaks, small visual pages, ongoing SEO & monthly performance summary — 24-hr business-day response |
+| **Elite** | **$695** | Same-day response (Mon–Fri), strategy call, campaign pages, light social, help with 1–2 paid ad campaigns (you pay the ad platforms) |
 
 All plans are **month-to-month**; you own every file, account, and login. Reply if you’d like to enroll or hop on a quick call.
 

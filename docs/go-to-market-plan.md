@@ -144,8 +144,7 @@ Use one **Google Sheet** or Notion table (no heavy CRM required in Year 1). Sugg
 When conversations turn to price, use **published** language only:
 
 - **Build packages:** Launch **$2,475–$3,925** standard; Growth; Partner — **~3% lower** when client pays **build invoices** via **Stripe ACH** (bank transfer only on discounted invoices)
-- **Care plans:** **Essentials $95** · **Pro $275** · **Elite $525** / month — scope and **response times**, not hourly caps
-- **Monthly care add-ons:** **+$50 / +$75 / +$75 / +$50** with **setup from $350 / $450 / $450 / $300** — see [`business-plan.md`](./business-plan.md)
+- **Care plans:** **Essentials $95** · **Pro $295** · **Elite $695** / month — scope and **response times**, not hourly caps (Pro includes ongoing SEO & monthly performance summary; Elite adds light social and ad campaign management with client-paid ad spend)
 - **Payment:** **50%** deposit to schedule, **50%** at go-live; **30-day** post-launch bug-fix warranty on builds
 
 Email snippets: [`templates/client-emails.md`](./templates/client-emails.md).

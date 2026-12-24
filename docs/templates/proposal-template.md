@@ -149,25 +149,12 @@ You own **100%** of deliverables: files, accounts, and logins. Domain, DNS, host
 | Tier | Monthly | What’s included | Response |
 | --- | ---: | --- | --- |
 | **Essentials** | **$95** | Shared baseline (hosting, HTTPS, backups, malware scanning, downtime alerts, software updates) | **2 business days** |
-| **Pro** | **$275** | Everything in Essentials, plus ongoing content updates, small functional tweaks (e.g. layout fixes), and small visual-only pages | **24-hour business days** |
-| **Elite** | **$525** | Everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, and larger in-plan projects (e.g. campaign landing pages) without separate one-off invoices | **Same business day** (Mon–Fri) |
+| **Pro** | **$295** | Everything in Essentials, plus ongoing content updates, small functional tweaks (e.g. layout fixes), small visual-only pages, ongoing SEO (on-page + Google Business Profile / local basics), and a monthly performance summary | **24-hour business days** |
+| **Elite** | **$695** | Everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, larger in-plan projects (e.g. campaign landing pages), light social posts (1–2/week on 1–2 platforms with your photos), and management of 1–2 Google or Meta ad campaigns (**you pay ad platforms directly**) | **Same business day** (Mon–Fri) |
 
-Scoped updates outside your plan tier can be quoted in writing before work starts (fixed fee).
+Scoped updates outside your plan tier can be quoted in writing before work starts (fixed fee). Booking tools, custom intake, and payment flows are scoped in your **build** or as a **one-time project** unless already covered by your tier.
 
 **Care plan interest:** ☐ Essentials ☐ Pro ☐ Elite ☐ Not at this time
-
-### Monthly care plan add-ons (optional, with any active care plan)
-
-Paired **month-to-month** with **Essentials**, **Pro**, or **Elite**. Billed at the **standard monthly price** via **ACH or card** (no ACH discount). **Initial setup** (when the feature is not live yet) is a **separate fixed fee** before ongoing monthly management—waived or adjusted if we built it during your website project.
-
-| Add-on package | Monthly | Initial setup (from) | Ongoing service |
-| --- | ---: | ---: | --- |
-| **Lead Capture & Payments** | **+$50** | **$350** | Forms and CRM-connected intake, quote/estimator calculators, Stripe payment/deposit/donation flows |
-| **Content & Media** | **+$75** | **$450** | Galleries/portfolios, blogs and resource hubs, seasonal or promo landing pages |
-| **Growth Tools** | **+$75** | **$450** | Booking/scheduling/rental availability, Google Business Profile and local SEO updates, review & reputation workflows |
-| **Analytics** | **+$50** | **$300** | Conversion tracking, heatmap reviews, plain-English monthly performance report |
-
-**Monthly care add-on interest:** ☐ Lead Capture & Payments ☐ Content & Media ☐ Growth Tools ☐ Analytics ☐ None
 
 ---
 
