@@ -1,6 +1,7 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 import { verifyBearerToken } from '../shared/bearer-auth.js';
+import { fetchUserTokenVersion } from '../shared/user-token-version.js';
 
 export interface TodosWorkerEnv {
   readonly JWT_SECRET: string;
@@ -70,19 +71,7 @@ function getSupabase(env: TodosWorkerEnv): SupabaseClient {
 }
 
 async function loadUserTokenVersion(supabase: SupabaseClient, userId: string): Promise<number | null> {
-  const { data, error } = await supabase
-    .from('users')
-    .select('token_version')
-    .eq('id', userId)
-    .maybeSingle();
-  if (error || !data) {
-    return null;
-  }
-  const version = data.token_version;
-  if (typeof version === 'number' && Number.isInteger(version) && version >= 0) {
-    return version;
-  }
-  return 0;
+  return fetchUserTokenVersion(supabase, userId);
 }
 
 async function getAuthContext(

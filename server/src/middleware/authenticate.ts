@@ -2,6 +2,7 @@ import type { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
 
 import { jwtMatchesStoredTokenVersion, readTokenVersionFromPayload } from '../../../shared/jwt-session.js';
+import { fetchUserTokenVersion } from '../../../shared/user-token-version.js';
 import { env } from '../config/env.js';
 import { getSupabase } from '../config/supabase.js';
 
@@ -40,21 +41,12 @@ export async function authenticate(req: Request, res: Response, next: NextFuncti
 
   const jwtVersion = readTokenVersionFromPayload(payload);
   const supabase = getSupabase();
-  const { data: userRow, error } = await supabase
-    .from('users')
-    .select('token_version')
-    .eq('id', payload.userId)
-    .maybeSingle();
+  const storedVersion = await fetchUserTokenVersion(supabase, payload.userId);
 
-  if (error || !userRow) {
+  if (storedVersion === null) {
     res.status(401).json({ error: 'Invalid or expired token.' });
     return;
   }
-
-  const storedVersion =
-    typeof userRow.token_version === 'number' && Number.isInteger(userRow.token_version)
-      ? userRow.token_version
-      : 0;
 
   if (!jwtMatchesStoredTokenVersion(jwtVersion, storedVersion)) {
     res.status(401).json({ error: 'Invalid or expired token.' });

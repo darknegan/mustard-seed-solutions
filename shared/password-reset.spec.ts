@@ -154,6 +154,18 @@ describe('password-reset helpers', () => {
             }),
           };
         }
+        if (table === 'users') {
+          return {
+            select: () => ({
+              eq: () => ({
+                maybeSingle: async () => ({
+                  data: { is_active: true, token_version: 0 },
+                  error: null,
+                }),
+              }),
+            }),
+          };
+        }
         throw new Error(`unexpected ${table}`);
       },
     } as unknown as SupabaseClient;
@@ -277,6 +289,7 @@ describe('password-reset helpers', () => {
 
   it('rejects completePasswordReset when account is deactivated', async () => {
     const rawToken = 'c'.repeat(64);
+    const claimUpdate = vi.fn();
 
     const supabase = {
       from: (table: string) => {
@@ -294,18 +307,7 @@ describe('password-reset helpers', () => {
                 }),
               }),
             }),
-            update: () => ({
-              eq: () => ({
-                is: () => ({
-                  select: () => ({
-                    maybeSingle: async () => ({
-                      data: { id: 'token-row', user_id: 'user-1' },
-                      error: null,
-                    }),
-                  }),
-                }),
-              }),
-            }),
+            update: claimUpdate,
           };
         }
         if (table === 'users') {
@@ -330,5 +332,6 @@ describe('password-reset helpers', () => {
     );
 
     expect(outcome).toBe('invalid');
+    expect(claimUpdate).not.toHaveBeenCalled();
   });
 });

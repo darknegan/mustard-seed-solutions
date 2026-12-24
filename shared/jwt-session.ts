@@ -7,7 +7,14 @@ export function readTokenVersionFromPayload(payload: Record<string, unknown>): n
   return 0;
 }
 
+export function tokenVersionFromDbValue(value: unknown): number {
+  if (typeof value === 'number' && Number.isInteger(value) && value >= 0) {
+    return value;
+  }
+  return 0;
+}
+
 export function jwtMatchesStoredTokenVersion(jwtVersion: number, storedVersion: number): boolean {
-  const stored = Number.isInteger(storedVersion) && storedVersion >= 0 ? storedVersion : 0;
+  const stored = tokenVersionFromDbValue(storedVersion);
   return jwtVersion === stored;
 }

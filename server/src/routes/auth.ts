@@ -20,7 +20,8 @@ import {
   checkAuthRouteRateLimit,
   clientIpFromExpress,
 } from '../../../shared/auth-rate-limit.js';
-import { jwtMatchesStoredTokenVersion, readTokenVersionFromPayload } from '../../../shared/jwt-session.js';
+import { jwtMatchesStoredTokenVersion, readTokenVersionFromPayload, tokenVersionFromDbValue } from '../../../shared/jwt-session.js';
+import { fetchLoginUserByEmail, fetchUserTokenVersion } from '../../../shared/user-token-version.js';
 
 import { env } from '../config/env.js';
 import { getSupabase } from '../config/supabase.js';
@@ -156,15 +157,9 @@ authRouter.post('/login', loginValidation, async (req: Request, res: Response): 
 
   const supabase = getSupabase();
 
-  const { data: user, error } = await supabase
-    .from('users')
-    .select(
-      'id, email, password_hash, role, first_name, last_name, company_name, is_active, token_version',
-    )
-    .eq('email', email)
-    .maybeSingle();
+  const { data: userRow, error } = await fetchLoginUserByEmail(supabase, email);
 
-  if (error || !user) {
+  if (error || !userRow) {
     const isProd = process.env['NODE_ENV'] === 'production';
     if (error) {
       console.error('[auth/login] Supabase:', error.message, error.code, error.details ?? '');
@@ -177,6 +172,18 @@ authRouter.post('/login', loginValidation, async (req: Request, res: Response): 
     res.status(401).json({ error: 'Invalid email or password.' });
     return;
   }
+
+  const user = userRow as {
+    id: string;
+    email: string;
+    password_hash: string;
+    role: string;
+    first_name: string;
+    last_name: string;
+    company_name: string;
+    is_active: boolean;
+    token_version?: number;
+  };
 
   if (!user.is_active) {
     res.status(403).json({ error: 'This account has been deactivated.' });
@@ -191,10 +198,7 @@ authRouter.post('/login', loginValidation, async (req: Request, res: Response): 
     return;
   }
 
-  const tokenVersion =
-    typeof user.token_version === 'number' && Number.isInteger(user.token_version)
-      ? user.token_version
-      : 0;
+  const tokenVersion = tokenVersionFromDbValue(user.token_version);
 
   const token = createToken({
     id: user.id,
@@ -240,21 +244,12 @@ authRouter.get('/me', async (req: Request, res: Response): Promise<void> => {
   const supabase = getSupabase();
 
   const jwtVersion = readTokenVersionFromPayload(payload);
-  const { data: versionRow, error: versionErr } = await supabase
-    .from('users')
-    .select('token_version')
-    .eq('id', payload.userId)
-    .maybeSingle();
+  const storedVersion = await fetchUserTokenVersion(supabase, payload.userId);
 
-  if (versionErr || !versionRow) {
+  if (storedVersion === null) {
     res.status(401).json({ error: 'Invalid or expired token.' });
     return;
   }
-
-  const storedVersion =
-    typeof versionRow.token_version === 'number' && Number.isInteger(versionRow.token_version)
-      ? versionRow.token_version
-      : 0;
 
   if (!jwtMatchesStoredTokenVersion(jwtVersion, storedVersion)) {
     res.status(401).json({ error: 'Invalid or expired token.' });

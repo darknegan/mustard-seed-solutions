@@ -9,6 +9,8 @@ import {
   clientIpFromRequest,
 } from '../shared/auth-rate-limit.js';
 import { verifyBearerToken } from '../shared/bearer-auth.js';
+import { tokenVersionFromDbValue } from '../shared/jwt-session.js';
+import { fetchLoginUserByEmail, fetchUserTokenVersion } from '../shared/user-token-version.js';
 import {
   completePasswordReset,
   PASSWORD_RESET_GENERIC_MESSAGE,
@@ -96,19 +98,7 @@ function applyAuthRateLimit(request: Request, scope: 'login' | 'forgot' | 'reset
 }
 
 async function loadUserTokenVersion(supabase: SupabaseClient, userId: string): Promise<number | null> {
-  const { data, error } = await supabase
-    .from('users')
-    .select('token_version')
-    .eq('id', userId)
-    .maybeSingle();
-  if (error || !data) {
-    return null;
-  }
-  const version = data.token_version;
-  if (typeof version === 'number' && Number.isInteger(version) && version >= 0) {
-    return version;
-  }
-  return 0;
+  return fetchUserTokenVersion(supabase, userId);
 }
 
 async function signup(request: Request, env: Env): Promise<Response> {
@@ -219,49 +209,51 @@ async function login(request: Request, env: Env): Promise<Response> {
 
   const supabase = getSupabase(env);
 
-  const { data: user, error } = await supabase
-    .from('users')
-    .select(
-      'id, email, password_hash, role, first_name, last_name, company_name, is_active, token_version',
-    )
-    .eq('email', email)
-    .maybeSingle();
+  const { data: user, error } = await fetchLoginUserByEmail(supabase, email);
 
   if (error || !user) {
     return json({ error: 'Invalid email or password.' }, 401);
   }
 
-  if (!user.is_active) {
+  if (user['is_active'] === false) {
     return json({ error: 'This account has been deactivated.' }, 403);
   }
 
-  const passwordMatch = await bcrypt.compare(password, user.password_hash);
+  const storedHash = user['password_hash'];
+  if (typeof storedHash !== 'string') {
+    return json({ error: 'Invalid email or password.' }, 401);
+  }
+
+  const passwordMatch = await bcrypt.compare(password, storedHash);
 
   if (!passwordMatch) {
     return json({ error: 'Invalid email or password.' }, 401);
   }
 
-  const tokenVersion =
-    typeof user.token_version === 'number' && Number.isInteger(user.token_version)
-      ? user.token_version
-      : 0;
+  const tokenVersion = tokenVersionFromDbValue(user['token_version']);
+  const userId = user['id'];
+  const userEmail = user['email'];
+  const userRole = user['role'];
+  if (typeof userId !== 'string' || typeof userEmail !== 'string' || typeof userRole !== 'string') {
+    return json({ error: 'Invalid email or password.' }, 401);
+  }
 
   const token = await createToken(env, {
-    id: user.id,
-    email: user.email,
-    role: user.role,
+    id: userId,
+    email: userEmail,
+    role: userRole,
     tokenVersion,
   });
 
   return json({
     token,
     user: {
-      id: user.id,
-      email: user.email,
-      firstName: user.first_name,
-      lastName: user.last_name,
-      companyName: user.company_name,
-      role: user.role,
+      id: userId,
+      email: userEmail,
+      firstName: typeof user['first_name'] === 'string' ? user['first_name'] : '',
+      lastName: typeof user['last_name'] === 'string' ? user['last_name'] : '',
+      companyName: typeof user['company_name'] === 'string' ? user['company_name'] : '',
+      role: userRole,
     },
   });
 }

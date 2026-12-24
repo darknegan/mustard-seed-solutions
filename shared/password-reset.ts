@@ -1,6 +1,11 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import bcrypt from 'bcryptjs';
 
+import {
+  fetchUserActiveAndTokenVersion,
+  updateUserPasswordAndTokenVersion,
+} from './user-token-version.js';
+
 export const PASSWORD_RESET_GENERIC_MESSAGE =
   'If an account exists for that email, we sent a password reset link.';
 
@@ -249,6 +254,12 @@ export async function completePasswordReset(
     return 'invalid';
   }
 
+  const userId = row.user_id as string;
+  const userState = await fetchUserActiveAndTokenVersion(deps.supabase, userId);
+  if (!userState || !userState.isActive) {
+    return 'invalid';
+  }
+
   const { data: claimed, error: claimError } = await deps.supabase
     .from('password_reset_tokens')
     .update({ used_at: now.toISOString() })
@@ -261,33 +272,19 @@ export async function completePasswordReset(
     return 'invalid';
   }
 
-  const { data: userRow, error: userLookupErr } = await deps.supabase
-    .from('users')
-    .select('is_active, token_version')
-    .eq('id', claimed.user_id as string)
-    .maybeSingle();
-
-  if (userLookupErr || !userRow || userRow.is_active === false) {
-    return 'invalid';
-  }
-
-  const currentVersion =
-    typeof userRow.token_version === 'number' && Number.isInteger(userRow.token_version)
-      ? userRow.token_version
-      : 0;
   const passwordHash = await bcrypt.hash(input.password, 12);
+  const updated = await updateUserPasswordAndTokenVersion(
+    deps.supabase,
+    userId,
+    passwordHash,
+    userState.tokenVersion + 1,
+  );
 
-  const { error: userErr } = await deps.supabase
-    .from('users')
-    .update({ password_hash: passwordHash, token_version: currentVersion + 1 })
-    .eq('id', claimed.user_id as string);
-
-  if (userErr) {
-    console.error('password reset user update:', userErr);
+  if (!updated) {
     return 'invalid';
   }
 
-  await deps.supabase.from('password_reset_tokens').delete().eq('user_id', claimed.user_id as string);
+  await deps.supabase.from('password_reset_tokens').delete().eq('user_id', userId);
 
   return 'ok';
 }
