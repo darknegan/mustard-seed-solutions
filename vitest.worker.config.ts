@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
   test: {
-    include: ['shared/**/*.spec.ts'],
+    include: ['shared/**/*.spec.ts', 'worker/**/*.spec.ts'],
     environment: 'node',
   },
 });

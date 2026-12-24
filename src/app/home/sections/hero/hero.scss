@@ -223,19 +223,6 @@
 
 .hero__ctas a.hero__cta-btn.p-button {
   line-height: 1.5 !important;
-  min-height: 3.25rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  box-sizing: border-box;
-}
-
-:host ::ng-deep .hero__ctas .hero__cta-btn.p-button {
-  line-height: 1.5 !important;
-  min-height: 3.25rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   box-sizing: border-box;
 }
 

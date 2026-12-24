@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
-import { ButtonModule } from 'primeng/button';
+import { RouterLink } from '@angular/router';
 import { TagModule } from 'primeng/tag';
 
 type SolutionMode = 'build' | 'care';
@@ -49,7 +49,7 @@ interface AddOn {
 @Component({
   selector: 'app-solutions',
   standalone: true,
-  imports: [ButtonModule, TagModule],
+  imports: [RouterLink, TagModule],
   templateUrl: './solutions.html',
   styleUrl: './solutions.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

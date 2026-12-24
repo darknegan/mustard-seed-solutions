@@ -1,6 +1,5 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ButtonModule } from 'primeng/button';
 import { TagModule } from 'primeng/tag';
 
 interface ProcessStep {
@@ -23,7 +22,7 @@ interface ProcessStep {
 @Component({
   selector: 'app-process',
   standalone: true,
-  imports: [ButtonModule, TagModule, RouterLink],
+  imports: [TagModule, RouterLink],
   templateUrl: './process.html',
   styleUrl: './process.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
