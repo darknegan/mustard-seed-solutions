@@ -148,7 +148,7 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 | Q1 | 0 | 1 (Essentials) | 0 |
 | Q2 | 1 (Essentials) | 2 (Essentials + Pro) | ~3.9 |
 | Q3 | 2 (Essentials + Pro) | 3 (Essentials + 2 Pro) | ~7.8 |
-| Q4 | 4 (1E + 2P + 1Elite) | 5 (2E + 2P + 1Elite) | 10 → **~17** |
+| Q4 | 4 (1E + 2P + 1Elite) | 5 (2E + 2P + 1Elite) | **~17** |
 
 ### Monthly MRR & hours committed (base path)
 
@@ -234,7 +234,7 @@ Tables below use **$598.47** (no LLC, Free Cloudflare) unless noted.
 
 | Scenario | **All-card on builds** (~**3.3%** builds + ~**3.6%** care + **$0.30**/charge) | **Build invoices paid via ACH** (client sees **3% discount** off standard quote; studio nets target on discounted amount; ACH + 0.4% invoicing on **$1,500+** halves → **$5** ACH cap; care stays card at standard price) | **Build-fee savings (ACH vs card on same standard quote)** |
 | --- | ---: | ---: | ---: |
-| Conservative | **$777** | **$325** | **~$452** |
+| Conservative | **$779** | **$325** | **~$454** |
 | Base | **$1,087** | **$458** | **~$629** |
 | Stretch | **$1,417** | **$581** | **~$836** |
 
@@ -242,7 +242,7 @@ Effective all-card rates land **~3.3%–3.6%** of gross depending on build vs. c
 
 **Studio policy (aligned with ACH column above):** **Standard quoted build prices** assume card payment; clients who pay **build** invoices via **Stripe ACH bank transfer** receive a **3% discount** (ACH-only on discounted invoices). **Quotes build in ~3%** so the **ACH-discounted total** hits modeled build revenue. **Care plans:** standard monthly price via ACH or card—no ACH discount. Client-facing copy in [`docs/client-procedures.md`](./client-procedures.md) and [`docs/templates/`](./templates/)—frame as **ACH discount**, never surcharges or processing fees.
 
-**Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,500 × 3.6% + 20 × $0.30 = **$202.50**; total **$777.00** (rounded **$777**).
+**Arithmetic check (Conservative, all-card):** builds $17,300 × 3.3% + 12 × $0.30 = **$574.50**; care $5,500 × 3.6% + 20 × $0.30 = **$204.00**; total **$778.50** (rounded **$779**).
 
 ### Tax reserve (planning band — not CPA advice)
 

@@ -169,7 +169,7 @@ Document dates in the project log so expectations stay fair for both sides.
 
 **Non-urgent / nice-to-have**
 
-- Log in a **“Phase 2 / Post-Launch”** list (future project, care-plan hours, or separate mini-scope).
+- Log in a **“Phase 2 / Post-Launch”** list (future project, care plan, or separate mini-scope).
 - Protect launch date; do not absorb into the current revision round without agreement.
 
 **Urgent mid-project changes**
