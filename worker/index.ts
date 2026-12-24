@@ -1,7 +1,14 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import bcrypt from 'bcryptjs';
-import { SignJWT, jwtVerify } from 'jose';
+import { SignJWT } from 'jose';
 
+import {
+  AUTH_RATE_LIMIT_ERROR_MESSAGE,
+  authRateLimitStore,
+  checkAuthRouteRateLimit,
+  clientIpFromRequest,
+} from '../shared/auth-rate-limit.js';
+import { verifyBearerToken } from '../shared/bearer-auth.js';
 import {
   completePasswordReset,
   PASSWORD_RESET_GENERIC_MESSAGE,
@@ -56,17 +63,52 @@ function isValidEmail(email: string): boolean {
 
 async function createToken(
   env: Env,
-  user: { id: string; email: string; role: string },
+  user: { id: string; email: string; role: string; tokenVersion: number },
 ): Promise<string> {
   const key = new TextEncoder().encode(env.JWT_SECRET);
   return await new SignJWT({
     userId: user.id,
     email: user.email,
     role: user.role,
+    tokenVersion: user.tokenVersion,
   })
     .setProtectedHeader({ alg: 'HS256' })
     .setExpirationTime(TOKEN_EXPIRY)
     .sign(key);
+}
+
+function tooManyRequestsResponse(retryAfterSeconds: number): Response {
+  return new Response(JSON.stringify({ error: AUTH_RATE_LIMIT_ERROR_MESSAGE }), {
+    status: 429,
+    headers: {
+      ...JSON_HEADERS,
+      'Retry-After': String(retryAfterSeconds),
+    },
+  });
+}
+
+function applyAuthRateLimit(request: Request, scope: 'login' | 'forgot' | 'reset'): Response | null {
+  const result = checkAuthRouteRateLimit(scope, clientIpFromRequest(request));
+  if (!result.allowed) {
+    return tooManyRequestsResponse(result.retryAfterSeconds);
+  }
+  return null;
+}
+
+async function loadUserTokenVersion(supabase: SupabaseClient, userId: string): Promise<number | null> {
+  const { data, error } = await supabase
+    .from('users')
+    .select('token_version')
+    .eq('id', userId)
+    .maybeSingle();
+  if (error || !data) {
+    return null;
+  }
+  const version = data.token_version;
+  if (typeof version === 'number' && Number.isInteger(version) && version >= 0) {
+    return version;
+  }
+  return 0;
 }
 
 async function signup(request: Request, env: Env): Promise<Response> {
@@ -133,6 +175,7 @@ async function signup(request: Request, env: Env): Promise<Response> {
     id: newUser.id,
     email: newUser.email,
     role: newUser.role,
+    tokenVersion: 0,
   });
 
   return json(
@@ -169,11 +212,18 @@ async function login(request: Request, env: Env): Promise<Response> {
     return json({ errors: errors.map((e) => ({ msg: e.msg })) }, 400);
   }
 
+  const rateLimited = applyAuthRateLimit(request, 'login');
+  if (rateLimited) {
+    return rateLimited;
+  }
+
   const supabase = getSupabase(env);
 
   const { data: user, error } = await supabase
     .from('users')
-    .select('id, email, password_hash, role, first_name, last_name, company_name, is_active')
+    .select(
+      'id, email, password_hash, role, first_name, last_name, company_name, is_active, token_version',
+    )
     .eq('email', email)
     .maybeSingle();
 
@@ -191,7 +241,17 @@ async function login(request: Request, env: Env): Promise<Response> {
     return json({ error: 'Invalid email or password.' }, 401);
   }
 
-  const token = await createToken(env, { id: user.id, email: user.email, role: user.role });
+  const tokenVersion =
+    typeof user.token_version === 'number' && Number.isInteger(user.token_version)
+      ? user.token_version
+      : 0;
+
+  const token = await createToken(env, {
+    id: user.id,
+    email: user.email,
+    role: user.role,
+    tokenVersion,
+  });
 
   return json({
     token,
@@ -207,23 +267,19 @@ async function login(request: Request, env: Env): Promise<Response> {
 }
 
 async function getAuthContext(request: Request, env: Env): Promise<{ userId: string; role: string } | Response> {
-  const authHeader = request.headers.get('Authorization');
-  if (!authHeader?.startsWith('Bearer ')) {
+  const supabase = getSupabase(env);
+  const outcome = await verifyBearerToken(
+    request.headers.get('Authorization'),
+    env.JWT_SECRET,
+    (userId) => loadUserTokenVersion(supabase, userId),
+  );
+  if (outcome === 'missing') {
     return json({ error: 'Not authenticated.' }, 401);
   }
-  const token = authHeader.slice(7);
-  try {
-    const key = new TextEncoder().encode(env.JWT_SECRET);
-    const { payload } = await jwtVerify(token, key);
-    const userId = payload['userId'];
-    const role = payload['role'];
-    if (typeof userId !== 'string' || typeof role !== 'string') {
-      return json({ error: 'Invalid or expired token.' }, 401);
-    }
-    return { userId, role };
-  } catch {
+  if (outcome === 'invalid') {
     return json({ error: 'Invalid or expired token.' }, 401);
   }
+  return outcome;
 }
 
 interface MockPlanningBriefPayload {
@@ -417,6 +473,11 @@ async function forgotPassword(request: Request, env: Env): Promise<Response> {
     return json({ error: 'Invalid request body.' }, 400);
   }
 
+  const rateLimited = applyAuthRateLimit(request, 'forgot');
+  if (rateLimited) {
+    return rateLimited;
+  }
+
   const resetOrigin = resolvePasswordResetOrigin(request.url, env.SITE_URL);
   const supabase = getSupabase(env);
   const requestHost = requestHostnameFromUrl(request.url);
@@ -462,6 +523,11 @@ async function resetPassword(request: Request, env: Env): Promise<Response> {
     return json({ error: 'Invalid request body.' }, 400);
   }
 
+  const rateLimited = applyAuthRateLimit(request, 'reset');
+  if (rateLimited) {
+    return rateLimited;
+  }
+
   const supabase = getSupabase(env);
   const outcome = await completePasswordReset({ supabase }, parsed);
 
@@ -473,27 +539,19 @@ async function resetPassword(request: Request, env: Env): Promise<Response> {
 }
 
 async function me(request: Request, env: Env): Promise<Response> {
-  const authHeader = request.headers.get('Authorization');
-
-  if (!authHeader?.startsWith('Bearer ')) {
+  const supabase = getSupabase(env);
+  const outcome = await verifyBearerToken(
+    request.headers.get('Authorization'),
+    env.JWT_SECRET,
+    (userId) => loadUserTokenVersion(supabase, userId),
+  );
+  if (outcome === 'missing') {
     return json({ error: 'Not authenticated.' }, 401);
   }
-
-  const token = authHeader.slice(7);
-  let userId: string;
-  try {
-    const key = new TextEncoder().encode(env.JWT_SECRET);
-    const { payload } = await jwtVerify(token, key);
-    const uid = payload['userId'];
-    if (typeof uid !== 'string') {
-      return json({ error: 'Invalid or expired token.' }, 401);
-    }
-    userId = uid;
-  } catch {
+  if (outcome === 'invalid') {
     return json({ error: 'Invalid or expired token.' }, 401);
   }
-
-  const supabase = getSupabase(env);
+  const userId = outcome.userId;
 
   const { data: user, error } = await supabase
     .from('users')
@@ -545,6 +603,17 @@ async function handleAuth(request: Request, env: Env): Promise<Response> {
 
   return json({ error: 'Not found' }, 404);
 }
+
+export {
+  applyAuthRateLimit,
+  forgotPassword,
+  login,
+  me,
+  resetPassword,
+  loadUserTokenVersion,
+  createToken,
+  getAuthContext,
+};
 
 export default {
   async fetch(request: Request, env: Env, _ctx: ExecutionContext): Promise<Response> {

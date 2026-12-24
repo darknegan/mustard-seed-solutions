@@ -91,7 +91,7 @@ describe('password-reset helpers', () => {
             select: () => ({
               eq: () => ({
                 maybeSingle: async () => ({
-                  data: { id: 'user-1', email: 'client@example.com' },
+                  data: { id: 'user-1', email: 'client@example.com', is_active: true },
                   error: null,
                 }),
               }),
@@ -207,9 +207,18 @@ describe('password-reset helpers', () => {
         }
         if (table === 'users') {
           return {
-            update: () => ({
+            select: () => ({
+              eq: () => ({
+                maybeSingle: async () => ({
+                  data: { is_active: true, token_version: 0 },
+                  error: null,
+                }),
+              }),
+            }),
+            update: (payload: Record<string, unknown>) => ({
               eq: async () => {
                 userPasswordUpdated = true;
+                expect(payload['token_version']).toBe(1);
                 return { error: null };
               },
             }),
@@ -226,5 +235,100 @@ describe('password-reset helpers', () => {
 
     expect(outcome).toBe('ok');
     expect(userPasswordUpdated).toBe(true);
+  });
+
+  it('skips reset email for deactivated accounts while keeping generic flow', async () => {
+    const sendEmail = vi.fn();
+    const insert = vi.fn(async () => ({ error: null }));
+
+    const supabase = {
+      from: (table: string) => {
+        if (table === 'users') {
+          return {
+            select: () => ({
+              eq: () => ({
+                maybeSingle: async () => ({
+                  data: { id: 'user-1', email: 'gone@example.com', is_active: false },
+                  error: null,
+                }),
+              }),
+            }),
+          };
+        }
+        if (table === 'password_reset_tokens') {
+          return {
+            delete: () => ({ eq: async () => ({ error: null }) }),
+            insert,
+          };
+        }
+        throw new Error(`unexpected table ${table}`);
+      },
+    } as unknown as SupabaseClient;
+
+    await requestPasswordReset(
+      { supabase, sendEmail },
+      { email: 'gone@example.com' },
+      'https://mustard-seed-solutions.com',
+    );
+
+    expect(insert).not.toHaveBeenCalled();
+    expect(sendEmail).not.toHaveBeenCalled();
+  });
+
+  it('rejects completePasswordReset when account is deactivated', async () => {
+    const rawToken = 'c'.repeat(64);
+
+    const supabase = {
+      from: (table: string) => {
+        if (table === 'password_reset_tokens') {
+          return {
+            select: () => ({
+              eq: () => ({
+                is: () => ({
+                  gt: () => ({
+                    maybeSingle: async () => ({
+                      data: { id: 'token-row', user_id: 'user-1' },
+                      error: null,
+                    }),
+                  }),
+                }),
+              }),
+            }),
+            update: () => ({
+              eq: () => ({
+                is: () => ({
+                  select: () => ({
+                    maybeSingle: async () => ({
+                      data: { id: 'token-row', user_id: 'user-1' },
+                      error: null,
+                    }),
+                  }),
+                }),
+              }),
+            }),
+          };
+        }
+        if (table === 'users') {
+          return {
+            select: () => ({
+              eq: () => ({
+                maybeSingle: async () => ({
+                  data: { is_active: false, token_version: 0 },
+                  error: null,
+                }),
+              }),
+            }),
+          };
+        }
+        throw new Error(`unexpected ${table}`);
+      },
+    } as unknown as SupabaseClient;
+
+    const outcome = await completePasswordReset(
+      { supabase, now: new Date('2026-01-01T00:00:00Z') },
+      { token: rawToken, password: 'validpass' },
+    );
+
+    expect(outcome).toBe('invalid');
   });
 });

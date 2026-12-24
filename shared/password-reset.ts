@@ -186,8 +186,12 @@ export async function requestPasswordReset(
     return;
   }
 
-  const { data: user } = await deps.supabase.from('users').select('id, email').eq('email', email).maybeSingle();
-  if (!user) {
+  const { data: user } = await deps.supabase
+    .from('users')
+    .select('id, email, is_active')
+    .eq('email', email)
+    .maybeSingle();
+  if (!user || user.is_active === false) {
     return;
   }
 
@@ -257,11 +261,25 @@ export async function completePasswordReset(
     return 'invalid';
   }
 
+  const { data: userRow, error: userLookupErr } = await deps.supabase
+    .from('users')
+    .select('is_active, token_version')
+    .eq('id', claimed.user_id as string)
+    .maybeSingle();
+
+  if (userLookupErr || !userRow || userRow.is_active === false) {
+    return 'invalid';
+  }
+
+  const currentVersion =
+    typeof userRow.token_version === 'number' && Number.isInteger(userRow.token_version)
+      ? userRow.token_version
+      : 0;
   const passwordHash = await bcrypt.hash(input.password, 12);
 
   const { error: userErr } = await deps.supabase
     .from('users')
-    .update({ password_hash: passwordHash })
+    .update({ password_hash: passwordHash, token_version: currentVersion + 1 })
     .eq('id', claimed.user_id as string);
 
   if (userErr) {
