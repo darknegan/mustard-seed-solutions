@@ -14,6 +14,8 @@ import {
   resolvePasswordResetOrigin,
   shouldLogDevResetLink,
 } from '../shared/password-reset.js';
+import { buildSitemapXml } from '../shared/site-routing.js';
+import { routeStaticAndSpa } from './spa-assets.js';
 import { routeTodos } from './todos.js';
 
 export interface Env {
@@ -571,6 +573,17 @@ export default {
       return todosResponse;
     }
 
-    return env.ASSETS.fetch(request);
+    if (url.pathname === '/sitemap.xml' && request.method === 'GET') {
+      return new Response(buildSitemapXml(env.SITE_URL), {
+        status: 200,
+        headers: {
+          'content-type': 'application/xml; charset=utf-8',
+          'cache-control': 'public, max-age=3600',
+        },
+      });
+    }
+
+    const spaResponse = await routeStaticAndSpa(request, env.ASSETS);
+    return spaResponse ?? env.ASSETS.fetch(request);
   },
 };

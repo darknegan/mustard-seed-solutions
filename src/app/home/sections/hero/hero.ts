@@ -7,8 +7,6 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { ButtonModule } from 'primeng/button';
-
 interface HeroStat {
   readonly value: string;
   readonly label: string;
@@ -17,7 +15,7 @@ interface HeroStat {
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [ButtonModule, RouterLink],
+  imports: [RouterLink],
   templateUrl: './hero.html',
   styleUrl: './hero.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

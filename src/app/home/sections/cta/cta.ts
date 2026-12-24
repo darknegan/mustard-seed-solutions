@@ -1,10 +1,10 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
-import { ButtonModule } from 'primeng/button';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-cta',
   standalone: true,
-  imports: [ButtonModule],
+  imports: [RouterLink],
   templateUrl: './cta.html',
   styleUrl: './cta.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

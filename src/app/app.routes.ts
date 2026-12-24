@@ -5,6 +5,7 @@ import { PortfolioPageComponent } from './portfolio/portfolio-page';
 import { Home } from './home/home';
 import { ProcessPageComponent } from './process/process-page';
 import { SolutionsPageComponent } from './solutions/solutions-page';
+import { NotFoundPageComponent } from './not-found/not-found-page';
 import { redirectToDashboardIfLoggedInGuard } from './shared/guards/redirect-to-dashboard-if-logged-in.guard';
 import { requireAdminGuard } from './shared/guards/require-admin.guard';
 import { requireAuthGuard } from './shared/guards/require-auth.guard';
@@ -171,6 +172,8 @@ export const routes: Routes = [
   },
   {
     path: '**',
-    redirectTo: '',
+    component: NotFoundPageComponent,
+    title: 'Page not found — Mustard Seed Solutions',
+    data: { notFound: true },
   },
 ];
