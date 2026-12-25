@@ -1,0 +1,33 @@
+<section class="pricing-teaser mss-section mss-section--surface" aria-labelledby="pricing-teaser-heading">
+  <div class="mss-container">
+  <header class="pricing-teaser__head">
+      <span class="mss-eyebrow">Clear pricing</span>
+      <h2 id="pricing-teaser-heading" class="mss-display-lg">Know what it costs before we talk.</h2>
+      <p class="mss-body-lg mss-text-secondary pricing-teaser__lede">
+        Fixed-scope builds, month-to-month care, and a low-cost audit if you want a plan first.
+      </p>
+    </header>
+
+    <div class="pricing-teaser__grid">
+      @for (card of cards; track card.id) {
+        <a class="pricing-teaser__card" [attr.data-accent]="card.accent" routerLink="/solutions">
+          @if (card.optionalLabel) {
+            <span class="pricing-teaser__pill">{{ card.optionalLabel }}</span>
+          }
+          <div class="pricing-teaser__icon" aria-hidden="true">
+            <i class="pi pi-box"></i>
+          </div>
+          <h3 class="pricing-teaser__title mss-h4">{{ card.title }}</h3>
+          <p class="pricing-teaser__price">{{ card.price }}</p>
+          <p class="pricing-teaser__summary mss-body-sm mss-text-secondary">{{ card.summary }}</p>
+        </a>
+      }
+    </div>
+
+    <div class="pricing-teaser__cta">
+      <a routerLink="/solutions" class="p-button p-component p-button-rounded mss-btn-ghost">
+        <span class="p-button-label">See packages and care plans →</span>
+      </a>
+    </div>
+  </div>
+</section>

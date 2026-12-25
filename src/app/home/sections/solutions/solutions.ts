@@ -2,6 +2,9 @@ import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/c
 import { RouterLink } from '@angular/router';
 import { TagModule } from 'primeng/tag';
 
+import { AuditOfferCardComponent } from './audit-offer-card/audit-offer-card';
+import { SolutionsFaqComponent } from './solutions-faq/solutions-faq';
+
 type SolutionMode = 'build' | 'care';
 
 interface PackageTier {
@@ -9,6 +12,7 @@ interface PackageTier {
   readonly name: string;
   readonly tagline: string;
   readonly price: string;
+  readonly achPrice: string;
   readonly priceNote: string;
   readonly highlights: readonly string[];
   readonly deliverables: readonly string[];
@@ -19,16 +23,22 @@ interface PackageTier {
   readonly accent: 'sky' | 'orange' | 'violet';
 }
 
+interface CareFeature {
+  readonly text: string;
+  readonly isNew?: boolean;
+}
+
 interface CarePlanTier {
   readonly id: string;
   readonly name: string;
   readonly price: string;
   readonly priceNote: string;
   readonly summary: string;
-  readonly features: readonly string[];
+  readonly features: readonly CareFeature[];
   readonly scope: string;
   readonly responseTime: string;
   readonly cta: string;
+  readonly scopeGlance?: string;
   readonly recommended?: boolean;
   readonly accent: 'sky' | 'orange' | 'violet';
 }
@@ -49,7 +59,7 @@ interface AddOn {
 @Component({
   selector: 'app-solutions',
   standalone: true,
-  imports: [RouterLink, TagModule],
+  imports: [RouterLink, TagModule, AuditOfferCardComponent, SolutionsFaqComponent],
   templateUrl: './solutions.html',
   styleUrl: './solutions.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -64,6 +74,7 @@ export class SolutionsComponent {
       tagline:
         'A professional first site for new ventures — shops, ministries, nonprofits — or anyone replacing a DIY page.',
       price: '$2,475 – $3,925',
+      achPrice: '~$2,400 – $3,800',
       priceNote: 'one-time · 2–4 weeks',
       idealFor:
         'Solo leaders, small teams, new organizations, and anyone ready to look trustworthy online.',
@@ -91,6 +102,7 @@ export class SolutionsComponent {
       tagline:
         'For teams ready to turn more visitors into real action — calls, signups, registrations, and bookings.',
       price: '$4,650 – $7,725',
+      achPrice: '~$4,500 – $7,500',
       priceNote: 'one-time · 4–8 weeks',
       idealFor:
         'Established shops, churches, and nonprofits investing in clearer paths for visitors and stronger local visibility.',
@@ -119,6 +131,7 @@ export class SolutionsComponent {
       name: 'Partner',
       tagline: 'Heavier builds: multiple services, multiple locations, or a growing brand.',
       price: '$8,250 – $12,375+',
+      achPrice: '~$8,000 – $12,000+',
       priceNote: 'one-time build · price matches the scope',
       idealFor:
         'Multiple locations, campuses, franchises, ministries, or organizations with a lot to show.',
@@ -153,12 +166,14 @@ export class SolutionsComponent {
       scope: 'Shared baseline only',
       responseTime: 'Within 2 business days',
       features: [
-        'Hosting and a secure connection (HTTPS) for visitors',
-        'Scheduled backups and malware scanning',
-        'Alerts if the site goes down',
-        'Software and security updates behind the scenes',
-        'Month-to-month — you own every file, account, and login',
-        'Need content or layout changes? Upgrade to Pro or ask for a one-time scoped update',
+        { text: 'Hosting and a secure connection (HTTPS) for visitors' },
+        { text: 'Scheduled backups and malware scanning' },
+        { text: 'Alerts if the site goes down' },
+        { text: 'Software and security updates behind the scenes' },
+        { text: 'Month-to-month — you own every file, account, and login' },
+        {
+          text: 'Need content or layout changes? Upgrade to Pro or ask for a one-time scoped update',
+        },
       ],
       cta: 'Choose Essentials',
       accent: 'sky',
@@ -169,16 +184,23 @@ export class SolutionsComponent {
       price: '$295',
       priceNote: '/ month',
       summary:
-        'Steady content and small improvements plus ongoing SEO and a simple monthly performance summary.',
+        'Steady content and small improvements plus ongoing SEO and a simple monthly performance summary — plus weekly Google Business Profile updates and review requests.',
       scope: 'Content, small tweaks, and ongoing SEO & analytics',
       responseTime: 'Within 24 hours on business days',
       features: [
-        'Everything in Essentials',
-        'Ongoing content updates on your site',
-        'Small functional tweaks beyond content changes (such as layout fixes)',
-        'Small visual-only pages that do not pull from a database',
-        'Ongoing SEO: basic on-page upkeep, Google Business Profile and local search basics',
-        'Visit tracking and a plain-English monthly performance summary (GA4 and Cloudflare)',
+        { text: 'Everything in Essentials' },
+        { text: 'Ongoing content updates on your site' },
+        { text: 'Small functional tweaks beyond content changes (such as layout fixes)' },
+        { text: 'Small visual-only pages that do not pull from a database' },
+        {
+          text: 'Ongoing SEO: basic on-page upkeep, Google Business Profile and local search basics',
+        },
+        {
+          text: 'Visit tracking and a plain-English monthly performance summary (GA4 and Cloudflare)',
+        },
+        { text: 'Weekly Google Business Profile posts/updates', isNew: true },
+        { text: 'Automated Google review-request setup', isNew: true },
+        { text: 'Basic call & form lead tracking', isNew: true },
       ],
       cta: 'Choose Pro',
       recommended: true,
@@ -190,17 +212,23 @@ export class SolutionsComponent {
       price: '$695',
       priceNote: '/ month',
       summary:
-        'Priority partnership: bigger campaigns, light social posts, and help running a few paid ads (you pay ad platforms directly).',
+        'Priority partnership: everything in Pro, plus strategy calls, up to 1 campaign landing page per quarter, light social posts, and help running 1–2 paid ad campaigns (you pay ad spend directly).',
       scope: 'Strategy, campaigns, light social, and ad management',
       responseTime: 'Same business day (Monday–Friday)',
       features: [
-        'Everything in Pro',
-        'Priority same-day response on weekdays',
-        'Monthly strategy call on what to build and say next',
-        'Larger in-plan projects (such as campaign landing pages or conversion updates)',
-        'Light social media: 1–2 image-and-caption posts per week on 1–2 platforms using your photos',
-        'Management of 1–2 active Google or Meta ad campaigns (ad spend billed to you by the platform)',
+        { text: 'Everything in Pro' },
+        { text: 'Priority same-day response on weekdays' },
+        { text: 'Monthly strategy call on what to build and say next' },
+        { text: 'Up to 1 campaign landing page per quarter' },
+        {
+          text: 'Light social media: 1–2 image/caption posts per week on 1–2 platforms, using photos you supply',
+        },
+        {
+          text: 'Management of 1–2 active Google or Meta ad campaigns, up to $2,500/mo in ad spend (ad spend paid by you directly to the platform)',
+        },
       ],
+      scopeGlance:
+        'Landing pages: up to 1 per quarter · Social: 1–2 posts/week, 1–2 platforms, your photos · Ads: 1–2 campaigns, up to $2,500/mo ad spend, paid by you',
       cta: 'Choose Elite',
       accent: 'violet',
     },

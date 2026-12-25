@@ -1,0 +1,35 @@
+<article class="audit-offer" aria-labelledby="audit-offer-heading">
+  <div class="audit-offer__copy">
+    <span class="audit-offer__pill">Optional first step</span>
+    <h2 id="audit-offer-heading" class="mss-h2">Website &amp; Local SEO Audit</h2>
+    <p class="audit-offer__price">
+      <strong>$500</strong> <span class="mss-text-secondary">one-time</span>
+    </p>
+    <p class="mss-body mss-text-secondary">
+      A practical review of your current website&rsquo;s UX, mobile experience, and speed, plus local
+      SEO and Google Business Profile gaps — delivered as a prioritized fix plan.
+    </p>
+    <p class="audit-offer__credit">
+      <i class="pi pi-check" aria-hidden="true"></i>
+      <span><strong>100% credited</strong> toward any Launch, Growth, or Partner website build booked within 30 days.</span>
+    </p>
+    <ul class="audit-offer__checks">
+      @for (item of checks; track item) {
+        <li>
+          <i class="pi pi-check-circle" aria-hidden="true"></i>
+          {{ item }}
+        </li>
+      }
+    </ul>
+  </div>
+  <div class="audit-offer__cta">
+    <a
+      routerLink="/"
+      fragment="contact"
+      [queryParams]="{ interest: 'audit' }"
+      class="p-button p-component p-button-rounded mss-btn-primary"
+    >
+      <span class="p-button-label">Request the $500 audit →</span>
+    </a>
+  </div>
+</article>

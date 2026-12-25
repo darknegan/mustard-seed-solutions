@@ -1,0 +1,45 @@
+<section class="portfolio-teaser mss-section mss-section--base" aria-labelledby="portfolio-teaser-heading">
+  <div class="mss-container">
+    <header class="portfolio-teaser__head">
+      <span class="mss-eyebrow">Portfolio</span>
+      <h2 id="portfolio-teaser-heading" class="mss-display-lg">
+        Real sites, built and <em>cared for</em>
+      </h2>
+      <p class="mss-body-lg mss-text-secondary portfolio-teaser__lede">
+        A few of the websites Mustard Seed Solutions has designed and built.
+      </p>
+    </header>
+
+    <div class="portfolio-teaser__grid">
+      @for (project of projects; track project.id) {
+        <a class="portfolio-teaser__card" routerLink="/portfolio">
+          <app-project-browser-frame
+            [projectName]="project.name"
+            [url]="project.url"
+            [domain]="project.domain"
+            [previewSrc]="project.previewSrc"
+          />
+          <div class="portfolio-teaser__meta">
+            <span class="portfolio-teaser__category">{{ project.category }}</span>
+            <span class="portfolio-teaser__live">
+              <span class="portfolio-teaser__live-dot" aria-hidden="true"></span>
+              Live
+            </span>
+          </div>
+          <h3 class="portfolio-teaser__title">{{ project.name }}</h3>
+          <ul class="portfolio-teaser__tags">
+            @for (tag of project.tags; track tag) {
+              <li>{{ tag }}</li>
+            }
+          </ul>
+        </a>
+      }
+    </div>
+
+    <div class="portfolio-teaser__cta">
+      <a routerLink="/portfolio" class="p-button p-component p-button-rounded mss-btn-primary">
+        <span class="p-button-label">View all portfolio →</span>
+      </a>
+    </div>
+  </div>
+</section>

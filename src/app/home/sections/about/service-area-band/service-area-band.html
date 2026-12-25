@@ -1,0 +1,34 @@
+<section class="service-area mss-section mss-section--surface" aria-labelledby="service-area-heading">
+  <div class="mss-container service-area__inner">
+    <div class="service-area__copy">
+      <span class="mss-eyebrow">Service area</span>
+      <h2 id="service-area-heading" class="mss-display-lg">
+        Based in Northwest Arkansas. Working with clients across the US.
+      </h2>
+      <p class="mss-body-lg mss-text-secondary">
+        Mustard Seed Solutions is a local studio serving small businesses, churches, and nonprofits in
+        Northwest Arkansas — and remote clients anywhere in the US.
+      </p>
+      <div class="service-area__chips">
+        @for (city of cities; track city) {
+          <span
+            class="service-area__chip"
+            [class.service-area__chip--remote]="city === 'Remote US clients welcome'"
+          >
+            <i class="pi pi-map-marker" aria-hidden="true"></i>
+            {{ city }}
+          </span>
+        }
+      </div>
+    </div>
+
+    <div class="service-area__panel" aria-hidden="true">
+      <ul>
+        <li>Fayetteville</li>
+        <li>Bentonville</li>
+        <li>Rogers</li>
+        <li>Springdale</li>
+      </ul>
+    </div>
+  </div>
+</section>

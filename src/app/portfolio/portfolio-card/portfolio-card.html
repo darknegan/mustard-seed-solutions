@@ -25,6 +25,11 @@
 
     <p class="portfolio-card__desc mss-body mss-text-secondary">{{ project().description }}</p>
 
+    <app-portfolio-challenge-block
+      [challenge]="project().challenge"
+      [approach]="project().approach"
+    />
+
     <ul class="portfolio-card__tags">
       @for (tag of project().tags; track tag) {
         <li class="portfolio-card__tag">{{ tag }}</li>

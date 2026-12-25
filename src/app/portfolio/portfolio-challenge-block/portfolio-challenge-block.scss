@@ -1,0 +1,46 @@
+:host {
+  display: block;
+}
+
+.challenge-block {
+  margin: 4px 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--mss-border-subtle);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.challenge-block__col {
+  margin: 0;
+}
+
+.challenge-block dt {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.challenge-block__col:first-child dt {
+  color: var(--mss-sky);
+}
+
+.challenge-block__col:last-child dt {
+  color: var(--mss-orange);
+}
+
+.challenge-block dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--mss-text-secondary);
+}
+
+@media (max-width: 640px) {
+  .challenge-block {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
