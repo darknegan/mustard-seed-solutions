@@ -21,7 +21,7 @@ Reusable, fill-in-the-blank sales and delivery documents for Mustard Seed Soluti
 
 ## Quick links
 
-- Build packages & care plans: [`docs/business-plan.md`](../business-plan.md)
+- Build packages, care plans & **$500 audit** entry offer: [`docs/business-plan.md`](../business-plan.md)
 - Client acquisition phases & weekly workflow: [`docs/go-to-market-plan.md`](../go-to-market-plan.md)
 - Full lifecycle playbook: [`docs/client-procedures.md`](../client-procedures.md)
 - Live add-on pricing (verify before sending): `src/app/home/sections/solutions/solutions.ts`

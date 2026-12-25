@@ -4,6 +4,8 @@ Practical playbook for how Drake wins **Year 1** clients while finishing four ac
 
 **Decisions (23 Dec 2026):** Phase 1 = **warm referrals only** until the four current sites are wrapped; Phase 2 = add **direct outreach** to NWA businesses with outdated sites. **Portfolio:** all four active sites may be featured with permission. **Positioning:** stay **broad** across local small business (primary) and churches/ministries/nonprofits (secondary); remote US welcome.
 
+**Decisions (24 Dec 2026):** Elite **$695/mo** scope caps documented; Pro/Elite solo-friendly local marketing (weekly GBP, review-request setup, call/form tracking); optional **$500 Website & Local SEO Audit** (100% credit toward build within 30 days); formal **care-plan pitch at handoff** + **Day 25–30** review/testimonial trigger—see [`business-plan.md`](./business-plan.md) and [`client-procedures.md`](./client-procedures.md).
+
 ---
 
 ## Capacity & Year 1 targets (planning)
@@ -61,6 +63,8 @@ Complete within **~7–14 days** of go-live (after handoff + final payment per [
 - [ ] **Portfolio asset pack** — desktop + mobile screenshots of home and one key conversion page (form, booking, or contact); store in a single client folder
 - [ ] **Short case-study summary** (internal + optional public) — 3–5 sentences: who they are, what was broken before, what changed (calls/leads/bookings/clarity), package tier **only if client approves naming**
 - [ ] **Live URL + one metric anecdote** — e.g., “forms reach inbox,” “booking flow works on mobile”—avoid inventing traffic stats
+- [ ] **Care-plan pitch** — on handoff call or launch email, present Essentials / Pro / Elite by **scope + response time** ([`client-procedures.md`](./client-procedures.md) handoff section)
+- [ ] **Day 25–30 trigger** — schedule template **§8** (warranty wrap-up + review ask + care re-offer) **before** warranty end; optional **§9** if testimonial not yet received
 - [ ] **Testimonial ask** — email or text using template **§9** in [`templates/client-emails.md`](./templates/client-emails.md); accept Google review, short quote, or decline
 - [ ] **Warm referral ask** — same thread or follow-up: “Who else in NWA might need a clearer site?”
 - [ ] **Publish** — add to agency site portfolio **only after written OK**; link case blurb and CTA to book intro call
@@ -144,8 +148,10 @@ Use one **Google Sheet** or Notion table (no heavy CRM required in Year 1). Sugg
 When conversations turn to price, use **published** language only:
 
 - **Build packages:** Launch **$2,475–$3,925** standard; Growth; Partner — **~3% lower** when client pays **build invoices** via **Stripe ACH** (bank transfer only on discounted invoices)
-- **Care plans:** **Essentials $95** · **Pro $295** · **Elite $695** / month — scope and **response times**, not hourly caps (Pro includes ongoing SEO & monthly performance summary; Elite adds light social and ad campaign management with client-paid ad spend)
+- **Optional audit:** **$500 Website & Local SEO Audit** — speed/mobile/UX, local SEO & GBP gaps, conversion review, prioritized plan; **100% credited** toward Launch/Growth/Partner if build booked within **30 days** of audit delivery (good for prospects comparing cheap template starters)
+- **Care plans:** **Essentials $95** · **Pro $295** · **Elite $695** / month — scope and **response times**, not hourly caps (Pro: ongoing SEO, **weekly GBP updates**, review-request setup, call/form tracking, monthly summary; Elite: same-day, strategy call, **≤1 campaign LP/quarter**, **1–2 ad campaigns** with client spend **≤$2,500/mo**, light social—see business plan)
 - **Payment:** **50%** deposit to schedule, **50%** at go-live; **30-day** post-launch bug-fix warranty on builds
+- **Handoff:** Formal **care-plan pitch** at launch; **Day 25–30** email for warranty wrap-up, **Google review**, and care enrollment ([`client-procedures.md`](./client-procedures.md) Stage 8–9)
 
 Email snippets: [`templates/client-emails.md`](./templates/client-emails.md).
 

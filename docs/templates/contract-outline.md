@@ -1,6 +1,8 @@
 # Master services agreement — business terms outline
 
 > **Legal review required:** [TBD — have a local Arkansas attorney review and turn this outline into your final master services agreement before your first signed contract. This is a plain-English business terms outline, not legal advice.]
+>
+> **Required before first SMB client contract:** Section **8 (Cancellation & kill fee)** and Section **9 (Limitation of liability)** are **`[TBD]`** placeholders—**do not sign** with a paying small-business client until an Arkansas attorney has drafted final **kill fee**, refund, pause, and **liability cap** language.
 
 Use this outline with the signed [`proposal-template.md`](./proposal-template.md) (or attached PDF). Replace `[placeholders]` before legal review.
 
@@ -42,6 +44,13 @@ All project fees are invoiced through **Stripe**. Client pays each Stripe invoic
 **Taxes:** [TBD — attorney to draft]
 
 Care plans, if any, are billed **month-to-month** via Stripe recurring billing per a separate care agreement or order form.
+
+**Optional audit (if purchased):** **$500 Website & Local SEO Audit** delivered as a written summary or walkthrough; **100% credit** toward a Launch, Growth, or Partner build in the Proposal if Client books that build within **30 calendar days** of audit delivery (credit applied to build invoices per Proposal).
+
+**Care plan scope (if enrolled)** — described by **deliverables and response times**, not hours:
+
+- **Pro ($295/mo):** Includes Pro scope in the Proposal / care order form: ongoing content and small site tweaks, ongoing SEO, **weekly Google Business Profile posts or updates**, **automated review-request setup**, **basic call and form lead tracking**, and a **monthly performance summary**; **24-hour business-day** response.
+- **Elite ($695/mo):** Everything in Pro, plus **same-day** priority response (Mon–Fri), **monthly strategy call**, up to **1 campaign landing page per quarter**, management of **1–2 active Google or Meta ad campaigns** while Client’s **ad spend paid directly to those platforms** does not exceed **$2,500/month**, and **1–2 image/caption social posts per week** on **1–2 platforms** using Client-supplied images (excludes daily social inbox/community management and heavy custom video production).
 
 ---
 
@@ -115,13 +124,15 @@ After the warranty window, Client may enroll in a **month-to-month care plan** o
 
 ## 8. Cancellation & kill fee
 
-[TBD — attorney to draft: termination by either party, refund policy on deposit, work completed to date, and kill fee if Client cancels mid-project.]
+**`[TBD — REQUIRED ATTORNEY REVIEW BEFORE FIRST SMB CLIENT SIGNATURE]`**  
+Attorney to draft: termination by either party, refund policy on deposit, work completed to date, and **kill fee** if Client cancels mid-project. **Do not use this outline as a signed contract** until this section is complete.
 
 ---
 
 ## 9. Limitation of liability & governing law
 
-[TBD — Arkansas governing law, venue, limitation of liability cap, disclaimer of consequential damages — attorney to draft.]
+**`[TBD — REQUIRED ATTORNEY REVIEW BEFORE FIRST SMB CLIENT SIGNATURE]`**  
+Arkansas governing law, venue, **limitation of liability cap**, disclaimer of consequential damages — attorney to draft. **Do not use this outline as a signed contract** until this section is complete.
 
 ---
 

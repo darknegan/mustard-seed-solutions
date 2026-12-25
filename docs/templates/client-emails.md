@@ -18,6 +18,8 @@ I offer a **free 20-minute intro call** to see if we’re a good fit and which p
 
 If none of those times work, reply with a couple windows and we’ll find something.
 
+If you’re comparing a **custom build** to a **cheaper template** and want a clear picture first, I also offer a **$500 Website & Local SEO Audit** (speed, mobile, local visibility, conversion review + prioritized plan). **100% of that fee credits** toward **Launch, Growth, or Partner** if you book the build within **30 days** of the audit.
+
 Talk soon,  
 Drake · Mustard Seed Solutions
 
@@ -211,6 +213,8 @@ Hi [First name],
 
 **Final payment:** **50%** balance due at go-live — Stripe invoice: [link]. **[ACH choice: $[3% ACH discount amount] with bank transfer only — your 3% ACH discount is applied.] [Card choice: $[Standard amount] — standard price with card payment.]** Once paid, you’re all set on ownership and files.
 
+**Optional ongoing support:** Most owners pick **Essentials ($95)**, **Pro ($295)**—content updates, weekly Google Business Profile posts, review-request workflow, call/form tracking, monthly summary—or **Elite ($695)** for same-day help, a strategy call, quarterly campaign pages, managed ads (you pay Google/Meta directly, up to $2,500/mo spend), and light social. All **month-to-month**; you keep every login. Reply if you want details before warranty ends.
+
 If anything feels broken from launch, reply here—warranty covers implementation bugs.
 
 Congratulations on shipping,  
@@ -231,8 +235,8 @@ Your **30-day warranty** ends **[End date]**. I’ll close out any remaining **b
 | Plan | / month | Best for |
 | --- | ---: | --- |
 | **Essentials** | **$95** | Hosting, security, backups, updates — 2-business-day response |
-| **Pro** | **$295** | Content updates, layout tweaks, small visual pages, ongoing SEO & monthly performance summary — 24-hr business-day response |
-| **Elite** | **$695** | Same-day response (Mon–Fri), strategy call, campaign pages, light social, help with 1–2 paid ad campaigns (you pay the ad platforms) |
+| **Pro** | **$295** | Content updates, layout tweaks, small visual pages, ongoing SEO, **weekly GBP posts**, **review-request setup**, **call/form tracking**, monthly performance summary — 24-hr business-day response |
+| **Elite** | **$695** | Same-day (Mon–Fri), strategy call, **≤1 campaign landing page/quarter**, **1–2 ad campaigns** (your spend to Google/Meta, up to **$2,500/mo**), **1–2 social posts/week** on 1–2 platforms (your photos; not daily inbox or heavy video) |
 
 All plans are **month-to-month**; you own every file, account, and login. Reply if you’d like to enroll or hop on a quick call.
 
@@ -296,7 +300,7 @@ I’m Drake with **Mustard Seed Solutions**, a small freelance studio here in **
 
 Not trying to pile on—I work with local owners who want something **clearer and easier for customers** to call, request a quote, or book—without a giant agency process.
 
-If it’s useful, I’d be glad to do a **free 20-minute intro call** to see whether a **Launch** or **Growth** package fits (or whether you’re fine as-is). **No pitch deck**—just honest fit.
+Not ready for a full build? I offer a **$500 Website & Local SEO Audit** (speed, mobile, local SEO/GBP, conversions + prioritized plan)—**100% credits** toward **Launch, Growth, or Partner** if you book within **30 days**. Or a **free 20-minute intro call** to see whether a package fits (or whether you’re fine as-is). **No pitch deck**—just honest fit.
 
 Worth a short call, or should I leave you alone?
 
