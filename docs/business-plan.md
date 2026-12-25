@@ -95,6 +95,9 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
   - Small functional tweaks beyond content changes (such as layout fixes)
   - Small visual-only pages (not data-based)
   - **Ongoing SEO & analytics:** basic on-page SEO upkeep, Google Business Profile / local search basics, GA4 and Cloudflare analytics with a **monthly performance summary**
+  - **Weekly Google Business Profile (GBP) posts or updates** (offers, hours, photos, seasonal notes—client-approved)
+  - **Automated Google review-request setup** (simple link, QR, or lightweight workflow so customers can leave reviews)
+  - **Basic call and form lead tracking** paired with GA4 / Cloudflare analytics (so monthly summaries reflect calls and form submissions, not vanity metrics)
 - **24-hour business-day** response time
 
 ### Elite — $695/month
@@ -102,8 +105,19 @@ The studio **continues to serve** churches, ministries, nonprofits, and similar 
 - Everything in Pro, plus:
   - **Priority same-day** response (Monday–Friday)
   - **Monthly strategy call**
-  - Larger in-plan projects (such as campaign landing pages or conversion updates) without separate one-off invoices
-  - **Advertising / marketing & light social media management:** light social (1–2 image/caption posts per week on 1–2 platforms using client-supplied photos; no heavy video or daily inbox management); management of **1–2 active Google or Meta ad campaigns** with **ad spend paid directly by the client**
+  - Larger in-plan conversion updates without separate one-off invoices (within scope caps below)
+  - **Campaign landing pages:** up to **1 campaign landing page per quarter** (in-plan; extra pages quoted separately)
+  - **Advertising:** management of **1–2 active Google or Meta ad campaigns** when the client’s **ad spend paid directly to Google or Meta** is up to **$2,500/month** (studio does not advance ad spend)
+  - **Light social:** **1–2 image/caption posts per week** on **1–2 platforms**, using **client-supplied photos** (no heavy custom video production; no daily social inbox or community management)
+
+### Deliberately out of scope (solo capacity — not offered yet)
+
+To protect delivery quality on a solo studio, Mustard Seed Solutions is **not** offering (unless quoted as a separate custom project):
+
+- Daily social **inbox** or **community management**
+- Heavy **custom video production** for social or ads
+- Proprietary **CRM / SMS blast platforms** bundled into care
+- **Multi-location enterprise SEO** or large franchise site programs
 
 ### Internal planning guardrails (not published on the website)
 
@@ -121,6 +135,17 @@ Lead capture, booking/scheduling, custom intake forms, and payment/giving links 
 - Sell outcomes (calls, forms, bookings), not just pages/features.
 - Keep scope clear with revision limits and explicit boundaries.
 - Offer smaller scoped entry points instead of discounting.
+
+### Optional paid entry offer — Website & Local SEO Audit ($500)
+
+For Northwest Arkansas prospects comparing **cheap template starters** against a **custom build**, offer an optional **$500 Website & Local SEO Audit** (not required for every lead):
+
+- Practical review of **site speed, mobile usability, and UX friction**
+- **Local SEO and Google Business Profile** gaps (visibility, consistency, trust signals)
+- **Conversion leaks** (CTAs, forms, booking paths, phone prominence)
+- **Prioritized action plan** (quick wins vs. longer fixes)
+
+**Credit:** **100%** of the audit fee applies toward a **Launch, Growth, or Partner** website build if the client books that build within **30 days** of the audit delivery date. Position as a low-risk stepping stone—not a substitute for paid discovery on large Partner scope.
 
 ## Client acquisition & go-to-market
 

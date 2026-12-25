@@ -25,6 +25,8 @@ Use the intro call to qualify fit and set honest expectations—**no charge** fo
 4. **NWA local** vs. **remote US** workflow (async updates, asset delivery, milestone calls).
 5. Decision process and budget range; recommend proposal vs. paid discovery as the next step.
 
+**Optional entry offer:** When the prospect is comparing **low-cost local template sites** to a custom build and wants proof before committing, offer the **$500 Website & Local SEO Audit** ([`business-plan.md`](./business-plan.md))—practical speed/mobile/UX, local SEO/GBP gaps, conversion review, and prioritized plan. **100% credited** toward Launch, Growth, or Partner if they book the build within **30 days** of audit delivery. Send a simple Stripe invoice; deliver findings as a short written summary or Loom.
+
 Aligned with the business plan discovery framework: clarify goals, pain points, outcomes, budget/decision process, then package + next step.
 
 ### Paid discovery (larger custom builds)
@@ -62,7 +64,7 @@ Keep sales lightweight:
 | --- | --- |
 | **Outcomes / goals** | Calls, forms, bookings, and how success will be judged—not a page laundry list. |
 | **Package tier** | See build table below; fixed price or narrow range within approved bands. |
-| **Optional add-ons** | Only if relevant (e.g., **Copywriting sprint**, **Local photo day**, **Online store add-on**, **Welcome email series**—priced clearly on the live site). |
+| **Optional add-ons** | Only if relevant (e.g., **Copywriting sprint**, **Local photo day**, **Online store add-on**, **Welcome email series**—priced clearly on the live site). Optional **$500 Website & Local SEO Audit** when prospect needs a low-risk step before a build (**100% credit** toward Launch/Growth/Partner within **30 days**). |
 | **What’s included** | Match tier deliverables in [`business-plan.md`](./business-plan.md) (pages, SEO level, integrations, revision rounds). |
 | **What’s not included** | Custom features outside tier, unlimited revisions, ongoing content entry after launch (unless on a care plan), third-party subscription fees, etc. |
 | **Payment schedule** | Standard **50% deposit** to schedule, **50% at go-live**; optional **40/40/20** on larger builds (especially Partner). **Quoted build prices are the standard amount for card payment**; clients who pay build invoices via **Stripe ACH bank transfer receive a 3% discount** (see Stage 7). |
@@ -222,8 +224,8 @@ Bill automatically via **Stripe recurring billing**:
 | Tier | Price | Scope (client-facing) | Response |
 | --- | ---: | --- | --- |
 | **Essentials** | $95/mo | Shared baseline only | 2 business days |
-| **Pro** | $295/mo | Essentials + content updates, small tweaks & visual pages + ongoing SEO & analytics (monthly performance summary) | 24 hr (business days) |
-| **Elite** | $695/mo | Pro + same-day priority, strategy call, larger in-plan projects, light social, 1–2 managed ad campaigns (client-paid ad spend) | Same business day (Mon–Fri) |
+| **Pro** | $295/mo | Essentials + content updates, small tweaks & visual pages + ongoing SEO & analytics (monthly performance summary); **weekly GBP posts/updates**; **automated review-request setup**; **basic call & form lead tracking** | 24 hr (business days) |
+| **Elite** | $695/mo | Pro + same-day priority, strategy call; **≤1 campaign landing page/quarter**; **1–2 active Google/Meta ad campaigns** (client ad spend **≤$2,500/mo** to platforms); **1–2 image/caption social posts/week** on 1–2 platforms (client photos; no daily inbox or heavy video) | Same business day (Mon–Fri) |
 
 **Every tier includes:** hosting and HTTPS, scheduled backups, malware scanning, downtime alerts, and software updates. Care plans are **month-to-month**. Standard monthly price via **ACH or card** — **no ACH discount** on care. **100% client ownership** of files, accounts, and logins.
 
@@ -267,6 +269,16 @@ Deliver:
 3. **Credentials / accounts / files**—confirm **100% client ownership** (hosting, domain, Cloudflare, CMS, analytics).
 4. **Warranty letter** with **written start and end dates** for the **30-day post-launch bug-fix warranty**—clarify **bugs from implementation** vs. **new features, redesign, or content changes** (latter: care plan or new scope).
 
+### Care-plan pitch at launch / handoff (formal)
+
+During the **launch / pre-launch handoff call** (or the launch handoff email if async), walk through care plans using **scope and response times only**—not hourly rates:
+
+1. **Essentials** if they only need hosting, security, backups, and updates.
+2. **Pro** if they want ongoing content, **weekly GBP updates**, **review-request workflow**, **call/form tracking**, and a **monthly performance summary**.
+3. **Elite** if they need same-day response, a **monthly strategy call**, **quarterly campaign landing pages**, **managed ads** (client-paid spend up to **$2,500/mo**), and **light social**.
+
+Record interest on the proposal checkbox or a one-line CRM note. Email follow-up: [`templates/client-emails.md`](./templates/client-emails.md) §7–8.
+
 ---
 
 ## Stage 9 — Post-Launch Follow-Up, Care Plan & Referrals
@@ -276,11 +288,14 @@ Deliver:
 - Confirm **forms/leads/bookings** are working in production.
 - Answer quick how-to questions within reasonable scope (warranty bugs vs. training—set boundaries kindly).
 
-### Day 25–30 warranty wrap-up
+### Day 25–30 warranty wrap-up (review + testimonial trigger)
+
+**Timing:** Send **before** the **30-day warranty end date** (template §8)—while fixes are still top-of-mind and **right before** the warranty window closes.
 
 - Resolve remaining **warranty-eligible bugs**.
-- Transition to a **monthly care plan** if agreed (**Essentials** $95, **Pro** $295, **Elite** $695—month-to-month).
-- Ask for a **Google review / testimonial** and **referrals** while the launch is still fresh.
+- **Google review + testimonial ask** (primary CTA in this email)—link to review URL if available; accept short quote or decline.
+- Re-offer **monthly care plan** enrollment (**Essentials** $95, **Pro** $295, **Elite** $695—month-to-month) if not already on a plan.
+- Mention **referrals** in the same thread when appropriate ([`templates/client-emails.md`](./templates/client-emails.md) §9).
 
 ### Day 60–90 touchpoint (no care plan)
 

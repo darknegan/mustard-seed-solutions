@@ -169,6 +169,18 @@ Ramp timing: new plans start at the **beginning of the stated month**; quarterly
 
 Treat **~17 hrs/month** as the steady-state **internal** delivery budget at five plans (not client-facing hour caps).
 
+### Three-month actual-hours checkpoint (Pro & Elite)
+
+After any client has been on **Pro** or **Elite** for **three full billing months**, log **actual hands-on hours per month** (build + care combined for that client) against internal planning targets (~**3.9** / ~**9.3**).
+
+| Checkpoint | Action |
+| --- | --- |
+| **Month 3** (per Pro/Elite plan) | Record actual avg hrs/mo in the pipeline sheet or care log |
+| **Compare** | Actual vs. ~3.9 (Pro) or ~9.3 (Elite); note scope creep (GBP, ads, social, landing pages) |
+| **Decision gate** | Use aggregated data from **multiple** active Pro/Elite plans before any **future repricing** or scope tightening—no single-client repricing |
+
+This checkpoint validates whether Dec 2026 care scope (GBP weekly posts, review-request setup, Elite caps) still fits the solo **15–16 billable hrs/week** model. **Do not** change published **$295 / $695** prices until several checkpoints agree.
+
 ---
 
 ## 5. Build pipeline & conversion notes

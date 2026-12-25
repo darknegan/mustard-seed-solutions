@@ -51,6 +51,14 @@ Add only if they help this project (priced as on the live site):
 **Add-ons selected:** [List or “None”]  
 **Revised total (package + add-ons):** $[Amount]
 
+### Optional stepping-stone — Website & Local SEO Audit
+
+☐ **$500 Website & Local SEO Audit** (standalone; not required for every project)
+
+Practical review of site **speed, mobile usability, and UX**; **local SEO and Google Business Profile** gaps; **conversion leaks**; and a **prioritized action plan**. Best when you want a clear picture before committing to a full build—especially if you are comparing a custom site to a cheaper template offer.
+
+**Credit:** If you book **Launch, Growth, or Partner** within **30 days** of audit delivery, **100% of the $500 audit fee** applies as credit toward that build invoice.
+
 ---
 
 ## What’s included
@@ -149,8 +157,8 @@ You own **100%** of deliverables: files, accounts, and logins. Domain, DNS, host
 | Tier | Monthly | What’s included | Response |
 | --- | ---: | --- | --- |
 | **Essentials** | **$95** | Shared baseline (hosting, HTTPS, backups, malware scanning, downtime alerts, software updates) | **2 business days** |
-| **Pro** | **$295** | Everything in Essentials, plus ongoing content updates, small functional tweaks (e.g. layout fixes), small visual-only pages, ongoing SEO (on-page + Google Business Profile / local basics), and a monthly performance summary | **24-hour business days** |
-| **Elite** | **$695** | Everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, larger in-plan projects (e.g. campaign landing pages), light social posts (1–2/week on 1–2 platforms with your photos), and management of 1–2 Google or Meta ad campaigns (**you pay ad platforms directly**) | **Same business day** (Mon–Fri) |
+| **Pro** | **$295** | Everything in Essentials, plus ongoing content updates, small functional tweaks (e.g. layout fixes), small visual-only pages, ongoing SEO and local basics, **weekly Google Business Profile posts or updates**, **automated review-request setup** (link/QR/workflow), **basic call and form lead tracking**, and a **monthly performance summary** | **24-hour business days** |
+| **Elite** | **$695** | Everything in Pro, plus priority **same-day** response (Mon–Fri), **monthly strategy call**, up to **1 campaign landing page per quarter**, management of **1–2 active Google or Meta ad campaigns** when your **ad spend paid directly to those platforms** is up to **$2,500/month**, and **1–2 image/caption social posts per week** on **1–2 platforms** using **your photos** (not daily inbox management or heavy custom video) | **Same business day** (Mon–Fri) |
 
 Scoped updates outside your plan tier can be quoted in writing before work starts (fixed fee). Booking tools, custom intake, and payment flows are scoped in your **build** or as a **one-time project** unless already covered by your tier.
 
