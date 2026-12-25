@@ -1,0 +1,34 @@
+<section class="solutions-faq" aria-labelledby="solutions-faq-heading">
+  <header class="solutions-faq__head">
+    <span class="mss-eyebrow">FAQ</span>
+    <h2 id="solutions-faq-heading" class="mss-h2">Common questions</h2>
+  </header>
+
+  <div class="solutions-faq__list">
+    @for (item of items; track item.id) {
+      <article class="solutions-faq__item">
+        <button
+          type="button"
+          class="solutions-faq__question"
+          [id]="'faq-btn-' + item.id"
+          [attr.aria-expanded]="isOpen(item.id)"
+          [attr.aria-controls]="'faq-panel-' + item.id"
+          (click)="toggle(item.id)"
+        >
+          <span>{{ item.question }}</span>
+          <i class="pi" [class.pi-chevron-up]="isOpen(item.id)" [class.pi-chevron-down]="!isOpen(item.id)" aria-hidden="true"></i>
+        </button>
+        @if (isOpen(item.id)) {
+          <div
+            [id]="'faq-panel-' + item.id"
+            class="solutions-faq__answer mss-body mss-text-secondary"
+            role="region"
+            [attr.aria-labelledby]="'faq-btn-' + item.id"
+          >
+            {{ item.answer }}
+          </div>
+        }
+      </article>
+    }
+  </div>
+</section>

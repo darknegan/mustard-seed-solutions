@@ -20,7 +20,11 @@
         stay confident with a <strong>care plan</strong> that keeps everything updated, fast, and
         secure.
       </p>
+    </header>
 
+    <app-audit-offer-card />
+
+    <div class="solutions__toggle-wrap">
       <div class="solutions__toggle" role="tablist" aria-label="Solution type">
         <button
           type="button"
@@ -48,7 +52,7 @@
         </button>
         <span class="solutions__toggle-pill" [class.is-right]="!isBuild()" aria-hidden="true"></span>
       </div>
-    </header>
+    </div>
 
     @if (isBuild()) {
       <div class="solutions__grid" role="tabpanel" aria-label="Build packages">
@@ -72,7 +76,12 @@
             </div>
 
             <div class="tier__price-row">
+              <span class="tier__price-label">Standard (card)</span>
               <span class="tier__price">{{ pkg.price }}</span>
+              <p class="tier__ach-line mss-body-sm mss-text-secondary">
+                or <strong class="tier__ach-amount">{{ pkg.achPrice }}</strong> with the
+                <strong>3% ACH bank-transfer discount</strong>
+              </p>
               <span class="tier__price-note">{{ pkg.priceNote }}</span>
             </div>
 
@@ -133,6 +142,7 @@
 
       <p class="solutions__ach-note mss-body-sm mss-text-secondary">
         Save <strong>3%</strong> on build invoices when paying by <strong>ACH bank transfer</strong>.
+        Care plans are billed at the listed monthly price by bank transfer or card.
       </p>
 
       <div class="solutions__tech" aria-label="Included with every build">
@@ -222,16 +232,27 @@
             <div class="tier__deliverables">
               <div class="tier__deliverables-title">What&rsquo;s covered</div>
               <ul class="tier__feature-list">
-                @for (feature of plan.features; track feature) {
+                @for (feature of plan.features; track feature.text) {
                   <li class="tier__feature">
                     <span class="tier__feature-check" aria-hidden="true">
                       <i class="pi pi-check"></i>
                     </span>
-                    <span>{{ feature }}</span>
+                    <span>
+                      {{ feature.text }}
+                      @if (feature.isNew) {
+                        <span class="tier__new-pill">New</span>
+                      }
+                    </span>
                   </li>
                 }
               </ul>
             </div>
+
+            @if (plan.scopeGlance) {
+              <div class="tier__scope-glance mss-body-sm mss-text-muted">
+                {{ plan.scopeGlance }}
+              </div>
+            }
 
             <div class="tier__cta">
               <a
@@ -282,14 +303,16 @@
           <div>
             <div class="reassure__title">Strategy on your tier</div>
             <p class="reassure__text">
-              <strong>Pro</strong> includes ongoing search and analytics upkeep plus a monthly performance summary.
-              <strong>Elite</strong> adds strategy calls, campaign pages, light social posts, and help with paid ads.
+              <strong>Pro</strong> includes ongoing search and analytics upkeep, weekly Google Business Profile updates, and a monthly performance summary.
+              <strong>Elite</strong> adds strategy calls, up to 1 campaign landing page per quarter, light social posts, and help with paid ads (ad spend paid by you).
               Booking tools, forms, and heavier upfront builds are scoped in your website project or quoted one-time.
             </p>
           </div>
         </div>
       </div>
     }
+
+    <app-solutions-faq />
 
     <p class="solutions__note mss-body-sm mss-text-muted">
       Clear pricing · 50% deposit to reserve your start date · rest when the site goes live. Payment

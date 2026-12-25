@@ -25,6 +25,7 @@ import {
 } from '../shared/password-reset.js';
 import { routeStaticAndSpa } from './spa-assets.js';
 import { serveSitemapRequest } from './sitemap-response.js';
+import { handleContactPost } from './contact.js';
 import { routeTodos } from './todos.js';
 
 export interface Env {
@@ -619,6 +620,10 @@ export default {
 
     if (url.pathname.startsWith('/api/auth')) {
       return handleAuth(request, env);
+    }
+
+    if (url.pathname === '/api/contact') {
+      return handleContactPost(request, env, json);
     }
 
     if (url.pathname === '/api/client/mock-planning-brief' && request.method === 'POST') {

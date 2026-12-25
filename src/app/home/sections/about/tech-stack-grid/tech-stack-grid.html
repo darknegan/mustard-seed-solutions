@@ -1,0 +1,30 @@
+<section class="tech-stack mss-section mss-section--base" aria-labelledby="tech-stack-heading">
+  <div class="mss-container">
+    <header class="tech-stack__head">
+      <span class="mss-eyebrow">Tech stack &amp; tools</span>
+      <h2 id="tech-stack-heading" class="mss-display-lg">Modern tools, chosen to fit the project.</h2>
+      <p class="mss-body-lg mss-text-secondary tech-stack__lede">
+        The frameworks, hosting, and services behind the sites in the portfolio.
+      </p>
+    </header>
+
+    <div class="tech-stack__grid">
+      @for (group of groups; track group.id) {
+        <article class="tech-stack__card" [attr.data-accent]="group.accent">
+          <div class="tech-stack__icon" aria-hidden="true">
+            <i [class]="group.icon"></i>
+          </div>
+          <h3 class="mss-h4">{{ group.title }}</h3>
+          <ul class="tech-stack__tools">
+            @for (tool of group.tools; track tool) {
+              <li>
+                <i class="pi pi-check" aria-hidden="true"></i>
+                {{ tool }}
+              </li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
+</section>

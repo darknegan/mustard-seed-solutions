@@ -1,0 +1,158 @@
+<section id="contact" class="consult mss-section" aria-labelledby="consult-heading">
+  <div class="mss-container">
+    <div class="consult__card">
+      <div class="consult__grid">
+        <div class="consult__intro">
+          <span class="mss-eyebrow consult__eyebrow">Ready when you are</span>
+          <h2 id="consult-heading" class="mss-display-lg consult__heading">
+            Let&rsquo;s build something that <em>earns trust</em> from the first click.
+          </h2>
+          <p class="mss-body-lg mss-text-secondary consult__lede">
+            Free 20-minute conversation. No sales tricks, no pressure — just a clear next step for
+            your business, church, nonprofit, or team. If you already have a site, I&rsquo;ll give
+            you straight, honest feedback.
+          </p>
+
+          <aside class="consult__fallback" aria-label="Prefer email">
+            <div class="consult__fallback-label">Prefer email?</div>
+            <a class="consult__fallback-link" href="mailto:drake@mustard-seed-solutions.com"
+              >drake@mustard-seed-solutions.com</a
+            >
+            <p class="consult__fallback-note mss-body-sm mss-text-muted">
+              <i class="pi pi-clock" aria-hidden="true"></i>
+              Usually responds within 1 business day.
+            </p>
+          </aside>
+        </div>
+
+        @if (submitted()) {
+          <div class="consult__success" role="status" aria-live="polite">
+            <div class="consult__success-icon" aria-hidden="true">
+              <i class="pi pi-check-circle"></i>
+            </div>
+            <h3 class="mss-h3">Thanks — your request is in.</h3>
+            <p class="mss-body mss-text-secondary">
+              I&rsquo;ll reply within 1 business day, usually sooner.
+            </p>
+          </div>
+        } @else {
+          <form class="consult__form" [formGroup]="form" (ngSubmit)="submitForm()" novalidate>
+            <div class="consult__honeypot" aria-hidden="true">
+              <label for="contact-company-website">Company website</label>
+              <input id="contact-company-website" type="text" formControlName="companyWebsite" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="consult__field-row">
+              <div class="consult__field">
+                <label for="contact-name">Name</label>
+                <input
+                  id="contact-name"
+                  type="text"
+                  formControlName="name"
+                  autocomplete="name"
+                  placeholder="Your name"
+                  [attr.aria-invalid]="isInvalid('name')"
+                  [attr.aria-describedby]="isInvalid('name') ? 'contact-name-error' : null"
+                />
+                @if (isInvalid('name')) {
+                  <p id="contact-name-error" class="consult__error" role="alert">
+                    <i class="pi pi-exclamation-circle" aria-hidden="true"></i>
+                    {{ errorFor('name') }}
+                  </p>
+                }
+              </div>
+
+              <div class="consult__field">
+                <label for="contact-email">Email</label>
+                <input
+                  id="contact-email"
+                  type="email"
+                  formControlName="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  [attr.aria-invalid]="isInvalid('email')"
+                  [attr.aria-describedby]="isInvalid('email') ? 'contact-email-error' : null"
+                />
+                @if (isInvalid('email')) {
+                  <p id="contact-email-error" class="consult__error" role="alert">
+                    <i class="pi pi-exclamation-circle" aria-hidden="true"></i>
+                    {{ errorFor('email') }}
+                  </p>
+                }
+              </div>
+            </div>
+
+            <div class="consult__field">
+              <label for="contact-business">Business / Organization</label>
+              <input
+                id="contact-business"
+                type="text"
+                formControlName="business"
+                autocomplete="organization"
+                placeholder="Business, church, or organization"
+              />
+            </div>
+
+            <fieldset class="consult__field consult__interest">
+              <legend>Interest</legend>
+              <div class="consult__interest-pills">
+                @for (option of interestOptions; track option.id) {
+                  <label class="consult__pill">
+                    <input type="radio" formControlName="interest" [value]="option.id" />
+                    <span>{{ option.label }}</span>
+                  </label>
+                }
+              </div>
+            </fieldset>
+
+            <div class="consult__field">
+              <label for="contact-summary">Project Summary</label>
+              <textarea
+                id="contact-summary"
+                formControlName="summary"
+                rows="5"
+                placeholder="What are you hoping to build or improve?"
+                [attr.aria-invalid]="isInvalid('summary')"
+                [attr.aria-describedby]="isInvalid('summary') ? 'contact-summary-error' : null"
+              ></textarea>
+              @if (isInvalid('summary')) {
+                <p id="contact-summary-error" class="consult__error" role="alert">
+                  <i class="pi pi-exclamation-circle" aria-hidden="true"></i>
+                  {{ errorFor('summary') }}
+                </p>
+              }
+            </div>
+
+            @if (submitError()) {
+              <p class="consult__banner-error" role="alert">{{ submitError() }}</p>
+            }
+
+            <p class="consult__summary-error" role="alert" aria-live="assertive">
+              @if (form.invalid && form.touched) {
+                <span class="sr-only">Please fix the fields marked below.</span>
+              }
+            </p>
+
+            <button
+              type="submit"
+              class="p-button p-component p-button-lg p-button-rounded mss-btn-primary consult__submit"
+              [disabled]="submitting()"
+            >
+              @if (submitting()) {
+                <span class="p-button-icon p-button-icon-left pi pi-spinner pi-spin" aria-hidden="true"></span>
+                <span class="p-button-label">Sending…</span>
+              } @else {
+                <span class="p-button-icon p-button-icon-left pi pi-send" aria-hidden="true"></span>
+                <span class="p-button-label">Send my request</span>
+              }
+            </button>
+
+            <p class="consult__privacy mss-body-sm mss-text-muted">
+              Your details are only used to reply to you.
+            </p>
+          </form>
+        }
+      </div>
+    </div>
+  </div>
+</section>

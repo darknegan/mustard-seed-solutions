@@ -1,0 +1,104 @@
+:host {
+  display: block;
+}
+
+.pricing-teaser__head {
+  max-width: 720px;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.pricing-teaser__lede {
+  margin: 0;
+}
+
+.pricing-teaser__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pricing-teaser__card {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  padding: 28px;
+  border-radius: var(--mss-radius-xl);
+  border: 1px solid var(--mss-border-subtle);
+  background: var(--mss-bg-card);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pricing-teaser__card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 28px 60px color-mix(in oklab, var(--mss-bg-base) 65%, transparent);
+}
+
+.pricing-teaser__pill {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: var(--mss-radius-pill);
+  background: color-mix(in oklab, var(--mss-violet) 18%, var(--mss-bg-elevated));
+  border: 1px solid color-mix(in oklab, var(--mss-violet) 40%, var(--mss-border-subtle));
+}
+
+.pricing-teaser__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--mss-bg-elevated);
+  border: 1px solid var(--mss-border-subtle);
+}
+
+.pricing-teaser__card[data-accent='sky'] .pricing-teaser__icon {
+  color: var(--mss-sky);
+}
+
+.pricing-teaser__card[data-accent='orange'] .pricing-teaser__icon {
+  color: var(--mss-orange);
+}
+
+.pricing-teaser__card[data-accent='violet'] .pricing-teaser__icon {
+  color: var(--mss-violet);
+}
+
+.pricing-teaser__title {
+  margin: 0;
+}
+
+.pricing-teaser__price {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.pricing-teaser__summary {
+  margin: 0;
+}
+
+.pricing-teaser__cta {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .pricing-teaser__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-teaser__card {
+    padding: 20px;
+  }
+}
