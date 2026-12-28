@@ -37,7 +37,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 - Software & security updates
 - 2-business-day response time
 
-**Best for:** Businesses or organizations that rarely need edits and want reliable upkeep.
+**Best for:** Small businesses that rarely need edits and want reliable upkeep.
 
 ---
 
@@ -45,7 +45,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 *Keep your site fresh & growing locally*
 
 **Everything in Essentials, plus:**
-- Ongoing content updates (text, photos, events, sermons, blog posts)
+- Ongoing content updates (text, photos, promos, events, blog posts)
 - Small functional & layout tweaks, plus small visual-only (non-data) pages
 - Ongoing local SEO upkeep (on-page basics & local search hygiene)
 - Weekly Google Business Profile (GBP) posts & updates
@@ -53,7 +53,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 - GA4 / Cloudflare analytics, basic call & form lead tracking, and a monthly performance summary
 - 24-hour business-day response time
 
-**Best for:** Local small businesses and organizations that want an active website driving local search visibility and reviews.
+**Best for:** Local small businesses that want an active website driving local search visibility and reviews.
 
 ---
 
@@ -82,7 +82,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 | Managed hosting, HTTPS security, scheduled backups & software updates | ✓ | ✓ | ✓ |
 | Malware scanning & uptime/downtime alerts | ✓ | ✓ | ✓ |
 | Support response time | 2 business days | 24 hrs (business days) | Same-day (Mon–Fri) |
-| Ongoing content updates (text, photos, events, sermons, blog posts) | — | ✓ | ✓ |
+| Ongoing content updates (text, photos, promos, events, blog posts) | — | ✓ | ✓ |
 | Small functional & layout tweaks + visual-only (non-data) pages | — | ✓ | ✓ |
 | Ongoing local SEO upkeep & weekly Google Business Profile (GBP) posts | — | ✓ | ✓ |
 | Automated Google review-request setup | — | ✓ | ✓ |
@@ -101,7 +101,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 To keep monthly care simple and predictable, the items below are outside monthly plan scope. Whenever you need one of these, we provide a clear, written fixed-price quote before any work starts (or you pay the provider directly):
 
 - **Ad spend (paid directly by client):** Google Ads and Meta Ads budgets are paid directly by you to Google or Meta (never marked up or bundled into the monthly fee).
-- **New custom builds & major features:** Full website redesigns, e-commerce/online stores, custom booking or scheduling systems, payment/giving portals, member/database web apps, copywriting sprints, or local photo days.
+- **New custom builds & major features:** Full website redesigns, e-commerce/online stores, custom booking or scheduling systems, payment portals, member/database web apps, copywriting sprints, or local photo days.
 - **Out-of-scope marketing services:** Heavy custom video shoots/production, daily social inbox/DM/comment management, proprietary CRM/SMS software platforms, and multi-location enterprise SEO.
 - **Client-owned third-party subscriptions:** Domain renewals, paid email accounts (e.g., Microsoft 365 / Google Workspace), or paid third-party tools.
 
@@ -109,7 +109,7 @@ To keep monthly care simple and predictable, the items below are outside monthly
 
 ## How Requests & Changes Work
 
-1. **Routine updates (Pro & Elite):** Just email your request — text changes, new photos, events, sermons, or small tweaks — with no surprise hourly bills.
+1. **Routine updates (Pro & Elite):** Just email your request — text changes, new photos, promos, events, or small tweaks — with no surprise hourly bills.
 2. **Bigger new features:** We send a clear, fixed-price written quote before starting anything.
 3. **Flexible terms:** Upgrade, downgrade, or cancel month-to-month anytime; you always keep 100% ownership of your site and domain.
 
