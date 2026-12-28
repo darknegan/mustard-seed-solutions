@@ -22,7 +22,7 @@ Reusable, fill-in-the-blank sales and delivery documents for Mustard Seed Soluti
 | [`build-packages-handout.md`](./build-packages-handout.md) | **Stage 1–2** — Inquiry through proposal | Branded handout for Launch / Growth / Partner builds, add-ons, and payment terms |
 | [`onboarding-guide-handout.md`](./onboarding-guide-handout.md) | **Stage 3** — Onboarding & kickoff | Client-facing welcome guide after **signed contract + 50% deposit** |
 | [`launch-handoff-guide-handout.md`](./launch-handoff-guide-handout.md) | **Stage 8** — Launch & handoff | Go-live ownership, 30-day warranty, handoff table, and update workflow |
-| [`care-plans-handout.md`](./care-plans-handout.md) | **Post-launch & ongoing** — Care plans | Client-facing handout (matches branded PDF): flat monthly Essentials / Pro / Elite tiers |
+| [`care-plans-handout.md`](./care-plans-handout.md) | **Post-launch & ongoing** — Care plans | **Small-business** client-facing handout (matches branded PDF): flat monthly Essentials / Pro / Elite tiers |
 | [`church-care-plans-handout.md`](./church-care-plans-handout.md) | **Stage 9** — Post-launch & care | Church/nonprofit Care Plan tiers for pastor, staff, or board review |
 
 ## Quick links
