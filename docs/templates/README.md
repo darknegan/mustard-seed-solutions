@@ -18,6 +18,7 @@ Reusable, fill-in-the-blank sales and delivery documents for Mustard Seed Soluti
 | [`contract-outline.md`](./contract-outline.md) | **Stage 2** — Proposal, contract & scope | Plain-English business terms to hand to an Arkansas attorney for your master agreement |
 | [`onboarding-checklist.md`](./onboarding-checklist.md) | **Stage 3** — Onboarding & kickoff | Per-client duplicate after **signed contract + 50% deposit** |
 | [`client-emails.md`](./client-emails.md) | **Stages 1–9** + **go-to-market** | Inquiry through warranty; **§9–12** testimonial, warm intro, and Phase 2 direct outreach |
+| [`care-plans-handout.md`](./care-plans-handout.md) | **Post-launch & ongoing** — Care plans | Client-facing handout (matches branded PDF): flat monthly Essentials / Pro / Elite tiers |
 
 ## Quick links
 
