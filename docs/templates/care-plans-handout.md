@@ -41,7 +41,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 
 ---
 
-### 2. Pro — $295/month *(Most Popular)*
+### 2. Pro — $295/month
 *Keep your site fresh & growing locally*
 
 **Everything in Essentials, plus:**
@@ -77,7 +77,7 @@ Keep your website fast, secure, and working for you every month. Choose the ongo
 
 ## At-a-Glance Feature Matrix
 
-| Feature / Service | Essentials ($95/mo) | Pro ($295/mo) *(Most Popular)* | Elite ($695/mo) |
+| Feature / Service | Essentials ($95/mo) | Pro ($295/mo) | Elite ($695/mo) |
 | :--- | :---: | :---: | :---: |
 | Managed hosting, HTTPS security, scheduled backups & software updates | ✓ | ✓ | ✓ |
 | Malware scanning & uptime/downtime alerts | ✓ | ✓ | ✓ |
