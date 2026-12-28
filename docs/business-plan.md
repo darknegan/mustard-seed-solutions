@@ -6,6 +6,8 @@
 - **Service area:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`) as the primary market; **remote US clients** are also welcome.
 - **Core promise:** Clear messaging, trustworthy design, and ongoing support that helps small businesses get more calls, form leads, and bookings.
 
+**Launch readiness:** LLC, EIN, banking, Stripe, e-sign, bookkeeping, and attorney-reviewed contract — operational checklist in **[`launch-checklist.md`](./launch-checklist.md)**.
+
 ## Target Market
 
 **Geography:** Northwest Arkansas (`Fayetteville`, `Bentonville`, `Rogers`, `Springdale`) is the primary service area; remote clients across the United States are welcome when the project fits a remote workflow.
