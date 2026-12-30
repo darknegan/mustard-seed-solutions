@@ -30,7 +30,7 @@ function median(nums) {
 
 async function installPerfObservers(context) {
   await context.addInitScript(() => {
-    window.__perf = { lcp: null, cls: 0, fcp: null, longTasks: 0 };
+    window.__perf = { lcp: null, cls: 0, fcp: null, longTasks: 0, tbt: 0 };
     try {
       new PerformanceObserver((list) => {
         for (const e of list.getEntries()) {
@@ -54,7 +54,10 @@ async function installPerfObservers(context) {
     try {
       new PerformanceObserver((list) => {
         for (const e of list.getEntries()) {
-          if (e.duration > 50) window.__perf.longTasks += 1;
+          if (e.duration > 50) {
+            window.__perf.longTasks += 1;
+            window.__perf.tbt += e.duration - 50;
+          }
         }
       }).observe({ type: 'longtask', buffered: true });
     } catch {
@@ -128,6 +131,7 @@ async function perfRun(browser, url, vp, runIndex) {
       cls: p.cls ?? 0,
       fcp: p.fcp ?? fcpEntry?.startTime ?? null,
       longTasks: p.longTasks ?? 0,
+      tbt: p.tbt ?? 0,
     };
   });
 
@@ -334,6 +338,7 @@ async function main() {
           cls: median(runs.map((r) => r.cls)),
           fcp: median(runs.map((r) => r.fcp)),
           longTasks: median(runs.map((r) => r.longTasks)),
+          tbt: median(runs.map((r) => r.tbt)),
           fps: median(runs.map((r) => r.fps)),
         },
       };
