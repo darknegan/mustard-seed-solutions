@@ -20,13 +20,7 @@
 
 @media (max-width: 900px) {
   .hero-blueprint__stage {
-    height: clamp(248px, 36vh, 320px);
+    height: 384px;
     margin: 0;
-  }
-}
-
-@media (max-width: 640px) {
-  .hero-blueprint__stage {
-    height: clamp(228px, 32vh, 288px);
   }
 }

@@ -4,48 +4,56 @@
   aria-labelledby="hero-heading"
 >
   <div class="mss-container hero__inner">
-    <h1 id="hero-heading" class="mss-display-xl hero__heading">
-      Websites built to
-      <span class="hero__phrase" aria-live="polite">{{ activePhraseText() }}</span>
-      <br />
-      for small businesses<br />
-      that <em>mean</em> business.
-    </h1>
+    <div class="hero__copy">
+      <h1 id="hero-heading" class="hero__heading">
+        Websites built to
+        <span class="hero__phrase" aria-live="polite">
+          @for (phrase of rotatingPhrases; track phrase) {
+            <span
+              class="hero__phrase-line"
+              [class.hero__phrase-line--active]="phrase === activePhraseText()"
+            >{{ phrase }}</span>
+          }
+        </span><br class="hero__br" />
+        for small businesses<br class="hero__br" />
+        that <em>mean</em> business.
+      </h1>
 
-    <app-hero-blueprint class="hero__blueprint" />
+      <p class="hero__lede mss-text-secondary">
+        <strong>Small businesses</strong> across Northwest Arkansas and beyond come to Mustard Seed
+        Solutions for websites that load fast, read cleanly on every screen, and give visitors a clear
+        next step—a call, a form, or a booking. <strong>Churches and nonprofits are always welcome too.</strong>
+        When we wrap, your accounts and files stay yours.
+      </p>
 
-    <p class="mss-body-lg mss-text-secondary hero__lede">
-      <strong>Small businesses</strong> across Northwest Arkansas and beyond come to Mustard Seed
-      Solutions for websites that load fast, read cleanly on every screen, and give visitors a clear
-      next step—a call, a form, or a booking. <strong>Churches and nonprofits are always welcome too.</strong>
-      When we wrap, your accounts and files stay yours.
-    </p>
+      <div class="hero__ctas">
+        <a
+          routerLink="/"
+          fragment="contact"
+          class="p-button p-component p-button-lg p-button-rounded mss-btn-primary hero__cta-btn"
+        >
+          <span class="p-button-label">Book a free intro call</span>
+          <span
+            class="p-button-icon p-button-icon-right pi pi-arrow-right"
+            aria-hidden="true"
+          ></span>
+        </a>
+        <a routerLink="/solutions" class="p-button p-component p-button-lg mss-btn-ghost hero__cta-btn">
+          Explore our solutions
+        </a>
+      </div>
 
-    <div class="hero__ctas">
-      <a
-        routerLink="/"
-        fragment="contact"
-        class="p-button p-component p-button-lg p-button-rounded mss-btn-primary hero__cta-btn"
-      >
-        <span class="p-button-label">Book a free intro call</span>
-        <span
-          class="p-button-icon p-button-icon-right pi pi-arrow-right"
-          aria-hidden="true"
-        ></span>
-      </a>
-      <a routerLink="/solutions" class="p-button p-component p-button-lg mss-btn-ghost hero__cta-btn">
-        Explore our solutions
-      </a>
+      <dl class="hero__stats">
+        @for (stat of stats; track stat.label) {
+          <div class="hero__stat">
+            <dt class="hero__stat-value">{{ stat.value }}</dt>
+            <dd class="hero__stat-label">{{ stat.label }}</dd>
+          </div>
+        }
+      </dl>
     </div>
 
-    <dl class="hero__stats">
-      @for (stat of stats; track stat.label) {
-        <div class="hero__stat">
-          <dt class="hero__stat-value">{{ stat.value }}</dt>
-          <dd class="hero__stat-label">{{ stat.label }}</dd>
-        </div>
-      }
-    </dl>
+    <app-hero-blueprint class="hero__blueprint" />
   </div>
 
   <div class="hero__scroll" aria-hidden="true">

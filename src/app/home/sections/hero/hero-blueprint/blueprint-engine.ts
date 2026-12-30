@@ -202,23 +202,31 @@ export function startBlueprintRunner(options: BlueprintRunnerOptions): Blueprint
     raf = requestAnimationFrame(tick);
   };
 
+  const syncHostState = (): void => {
+    const host = container.closest('app-hero-blueprint');
+    host?.setAttribute('data-blueprint-paused', running ? 'false' : 'true');
+  };
+
   const start = (): void => {
     if (reducedMotion || running || !visible || !tabActive) return;
     running = true;
     startTs = 0;
     raf = requestAnimationFrame(tick);
+    syncHostState();
   };
 
   const stop = (): void => {
     running = false;
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
+    syncHostState();
   };
 
   const seek = (timeSec: number): void => {
     stop();
     pausedAt = ((timeSec % BLUEPRINT_DURATION) + BLUEPRINT_DURATION) % BLUEPRINT_DURATION;
     render(pausedAt);
+    syncHostState();
   };
 
   const io =
@@ -271,13 +279,17 @@ export function startBlueprintRunner(options: BlueprintRunnerOptions): Blueprint
     start();
   }
 
+  (container as HTMLElement & { __bpSeek?: (t: number) => void }).__bpSeek = seek;
+
   return {
     seek,
     destroy: (): void => {
       stop();
+      delete (container as HTMLElement & { __bpSeek?: (t: number) => void }).__bpSeek;
       io?.disconnect();
       document.removeEventListener('visibilitychange', onVis);
       motionMq?.removeEventListener('change', onMotion);
+      container.closest('app-hero-blueprint')?.removeAttribute('data-blueprint-paused');
     },
   };
 }
