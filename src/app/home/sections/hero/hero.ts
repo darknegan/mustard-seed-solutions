@@ -7,6 +7,8 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
+import { HeroBlueprintComponent } from './hero-blueprint/hero-blueprint.component';
 interface HeroStat {
   readonly value: string;
   readonly label: string;
@@ -15,7 +17,7 @@ interface HeroStat {
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, HeroBlueprintComponent],
   templateUrl: './hero.html',
   styleUrl: './hero.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
