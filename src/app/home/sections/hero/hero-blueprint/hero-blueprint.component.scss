@@ -1,6 +1,7 @@
 :host {
   display: block;
   width: 100%;
+  min-height: 0;
 }
 
 .hero-blueprint__stage {
@@ -16,6 +17,32 @@
   height: 100%;
   max-width: 720px;
   display: block;
+}
+
+@media (min-width: 901px) {
+  $bp-aspect-w: 572;
+  $bp-aspect-h: 580;
+
+  .hero-blueprint__stage {
+    --hero-blueprint-cap-h: min(
+      640px,
+      74dvh,
+      calc(100dvh - var(--mss-nav-height) - clamp(32px, 5vh, 40px) - clamp(40px, 6vh, 56px)),
+      calc(100dvh - var(--mss-nav-height) - clamp(32px, 5vh, 40px) - 12px)
+    );
+    width: min(100%, 720px, calc(var(--hero-blueprint-cap-h) * #{$bp-aspect-w} / #{$bp-aspect-h}));
+    height: auto;
+    max-height: var(--hero-blueprint-cap-h);
+    aspect-ratio: #{$bp-aspect-w} / #{$bp-aspect-h};
+    margin-inline: auto;
+  }
+
+  :host ::ng-deep .mss-hero-svg {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    aspect-ratio: #{$bp-aspect-w} / #{$bp-aspect-h};
+  }
 }
 
 @media (max-width: 900px) {
