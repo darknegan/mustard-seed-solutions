@@ -7,6 +7,8 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
+import { HeroBlueprintComponent } from './hero-blueprint/hero-blueprint.component';
 interface HeroStat {
   readonly value: string;
   readonly label: string;
@@ -15,7 +17,7 @@ interface HeroStat {
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, HeroBlueprintComponent],
   templateUrl: './hero.html',
   styleUrl: './hero.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -36,6 +38,7 @@ export class HeroComponent implements OnInit, OnDestroy {
   );
 
   private phraseIntervalId: ReturnType<typeof setInterval> | null = null;
+  private phraseStartTimeoutId: ReturnType<typeof setTimeout> | null = null;
 
   protected readonly stats: readonly HeroStat[] = [
     { value: 'Flexible', label: 'Timeline set to your project and schedule' },
@@ -45,12 +48,18 @@ export class HeroComponent implements OnInit, OnDestroy {
   ];
 
   ngOnInit(): void {
-    this.phraseIntervalId = setInterval(() => {
-      this.activePhraseIndex.update((i) => (i + 1) % this.rotatingPhrases.length);
-    }, 2600);
+    this.phraseStartTimeoutId = setTimeout(() => {
+      this.phraseStartTimeoutId = null;
+      this.phraseIntervalId = setInterval(() => {
+        this.activePhraseIndex.update((i) => (i + 1) % this.rotatingPhrases.length);
+      }, 2600);
+    }, 3200);
   }
 
   ngOnDestroy(): void {
+    if (this.phraseStartTimeoutId !== null) {
+      clearTimeout(this.phraseStartTimeoutId);
+    }
     if (this.phraseIntervalId !== null) {
       clearInterval(this.phraseIntervalId);
     }
