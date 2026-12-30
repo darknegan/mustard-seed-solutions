@@ -70,6 +70,7 @@ export class HeroBlueprintComponent {
           ctx,
           initialTime: BLUEPRINT_STATIC_TIME,
           reducedMotion: prefersReducedMotion(),
+          staticHoldPainted: true,
         });
       });
     });
@@ -77,9 +78,6 @@ export class HeroBlueprintComponent {
 
   private buildFinishedMarkup(): string {
     const markup = buildBlueprintMarkup();
-    if (!isPlatformBrowser(this.platformId)) {
-      return markup;
-    }
     const host = this.document.createElement('div');
     host.innerHTML = markup;
     const svg = host.querySelector('svg');

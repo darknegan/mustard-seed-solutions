@@ -38,6 +38,7 @@ export class HeroComponent implements OnInit, OnDestroy {
   );
 
   private phraseIntervalId: ReturnType<typeof setInterval> | null = null;
+  private phraseStartTimeoutId: ReturnType<typeof setTimeout> | null = null;
 
   protected readonly stats: readonly HeroStat[] = [
     { value: 'Flexible', label: 'Timeline set to your project and schedule' },
@@ -47,12 +48,18 @@ export class HeroComponent implements OnInit, OnDestroy {
   ];
 
   ngOnInit(): void {
-    this.phraseIntervalId = setInterval(() => {
-      this.activePhraseIndex.update((i) => (i + 1) % this.rotatingPhrases.length);
-    }, 2600);
+    this.phraseStartTimeoutId = setTimeout(() => {
+      this.phraseStartTimeoutId = null;
+      this.phraseIntervalId = setInterval(() => {
+        this.activePhraseIndex.update((i) => (i + 1) % this.rotatingPhrases.length);
+      }, 2600);
+    }, 3200);
   }
 
   ngOnDestroy(): void {
+    if (this.phraseStartTimeoutId !== null) {
+      clearTimeout(this.phraseStartTimeoutId);
+    }
     if (this.phraseIntervalId !== null) {
       clearInterval(this.phraseIntervalId);
     }

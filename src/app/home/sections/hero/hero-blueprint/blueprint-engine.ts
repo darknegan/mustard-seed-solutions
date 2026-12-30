@@ -172,6 +172,8 @@ export interface BlueprintRunnerOptions {
   readonly initialTime?: number;
   readonly reducedMotion: boolean;
   readonly onReducedMotionChange?: (reduced: boolean) => void;
+  /** First paint already rendered {@link BLUEPRINT_STATIC_TIME}; skip an extra seek before rAF. */
+  readonly staticHoldPainted?: boolean;
 }
 
 export interface BlueprintRunner {
@@ -272,8 +274,18 @@ export function startBlueprintRunner(options: BlueprintRunnerOptions): Blueprint
     motionMq.addEventListener('change', onMotion);
   }
 
+  const staticHoldPainted =
+    options.staticHoldPainted === true && pausedAt === BLUEPRINT_STATIC_TIME;
+
   if (reducedMotion) {
-    seek(BLUEPRINT_STATIC_TIME);
+    if (!staticHoldPainted) {
+      seek(BLUEPRINT_STATIC_TIME);
+    } else {
+      syncHostState();
+    }
+  } else if (staticHoldPainted) {
+    syncHostState();
+    start();
   } else {
     seek(pausedAt);
     start();

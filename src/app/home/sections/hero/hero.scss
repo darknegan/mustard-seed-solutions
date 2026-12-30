@@ -74,6 +74,7 @@
 .hero__phrase {
   display: inline-grid;
   vertical-align: text-bottom;
+  contain: layout;
 }
 
 .hero__phrase-line {
