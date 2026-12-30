@@ -27,6 +27,13 @@
   align-items: center;
 }
 
+@media (min-width: 901px) {
+  /* Reserve post–webfont block height so Inter 800 load does not shift the hero grid (CLS). */
+  .hero__inner {
+    min-height: 784px;
+  }
+}
+
 .hero__copy {
   display: flex;
   flex-direction: column;
