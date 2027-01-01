@@ -73,7 +73,19 @@ describe('HeroBlueprintComponent', () => {
     await vi.waitFor(() => expect(rafSpy.mock.calls.length).toBeGreaterThan(0));
   }
 
-  it('renders a finished-state blueprint svg on first paint', () => {
+  it('opens on the full dashed blueprint when motion is allowed', () => {
+    const fixture = TestBed.createComponent(HeroBlueprintComponent);
+    fixture.detectChanges();
+    const attr = (id: string, name: string): number =>
+      Number(fixture.nativeElement.querySelector(`#${id}`).getAttribute(name));
+    for (const id of ['guides', 'nav', 'hero', 'cta', 'visual', 'card-0', 'card-1', 'card-2']) {
+      expect(attr(`bp-wire-${id}`, 'opacity')).toBe(1);
+    }
+    expect(attr('bp-built-clip', 'y')).toBeGreaterThan(584);
+    expect(attr('bp-scan', 'opacity')).toBe(0);
+  });
+
+  it('renders the finished site on first paint under reduced motion', () => {
     motionMatches = true;
     const fixture = TestBed.createComponent(HeroBlueprintComponent);
     fixture.detectChanges();

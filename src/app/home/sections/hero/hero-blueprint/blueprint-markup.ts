@@ -1,7 +1,9 @@
 /** Homepage blueprint — inline SVG markup (dependency-free). */
 
 export const BLUEPRINT_DURATION = 13.2;
-/** Finished site, before the visitor's cursor appears. First paint and reduced motion use this frame. */
+/** Full dashed blueprint, held for a beat before the first piece builds. The page opens here. */
+export const BLUEPRINT_START_TIME = 12.8;
+/** Finished site, before the visitor's cursor appears. Reduced motion stays on this frame. */
 export const BLUEPRINT_STATIC_TIME = 5.2;
 
 /** The scan line travels this vertical range when the site turns back into a blueprint. */
