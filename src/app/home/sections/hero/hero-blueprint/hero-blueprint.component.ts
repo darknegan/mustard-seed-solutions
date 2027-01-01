@@ -17,7 +17,11 @@ import {
   renderBlueprintFrame,
   type BlueprintRunner,
 } from './blueprint-engine';
-import { buildBlueprintMarkup, BLUEPRINT_STATIC_TIME } from './blueprint-markup';
+import {
+  BLUEPRINT_START_TIME,
+  BLUEPRINT_STATIC_TIME,
+  buildBlueprintMarkup,
+} from './blueprint-markup';
 
 function prefersReducedMotion(): boolean {
   if (typeof globalThis.matchMedia !== 'function') return false;
@@ -42,8 +46,12 @@ export class HeroBlueprintComponent {
   private runner: BlueprintRunner | null = null;
   private destroyed = false;
 
-  protected readonly finishedHtml: SafeHtml = this.sanitizer.bypassSecurityTrustHtml(
-    this.buildFinishedMarkup(),
+  private readonly initialTime = prefersReducedMotion()
+    ? BLUEPRINT_STATIC_TIME
+    : BLUEPRINT_START_TIME;
+
+  protected readonly initialHtml: SafeHtml = this.sanitizer.bypassSecurityTrustHtml(
+    this.buildInitialMarkup(),
   );
 
   constructor() {
@@ -68,15 +76,15 @@ export class HeroBlueprintComponent {
         this.runner = engine.startBlueprintRunner({
           container: host,
           ctx,
-          initialTime: BLUEPRINT_STATIC_TIME,
+          initialTime: this.initialTime,
           reducedMotion: prefersReducedMotion(),
-          staticHoldPainted: true,
+          initialFramePainted: true,
         });
       });
     });
   }
 
-  private buildFinishedMarkup(): string {
+  private buildInitialMarkup(): string {
     const markup = buildBlueprintMarkup();
     const host = this.document.createElement('div');
     host.innerHTML = markup;
@@ -85,7 +93,7 @@ export class HeroBlueprintComponent {
       return markup;
     }
     const ctx = prepareBlueprintContext(svg);
-    renderBlueprintFrame(ctx, BLUEPRINT_STATIC_TIME);
+    renderBlueprintFrame(ctx, this.initialTime);
     return host.innerHTML;
   }
 }

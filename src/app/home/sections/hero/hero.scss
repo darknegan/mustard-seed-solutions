@@ -124,6 +124,13 @@
 .hero__phrase-line {
   grid-area: 1 / 1;
   visibility: hidden;
+  opacity: 0;
+  transform: translateY(0.3em);
+  /* Outgoing phrase fades in place, then drops back below the line once hidden. */
+  transition:
+    opacity 0.18s ease,
+    transform 0s linear 0.18s,
+    visibility 0s linear 0.18s;
   white-space: nowrap;
   color: transparent;
   background: linear-gradient(90deg, var(--mss-sky) 0%, #a78bfa 50%, var(--mss-orange) 100%);
@@ -135,6 +142,12 @@
 
 .hero__phrase-line--active {
   visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.35s ease 0.14s,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.14s,
+    visibility 0s linear 0.14s;
   animation: hero-phrase-shimmer 6s linear infinite;
 }
 
@@ -298,6 +311,7 @@
   .hero__phrase-line--active,
   .hero__scroll-line {
     animation: none !important;
+    transition: none;
   }
 }
 
