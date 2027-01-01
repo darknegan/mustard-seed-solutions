@@ -44,4 +44,30 @@ describe('HeroComponent', () => {
     expect(primaryCta?.hasAttribute('autofocus')).toBe(false);
     expect(el.querySelector('p-button')).toBeNull();
   });
+
+  it.each([
+    [false, 1],
+    [true, 0],
+  ])('rotates the headline phrase only when motion is allowed (reduced: %s)', (matches, index) => {
+    window.matchMedia = vi.fn(() => ({
+      matches,
+      media: '',
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+    })) as unknown as typeof window.matchMedia;
+    vi.stubGlobal('matchMedia', window.matchMedia);
+    vi.useFakeTimers();
+    try {
+      const fixture = TestBed.createComponent(HeroComponent);
+      fixture.detectChanges();
+      vi.advanceTimersByTime(3200 + 2600);
+      fixture.detectChanges();
+      const lines = [...fixture.nativeElement.querySelectorAll('.hero__phrase-line')];
+      const active = lines.findIndex((l) => l.classList.contains('hero__phrase-line--active'));
+      expect(active).toBe(index);
+      fixture.destroy();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
 });

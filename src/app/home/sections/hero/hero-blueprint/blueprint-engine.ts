@@ -2,6 +2,8 @@ import {
   BLUEPRINT_DURATION,
   BLUEPRINT_STATIC_TIME,
   buildBlueprintMarkup,
+  SCAN_BOTTOM,
+  SCAN_TOP,
 } from './blueprint-markup';
 
 const clamp01 = (x: number): number => (x < 0 ? 0 : x > 1 ? 1 : x);
@@ -12,27 +14,19 @@ const easeInOutCubic = (x: number): number =>
   x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 const easeInOutSine = (x: number): number => -(Math.cos(Math.PI * x) - 1) / 2;
 
-type EaseFn = (x: number) => number;
+/** Chart bars: resting top edge and the shared baseline they grow from. */
+const BAR_TOPS = [304, 294, 300, 284, 286] as const;
+const BAR_BASE = 322;
+/** The last bar climbs by this much once the visitor presses the button. */
+const BAR_LIFT = 10;
+const HERO_LINE_WIDTHS = [222, 190, 206, 160] as const;
 
-function env(
-  t: number,
-  inA: number,
-  inB: number,
-  outA: number,
-  outB: number,
-  inEase: EaseFn = easeOutQuart,
-  outEase: EaseFn = easeInOutSine,
-): number {
-  if (t <= inA || t >= outB) return 0;
-  if (t < inB) return inEase(win(t, inA, inB));
-  if (t <= outA) return 1;
-  return 1 - outEase(win(t, outA, outB));
-}
+/** Seconds at which the scan line turns the finished site back into a blueprint. */
+const SCAN_START = 11.6;
+const SCAN_END = 12.8;
 
-interface DrawPath {
-  readonly el: SVGGeometryElement;
-  readonly len: number;
-}
+const WIRE_IDS = ['guides', 'nav', 'hero', 'cta', 'visual', 'card-0', 'card-1', 'card-2'] as const;
+type WireId = (typeof WIRE_IDS)[number];
 
 export interface BlueprintElements {
   readonly grid: SVGElement;
@@ -42,25 +36,30 @@ export interface BlueprintElements {
   readonly surface: SVGElement;
   readonly frameSolid: SVGElement;
   readonly dividers: SVGElement;
-  readonly nav: SVGGElement;
-  readonly hero: SVGGElement;
-  readonly cta: SVGGElement;
-  readonly visual: SVGGElement;
-  readonly cards: readonly SVGGElement[];
+  readonly nav: SVGElement;
+  readonly hero: SVGElement;
+  readonly heroEyebrow: SVGElement;
+  readonly heroLines: readonly SVGElement[];
+  readonly cta: SVGElement;
+  readonly ctaPrimary: SVGElement;
+  readonly visual: SVGElement;
+  readonly bars: readonly SVGElement[];
+  readonly trend: SVGElement;
+  readonly trendDots: SVGElement;
+  readonly trendEnd: SVGElement;
+  readonly cards: readonly SVGElement[];
+  readonly wires: Readonly<Record<WireId, SVGElement>>;
+  readonly builtClip: SVGElement;
+  readonly wireClip: SVGElement;
+  readonly scan: SVGElement;
+  readonly toast: SVGElement;
+  readonly ripple: SVGElement;
+  readonly cursor: SVGElement;
 }
 
 export interface BlueprintContext {
   readonly svg: SVGSVGElement;
-  readonly draws: Record<string, DrawPath>;
   readonly els: BlueprintElements;
-}
-
-function estimatePathLength(el: SVGGeometryElement): number {
-  const box = 'getBBox' in el && typeof el.getBBox === 'function' ? el.getBBox() : null;
-  if (box && box.width + box.height > 0) {
-    return Math.max(400, 2 * (box.width + box.height));
-  }
-  return 1200;
 }
 
 export function installBlueprintMarkup(container: HTMLElement): SVGSVGElement {
@@ -81,16 +80,6 @@ export function prepareBlueprintContext(svg: SVGSVGElement): BlueprintContext {
     return el as SVGElement;
   };
 
-  const drawIds = ['bp-frame', 'bp-g-nav', 'bp-g-hero', 'bp-g-split', 'bp-g-c1', 'bp-g-c2'] as const;
-  const draws: Record<string, DrawPath> = {};
-  for (const id of drawIds) {
-    const el = q(id) as SVGGeometryElement;
-    const len =
-      typeof el.getTotalLength === 'function' ? el.getTotalLength() : estimatePathLength(el);
-    el.style.strokeDasharray = String(len);
-    draws[id] = { el, len };
-  }
-
   const els: BlueprintElements = {
     grid: q('bp-grid'),
     dimW: q('bp-dim-w'),
@@ -99,71 +88,148 @@ export function prepareBlueprintContext(svg: SVGSVGElement): BlueprintContext {
     surface: q('bp-surface'),
     frameSolid: q('bp-frame-solid'),
     dividers: q('bp-dividers'),
-    nav: q('bp-nav') as SVGGElement,
-    hero: q('bp-hero') as SVGGElement,
-    cta: q('bp-cta') as SVGGElement,
-    visual: q('bp-visual') as SVGGElement,
-    cards: [0, 1, 2].map((i) => q(`bp-card-${i}`) as SVGGElement),
+    nav: q('bp-nav'),
+    hero: q('bp-hero'),
+    heroEyebrow: q('bp-hero-eyebrow'),
+    heroLines: HERO_LINE_WIDTHS.map((_, i) => q(`bp-hero-line-${i}`)),
+    cta: q('bp-cta'),
+    ctaPrimary: q('bp-cta-primary'),
+    visual: q('bp-visual'),
+    bars: BAR_TOPS.map((_, i) => q(`bp-bar-${i}`)),
+    trend: q('bp-trend'),
+    trendDots: q('bp-trend-dots'),
+    trendEnd: q('bp-trend-end'),
+    cards: [0, 1, 2].map((i) => q(`bp-card-${i}`)),
+    wires: Object.fromEntries(WIRE_IDS.map((id) => [id, q(`bp-wire-${id}`)])) as Record<
+      WireId,
+      SVGElement
+    >,
+    builtClip: q('bp-built-clip'),
+    wireClip: q('bp-wire-clip'),
+    scan: q('bp-scan'),
+    toast: q('bp-toast'),
+    ripple: q('bp-ripple'),
+    cursor: q('bp-cursor'),
   };
 
-  return { svg, draws, els };
+  return { svg, els };
 }
 
-function setDraw(ctx: BlueprintContext, id: string, p: number, baseDash?: string): void {
-  const draw = ctx.draws[id];
-  const v = clamp01(p);
-  if (baseDash) draw.el.style.strokeDasharray = baseDash;
-  draw.el.style.strokeDashoffset = String(draw.len * (1 - v));
-  draw.el.style.opacity = v > 0.002 ? '1' : '0';
+/** Skips unchanged values so the long holds cause no repaint work. */
+function setAttr(el: SVGElement, name: string, value: string): void {
+  if (el.getAttribute(name) !== value) el.setAttribute(name, value);
 }
 
-function place(el: SVGGElement, p: number, dx: number, dy: number): void {
-  const v = clamp01(p);
-  el.setAttribute('opacity', Math.min(1, v * 1.6).toFixed(3));
-  const k = 1 - easeOutCubic(v);
-  el.setAttribute('transform', `translate(${(dx * k).toFixed(2)} ${(dy * k).toFixed(2)})`);
+function setNum(el: SVGElement, name: string, value: number): void {
+  setAttr(el, name, value.toFixed(3));
 }
 
+function place(el: SVGElement, p: number, dx: number, dy: number): void {
+  setNum(el, 'opacity', easeOutCubic(p));
+  const k = 1 - easeOutQuart(p);
+  setAttr(el, 'transform', `translate(${(dx * k).toFixed(2)} ${(dy * k).toFixed(2)})`);
+}
+
+function scaleAbout(el: SVGElement, cx: number, cy: number, scale: number): void {
+  const x = (cx * (1 - scale)).toFixed(2);
+  const y = (cy * (1 - scale)).toFixed(2);
+  setAttr(el, 'transform', `translate(${x} ${y}) scale(${scale.toFixed(4)})`);
+}
+
+/**
+ * One loop: blueprint → pieces build → finished site → a visitor presses the button,
+ * the inquiry arrives and the chart climbs → a scan line returns it to blueprint.
+ */
 export function renderBlueprintFrame(ctx: BlueprintContext, timeSec: number): void {
   const t = ((timeSec % BLUEPRINT_DURATION) + BLUEPRINT_DURATION) % BLUEPRINT_DURATION;
-  const { draws, els } = ctx;
+  const { els } = ctx;
 
-  const frameP = 0.42 + 0.58 * env(t, 0.0, 1.5, 10.6, 11.98, easeInOutCubic, easeInOutSine);
-  setDraw(ctx, 'bp-frame', frameP);
-  setDraw(ctx, 'bp-g-nav', env(t, 0.7, 1.7, 10.3, 11.6, easeInOutCubic));
-  setDraw(ctx, 'bp-g-hero', env(t, 0.9, 1.9, 10.2, 11.5, easeInOutCubic));
-  setDraw(ctx, 'bp-g-split', env(t, 1.1, 1.9, 10.1, 11.4, easeInOutCubic));
-  setDraw(ctx, 'bp-g-c1', env(t, 1.25, 1.95, 10.0, 11.3, easeInOutCubic));
-  setDraw(ctx, 'bp-g-c2', env(t, 1.4, 2.1, 9.9, 11.2, easeInOutCubic));
+  // Build. Pieces stay in place once built; the scan clips them away at the end.
+  const surfaceP = easeInOutSine(win(t, 0.3, 1.3));
+  const navP = win(t, 0.7, 1.5);
+  const heroP = win(t, 1.2, 2.5);
+  const ctaP = win(t, 2.2, 3.0);
+  const visualP = win(t, 2.5, 3.4);
+  const cardPs = [0, 1, 2].map((i) => win(t, 3.0 + i * 0.18, 3.9 + i * 0.18));
 
-  const dimP = env(t, 1.0, 2.0, 10.0, 11.5, easeOutCubic, easeInOutSine);
-  els.dimW.setAttribute('opacity', dimP.toFixed(3));
-  els.dimH.setAttribute('opacity', env(t, 1.2, 2.2, 10.0, 11.5, easeOutCubic, easeInOutSine).toFixed(3));
-  els.marks.setAttribute('opacity', env(t, 1.4, 2.2, 10.2, 11.6, easeOutCubic, easeInOutSine).toFixed(3));
+  setNum(els.surface, 'opacity', surfaceP);
+  setNum(els.frameSolid, 'opacity', surfaceP);
+  setNum(els.dividers, 'opacity', surfaceP);
 
-  const guideFade = env(t, 2.0, 2.6, 5.6, 6.6, easeOutCubic, easeInOutSine);
-  const guideBack = env(t, 9.4, 10.3, 11.2, 11.9, easeOutCubic, easeInOutSine);
-  const guideLevel = Math.max(0.42 + 0.58 * (1 - guideFade), guideBack);
-  for (const id of ['bp-g-nav', 'bp-g-hero', 'bp-g-split', 'bp-g-c1', 'bp-g-c2'] as const) {
-    draws[id].el.style.strokeOpacity = (0.55 * guideLevel).toFixed(3);
-  }
-  els.dimW.style.opacity = '';
+  place(els.nav, navP, 0, -12);
+  setAttr(els.hero, 'opacity', heroP > 0 ? '1' : '0');
+  place(els.heroEyebrow, win(t, 1.2, 1.8), -10, 0);
+  els.heroLines.forEach((line, i) => {
+    const p = easeOutQuart(win(t, 1.35 + i * 0.17, 2.0 + i * 0.17));
+    setNum(line, 'width', HERO_LINE_WIDTHS[i] * p);
+  });
+  place(els.cta, ctaP, 0, 12);
+  place(els.visual, visualP, 16, 0);
+  els.cards.forEach((card, i) => place(card, cardPs[i], 0, 18));
 
-  const solidP = env(t, 1.9, 2.9, 10.2, 11.6, easeInOutCubic, easeInOutSine);
-  els.frameSolid.setAttribute('opacity', solidP.toFixed(3));
-  draws['bp-frame'].el.style.strokeOpacity = (1 - 0.85 * solidP).toFixed(3);
-  els.surface.setAttribute('opacity', env(t, 2.0, 3.0, 10.0, 11.5, easeOutCubic, easeInOutSine).toFixed(3));
-  els.dividers.setAttribute('opacity', env(t, 2.3, 3.2, 9.8, 11.2, easeOutCubic, easeInOutSine).toFixed(3));
+  // Chart grows in, then its last bar climbs after the button press.
+  const lift = BAR_LIFT * easeInOutCubic(win(t, 8.1, 9.0));
+  els.bars.forEach((bar, i) => {
+    const grow = easeOutQuart(win(t, 3.0 + i * 0.09, 3.7 + i * 0.09));
+    const full = BAR_BASE - BAR_TOPS[i] + (i === BAR_TOPS.length - 1 ? lift : 0);
+    setNum(bar, 'y', BAR_BASE - full * grow);
+    setNum(bar, 'height', full * grow);
+  });
+  const trendP = easeInOutSine(win(t, 3.5, 4.2));
+  const trendEndY = 282 - lift;
+  setAttr(els.trend, 'd', `M396 300 L414 290 L432 296 L450 280 L468 ${trendEndY.toFixed(2)}`);
+  setNum(els.trend, 'stroke-dashoffset', 1 - trendP);
+  setAttr(els.trend, 'opacity', trendP > 0 ? '1' : '0');
+  setNum(els.trendDots, 'opacity', trendP);
+  setNum(els.trendEnd, 'cy', trendEndY);
+  setNum(els.trendEnd, 'opacity', win(t, 4.05, 4.3));
 
-  place(els.nav, env(t, 2.4, 3.4, 9.7, 11.0), 0, -22);
-  place(els.hero, env(t, 2.8, 3.9, 9.55, 10.9), -34, 0);
-  place(els.cta, env(t, 3.3, 4.3, 9.4, 10.8), 0, 20);
-  place(els.visual, env(t, 3.6, 4.7, 9.3, 10.7), 34, 0);
-  place(els.cards[0], env(t, 4.1, 5.1, 9.15, 10.6), 0, 26);
-  place(els.cards[1], env(t, 4.35, 5.35, 9.05, 10.5), 0, 26);
-  place(els.cards[2], env(t, 4.6, 5.6, 8.95, 10.4), 0, 26);
+  // Visitor: cursor arrives, presses the button, the inquiry lands.
+  const move = easeInOutCubic(win(t, 6.0, 7.1));
+  const press = Math.sin(Math.PI * win(t, 7.2, 7.55));
+  const cursorX = 400 + (172 - 400) * move;
+  const cursorY = 470 + (340 - 470) * move - 26 * Math.sin(Math.PI * move);
+  setAttr(
+    els.cursor,
+    'transform',
+    `translate(${cursorX.toFixed(2)} ${cursorY.toFixed(2)}) scale(${(1.1 - 0.14 * press).toFixed(3)})`,
+  );
+  setNum(els.cursor, 'opacity', win(t, 6.0, 6.35) * (1 - win(t, 8.9, 9.4)));
+  scaleAbout(els.ctaPrimary, 146, 338, 1 - 0.06 * press);
 
-  els.grid.setAttribute('opacity', (0.35 + 0.3 * solidP).toFixed(3));
+  const rippleP = win(t, 7.35, 8.15);
+  scaleAbout(els.ripple, 146, 338, 1 + 0.22 * easeOutCubic(rippleP));
+  setNum(els.ripple, 'opacity', rippleP > 0 ? 0.9 * (1 - rippleP) : 0);
+
+  const toastOut = easeInOutSine(win(t, 10.7, 11.2));
+  place(els.toast, win(t, 7.7, 8.3) * (1 - toastOut), 0, 14);
+
+  // Scan: everything above the line is blueprint, everything below is still the finished site.
+  const scanning = t >= SCAN_START;
+  const scanP = easeInOutSine(win(t, SCAN_START, SCAN_END));
+  const scanY = SCAN_TOP + (SCAN_BOTTOM - SCAN_TOP) * scanP;
+  setNum(els.builtClip, 'y', scanning ? scanY : 0);
+  setNum(els.wireClip, 'height', scanning ? scanY : 640);
+  setAttr(els.scan, 'transform', `translate(0 ${scanY.toFixed(2)})`);
+  setNum(els.scan, 'opacity', scanning ? Math.min(win(scanP, 0, 0.06), 1 - win(scanP, 0.94, 1)) : 0);
+
+  const ghost = (p: number): number => (scanning ? 1 : 1 - easeOutCubic(p));
+  const wireLevels: Record<WireId, number> = {
+    guides: ghost(win(t, 0.3, 1.3)),
+    nav: ghost(navP),
+    hero: ghost(heroP),
+    cta: ghost(ctaP),
+    visual: ghost(visualP),
+    'card-0': ghost(cardPs[0]),
+    'card-1': ghost(cardPs[1]),
+    'card-2': ghost(cardPs[2]),
+  };
+  for (const id of WIRE_IDS) setNum(els.wires[id], 'opacity', wireLevels[id]);
+
+  // Drafting marks are bright on the blueprint and step back once the site is built.
+  const drafting = Math.max(1 - easeInOutSine(win(t, 3.4, 4.6)), scanP);
+  for (const el of [els.dimW, els.dimH, els.marks]) setNum(el, 'opacity', 0.5 + 0.5 * drafting);
+  setNum(els.grid, 'opacity', 0.65 + 0.35 * drafting);
 }
 
 export interface BlueprintRunnerOptions {

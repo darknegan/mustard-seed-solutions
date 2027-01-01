@@ -30,6 +30,7 @@ Release notes should list changes **newest first** within each section. **Omit a
 
 ### Changed
 
+- **Homepage hero animation**: the page opens on the finished site, a visitor presses the button and an inquiry arrives, then a scan line returns it to a dashed blueprint that builds again. The stage is never empty. Headline phrases fade between each other, and stay still under **`prefers-reduced-motion`**.
 - **Overview** quick action: first shortcut is **Your tasks** → `/dashboard/todos` (was direct Design planning link).
 
 ## [1.0.0] - 2026-05-10

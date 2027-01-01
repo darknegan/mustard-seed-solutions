@@ -48,6 +48,13 @@ export class HeroComponent implements OnInit, OnDestroy {
   ];
 
   ngOnInit(): void {
+    if (
+      typeof globalThis.matchMedia === 'function' &&
+      globalThis.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+      return;
+    }
+
     this.phraseStartTimeoutId = setTimeout(() => {
       this.phraseStartTimeoutId = null;
       this.phraseIntervalId = setInterval(() => {
