@@ -25,15 +25,6 @@
         <p>The more specific you can be, the faster we can reproduce it.</p>
       </header>
 
-      @if (submitted()) {
-        <div class="dashboard-form__success" role="status">
-          <span class="dashboard-form__success-icon" aria-hidden="true">
-            <i class="pi pi-info-circle"></i>
-          </span>
-          <span>Thanks for the heads-up. We will take a look and reply with an update.</span>
-        </div>
-      }
-
       <label
         class="dashboard-form__field"
         [class.dashboard-form__field--invalid]="isInvalid('pageUrl')"
@@ -95,6 +86,19 @@
           <p class="dashboard-form__error">{{ errorFor('details') }}</p>
         }
       </label>
+
+      @if (submitted()) {
+        <div class="dashboard-form__success" role="status">
+          <span class="dashboard-form__success-icon" aria-hidden="true">
+            <i class="pi pi-check"></i>
+          </span>
+          <span>Thanks for the heads-up. We will take a look and reply by email.</span>
+        </div>
+      }
+
+      @if (errorMessage()) {
+        <p class="dashboard-form__banner-error" role="alert">{{ errorMessage() }}</p>
+      }
 
       <div class="dashboard-form__submit">
         <p-button

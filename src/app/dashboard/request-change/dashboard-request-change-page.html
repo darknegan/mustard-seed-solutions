@@ -25,15 +25,6 @@
         <p>Plain language is perfect. We follow up if anything is unclear.</p>
       </header>
 
-      @if (submitted()) {
-        <div class="dashboard-form__success" role="status">
-          <span class="dashboard-form__success-icon" aria-hidden="true">
-            <i class="pi pi-check"></i>
-          </span>
-          <span>Your request is saved. We will review it and send the next step.</span>
-        </div>
-      }
-
       <label
         class="dashboard-form__field"
         [class.dashboard-form__field--invalid]="isInvalid('updateType')"
@@ -94,6 +85,19 @@
           <p class="dashboard-form__error">{{ errorFor('timing') }}</p>
         }
       </label>
+
+      @if (submitted()) {
+        <div class="dashboard-form__success" role="status">
+          <span class="dashboard-form__success-icon" aria-hidden="true">
+            <i class="pi pi-check"></i>
+          </span>
+          <span>Your request was sent. We will review it and reply by email.</span>
+        </div>
+      }
+
+      @if (errorMessage()) {
+        <p class="dashboard-form__banner-error" role="alert">{{ errorMessage() }}</p>
+      }
 
       <div class="dashboard-form__submit">
         <p-button

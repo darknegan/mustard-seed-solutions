@@ -28,6 +28,10 @@ Release notes should list changes **newest first** within each section. **Omit a
 - **Todos** at `/dashboard/todos`: open + completed lists, default **Design planning** virtual task until a `mock_planning_briefs` row exists, `PATCH /api/client/todos/:id` for done/reopen. **`GET /api/client/todos/summary`** for the shell badge. **`client_todos`** table (`server/src/db/schema.sql` + `migrate.ts`). **Admin** at `/dashboard/admin/client-todos` (`GET/POST/PATCH/DELETE` under `/api/admin/todos`). Nav: **Todos** replaces top-level **Design planning**; Design planning remains at `/dashboard/onboarding/design-planning-brief`. **Worker** mirrors todo routes in `worker/todos.ts`.
 - **Design planning** at `/dashboard/onboarding/design-planning-brief`: onboarding form with optional **local drafts**, **print summary**, **three-step wizard** (project & goal → audience & pages → look & timing), and submit to **`POST /api/client/mock-planning-brief`** (unchanged API path). **`mock_planning_briefs`** Supabase table (see `server/src/db/schema.sql` + `migrate.ts`). **Admin** list at `/dashboard/admin/design-planning-briefs` (JWT `role: admin`). Same routes on the **Cloudflare Worker** for production. Plan + API contract: **`docs/plans/designPlanning.plan.md`** (§6 wizard, §11 HTTP). Overview **Next steps** + seeded **Recent activity** use **Design planning** wording.
 
+### Fixed
+
+- **Request a Change** and **Report an Issue** now email each submission to the studio through **`POST /api/client/portal-request`**, with the client as reply-to. They previously showed success without sending anything. Failures now show an error and keep the client's text.
+
 ### Changed
 
 - **Overview** quick action: first shortcut is **Your tasks** → `/dashboard/todos` (was direct Design planning link).

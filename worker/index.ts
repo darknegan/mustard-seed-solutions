@@ -26,6 +26,7 @@ import {
 import { routeStaticAndSpa } from './spa-assets.js';
 import { serveSitemapRequest } from './sitemap-response.js';
 import { handleContactPost } from './contact.js';
+import { handlePortalRequestPost } from './portal-request.js';
 import { routeTodos } from './todos.js';
 
 export interface Env {
@@ -628,6 +629,14 @@ export default {
 
     if (url.pathname === '/api/client/mock-planning-brief' && request.method === 'POST') {
       return postMockPlanningBrief(request, env);
+    }
+
+    if (url.pathname === '/api/client/portal-request' && request.method === 'POST') {
+      const auth = await getAuthContext(request, env);
+      if (auth instanceof Response) {
+        return auth;
+      }
+      return handlePortalRequestPost(request, env, getSupabase(env), auth.userId, json);
     }
 
     if (url.pathname === '/api/admin/mock-planning-briefs' && request.method === 'GET') {
