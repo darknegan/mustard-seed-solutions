@@ -138,14 +138,17 @@ export function buildContactEmailHtml(data: {
   summary: string;
 }): string {
   const interestLabel = CONTACT_INTEREST_LABELS[data.interest];
-  const rows = [
+  return buildEmailTableHtml([
     ['Name', data.name],
     ['Email', data.email],
     ['Business / organization', data.business || '—'],
     ['Interest', interestLabel],
     ['Summary', data.summary],
-  ] as const;
+  ]);
+}
 
+/** Renders label/value rows as the branded notification email. All values are escaped. */
+export function buildEmailTableHtml(rows: readonly (readonly [string, string])[]): string {
   const bodyRows = rows
     .map(
       ([label, value]) =>

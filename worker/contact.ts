@@ -18,7 +18,7 @@ export interface ContactRouteEnv {
 
 type JsonResponder = (data: unknown, status?: number) => Response;
 
-async function sendContactEmail(
+export async function sendContactEmail(
   env: ContactRouteEnv,
   payload: { subject: string; html: string; replyTo: string },
 ): Promise<void> {
